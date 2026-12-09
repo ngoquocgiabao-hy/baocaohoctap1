@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HSK 3.0 Thẻ nhớ</title>
+<meta name="claude:search" content="Ứng dụng thẻ nhớ kiểu Anki cho toàn bộ từ vựng HSK 3.0 cấp 1 đến 7–9, có nghĩa tiếng Việt, âm Hán Việt và pinyin tô màu thanh điệu. Người học lật thẻ, chấm Lại/Khó/Được/Dễ theo lặp lại ngắt quãng, duyệt, thêm từ và xem thống kê. Kèm các bộ chuyên đề thành ngữ, yết hậu ngữ, từ lóng mạng, ngôn ngữ ngoại giao, lời xã giao và đàm phán. Flashcard, spaced repetition, SRS, Anki deck tiếng Trung.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700&family=Noto+Sans+SC:wght@400;500&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study tool: calm, exact, a little ceremonial
+   IDEA a stack of brush-written index cards stamped with a vermilion seal (印章) on white paper
+   PICTURE the card itself, large and centred; on the deck screen a ladder of HSK levels filling with mastery
+   COLOUR white paper / ink black, vermilion seal accent; Anki's blue-orange-green for new / learning / due
+   TYPE Noto Serif SC (and Ma Shan Zheng brush) for Hán tự, Be Vietnam Pro for Vietnamese
+   LAYOUT header with seal + tabs; deck table left, level ladder right; one column under 720px */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#131211);--ink:light-dark(#1b1916,#ece8e1);--mute:light-dark(#6a655e,#a39c92);
+--line:light-dark(#e6e2da,#2e2b28);--panel:light-dark(#f7f5f1,#1c1a18);--card:light-dark(#ffffff,#1a1917);
+--seal:light-dark(#c4321e,#e35a42);--sealink:#fff;
+--new:light-dark(#1d62c2,#6aa6f2);--lrn:light-dark(#b0420a,#f0904f);--due:light-dark(#12793a,#53c879);
+--again:light-dark(#c4321e,#e35a42);--hard:light-dark(#5d5850,#a8a196);--good:light-dark(#12793a,#43b96a);--easy:light-dark(#1d62c2,#5b9cf0);
+--t1:light-dark(#d1281f,#ff6b5e);--t2:light-dark(#1f8a3b,#5fd17f);--t3:light-dark(#1868c7,#62a8f5);--t4:light-dark(#7a3fd6,#b394ff);--t5:light-dark(#77716a,#9a938a);
+--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s4:light-dark(#6a4ce2,#6a4ce2);
+--hz:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+--ui:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+:root[data-font=sans]{--hz:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+:root[data-font=brush]{--hz:"Ma Shan Zheng","Noto Serif SC",serif}
+:root[data-font=kai]{--hz:"KaiTi","STKaiti","Kaiti SC","BiauKai","Noto Serif SC",serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--ui);overflow-x:clip;-webkit-text-size-adjust:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--new)}
+.hz{font-family:var(--hz);font-weight:500}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+header{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:20}
+.hb{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;text-decoration:none;color:var(--ink);margin-right:auto}
+.seal{width:36px;height:36px;border-radius:6px;background:var(--seal);color:var(--sealink);display:grid;place-items:center;font:700 22px/1 var(--hz);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--sealink) 35%,transparent),inset 0 0 0 4px var(--seal)}
+nav{display:flex;gap:2px;flex-wrap:wrap}
+nav a{padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--mute);font-weight:500;font-size:15px;min-height:44px;display:flex;align-items:center}
+nav a[aria-current]{color:var(--ink);background:var(--panel)}
+nav a:hover{color:var(--ink)}
+.sync{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:6px;white-space:nowrap}
+.sync i{width:8px;height:8px;border-radius:50%;background:var(--hard);display:inline-block}
+.ctags{display:flex;align-items:center;gap:6px}.ctags:empty{display:none}
+.sync[data-s=ok] i{background:var(--due)}.sync[data-s=busy] i{background:var(--lrn)}.sync[data-s=err] i{background:var(--again)}
+main{padding:22px 0 64px}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0 0 6px;text-wrap:balance}
+h2{font-size:22px;line-height:1.2;margin:0 0 12px;letter-spacing:-.01em}
+h3{font-size:17px;margin:0 0 8px}
+.sub{color:var(--mute);margin:0 0 18px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 16px;min-height:44px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:var(--ink)}
+.btn:hover{border-color:var(--mute)}
+.btn:disabled{opacity:.4;cursor:default;border-color:var(--line)}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.seal{background:var(--seal);border-color:var(--seal);color:#fff}
+.btn.ghost{border-color:transparent;background:transparent}
+.btn.sm{min-height:36px;padding:6px 12px;font-size:14px}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible,.dk:focus-visible{outline:3px solid color-mix(in srgb,var(--new) 60%,transparent);outline-offset:2px}
+input,select,textarea{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 12px;font-size:16px;min-height:44px;width:100%}
+textarea{min-height:110px;resize:vertical}
+label{font-size:14px;font-weight:600;display:block;margin:0 0 6px}
+.field{margin-bottom:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.muted{color:var(--mute)}
+.nw{white-space:nowrap}
+.num{font-variant-numeric:tabular-nums}
+.cn{color:var(--new)}.cl{color:var(--lrn)}.cd{color:var(--due)}
+/* deck screen */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:0 0 22px}
+.today div{background:var(--bg);padding:14px 16px}
+.today b{display:block;font-size:26px;line-height:1.1;font-variant-numeric:tabular-nums}
+.today span{font-size:13px;color:var(--mute)}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;align-items:start}
+.dtable{width:100%;border-collapse:collapse}
+.dtable th{font-size:13px;color:var(--mute);font-weight:600;text-align:right;padding:8px 10px;border-bottom:1px solid var(--line)}
+.dtable th:first-child{text-align:left}
+.dtable td{padding:0 10px;border-bottom:1px solid var(--line);height:50px;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.dtable td:first-child{text-align:left;font-weight:500}
+.dtable tr.root td{background:var(--panel)}
+.dtable tr.root td:first-child{font-weight:700}
+.dtable td.z{color:color-mix(in srgb,var(--mute) 55%,transparent);font-weight:400}
+.dname{display:flex;align-items:center;gap:6px}
+.tw{width:28px;height:28px;border:0;background:none;color:var(--mute);border-radius:6px;flex:none;display:grid;place-items:center;padding:0}
+.tw[hidden]{display:block;visibility:hidden}
+.dk{border:0;background:none;padding:10px 2px;text-align:left;font-weight:inherit;color:var(--ink);cursor:pointer;flex:1;min-height:44px}
+.dk:hover{text-decoration:underline;text-underline-offset:3px}
+.gear{width:36px;height:36px;border:0;background:none;color:var(--mute);border-radius:8px;display:grid;place-items:center;padding:0}
+.gear:hover{background:var(--panel);color:var(--ink)}
+.ladder{border:1px solid var(--line);border-radius:14px;padding:18px;position:sticky;top:80px}
+.ladder h3{margin-bottom:2px}
+.rung{display:grid;grid-template-columns:5.6em minmax(0,1fr) 40px;gap:10px;align-items:center;margin-top:12px;font-size:14px}
+.rung b{font-weight:700;white-space:nowrap}
+.bar{display:flex;height:12px;border-radius:4px;overflow:hidden;background:var(--panel);gap:2px}
+.bar i{display:block;height:100%}
+.bar i:first-child{border-radius:4px 0 0 4px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute);margin-top:14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:var(--c);vertical-align:-1px}
+/* study */
+.sbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.sbar .counts{margin-left:auto;display:flex;gap:14px;font-weight:700;font-variant-numeric:tabular-nums;font-size:18px}
+.counts u{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.stage{display:grid;place-items:center}
+.card{width:min(720px,100%);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,4vw,40px);box-shadow:0 1px 0 var(--line),0 14px 30px -22px rgba(0,0,0,.35);position:relative;min-height:340px}
+.card .meta{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mute);margin-bottom:8px;flex-wrap:wrap}
+.card .stamp{position:absolute;top:18px;right:18px;width:30px;height:30px;border:2px solid var(--seal);color:var(--seal);border-radius:5px;display:grid;place-items:center;font:700 15px/1 var(--hz);opacity:.85;transform:rotate(-6deg)}
+.word{font-family:var(--hz);font-weight:500;text-align:center;font-size:clamp(48px,11vw,104px);line-height:1.15;margin:18px 0 6px;overflow-wrap:anywhere}
+.word.long{font-size:clamp(30px,6vw,52px)}
+.word.xlong{font-size:clamp(24px,4.4vw,36px)}
+.prompt{text-align:center;font-size:clamp(20px,3vw,26px);font-weight:600;margin:28px 0 8px;line-height:1.35}
+.hint{text-align:center;color:var(--mute);font-size:15px}
+.py{text-align:center;font-size:clamp(20px,3vw,26px);font-weight:500;margin:4px 0}
+.hvx{text-align:center;font-size:14px;letter-spacing:.06em;color:var(--mute);text-transform:uppercase;margin-bottom:14px}
+.sep{border:0;border-top:1px dashed var(--line);margin:18px 0}
+.vi{font-size:19px;line-height:1.5}
+.vi li{margin:4px 0}
+.vi ul{padding-left:20px;margin:0}
+.en{color:var(--mute);font-size:15px;margin-top:8px}
+.extra{margin-top:14px;font-size:15px;display:grid;gap:8px}
+.extra .note{background:var(--panel);border-radius:10px;padding:10px 14px}
+.extra .ex{border-left:3px solid var(--seal);padding:2px 0 2px 12px}
+.extra .ex .hz{font-size:19px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.chip{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--mute)}
+.say{border:1px solid var(--line);background:var(--card);border-radius:50%;width:44px;height:44px;display:inline-grid;place-items:center;vertical-align:middle;margin-left:8px}
+.say svg{width:20px;height:20px}
+.t1{color:var(--t1)}.t2{color:var(--t2)}.t3{color:var(--t3)}.t4{color:var(--t4)}.t5{color:var(--t5)}
+.notone .t1,.notone .t2,.notone .t3,.notone .t4,.notone .t5{color:inherit}
+.ans{width:min(720px,100%);margin:16px auto 0;display:grid;gap:10px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.ans.one{grid-template-columns:1fr}
+.ans button{border-radius:12px;border:1px solid var(--line);background:var(--card);min-height:62px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:700;font-size:16px}
+.ans button small{font-weight:500;font-size:13px;color:var(--mute)}
+.ans .a1{color:var(--again)}.ans .a2{color:var(--hard)}.ans .a3{color:var(--good)}.ans .a4{color:var(--easy)}
+.ans .show{background:var(--ink);color:var(--bg);border-color:var(--ink);font-size:17px}
+.ans button:hover{border-color:currentColor}
+.ans .show:hover{border-color:var(--ink)}
+.kb{font-size:12px;color:var(--mute);text-align:center;margin-top:10px}
+.done{text-align:center;padding:40px 10px}
+.done .seal{width:72px;height:72px;font-size:42px;margin:0 auto 16px;border-radius:10px}
+/* browse */
+.tools{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1.2fr) minmax(0,1fr);gap:10px;margin-bottom:14px}
+.scroll{overflow-x:auto}
+table.list{width:100%;border-collapse:collapse;font-size:15px}
+table.list th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:8px;border-bottom:1px solid var(--line)}
+table.list td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+table.list tr{cursor:pointer}
+table.list tr:hover td{background:var(--panel)}
+table.list .hz{font-size:20px}
+.pager{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:12px;flex-wrap:wrap}
+.st{font-size:13px;font-weight:600;white-space:nowrap}
+/* forms */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.panel{border:1px solid var(--line);border-radius:14px;padding:20px}
+.found{background:var(--panel);border-radius:10px;padding:10px 14px;font-size:14px;margin:-4px 0 14px}
+/* stats */
+.fig{position:relative;min-height:220px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px var(--ui);fill:var(--mute)}
+.heat{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,auto);grid-auto-columns:minmax(0,1fr);gap:3px;max-width:640px}
+.heat i{aspect-ratio:1;border-radius:3px;background:var(--panel);display:block;min-width:0}
+.heat i[data-l="1"]{background:light-dark(#b7e4c4,#1f4d2e)}.heat i[data-l="2"]{background:light-dark(#6fcf8e,#2f7a45)}.heat i[data-l="3"]{background:light-dark(#2ea25a,#3fa862)}.heat i[data-l="4"]{background:light-dark(#11703a,#6ad890)}
+.heat i.today{outline:2px solid var(--ink);outline-offset:-1px}
+.tip{position:fixed;z-index:60;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 10px;border-radius:8px;white-space:nowrap;display:none}
+.prog td{vertical-align:middle}
+/* modal & toast */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:50;display:grid;place-items:center;padding:16px}
+.dlg{background:var(--bg);border-radius:16px;max-width:560px;width:100%;max-height:min(88vh,860px);overflow:auto;padding:22px;border:1px solid var(--line)}
+.dlg.wide{max-width:760px}
+.dlg h2{margin-bottom:6px}
+.dlg .acts{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:18px}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;font-size:14px;margin:12px 0}
+.kv dt{color:var(--mute)}.kv dd{margin:0}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;z-index:70;font-size:15px;max-width:calc(100% - 32px)}
+.sec{border-top:1px solid var(--line);padding-top:22px;margin-top:22px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:4px 18px}
+.check{display:flex;gap:10px;align-items:center;font-weight:500;font-size:15px;min-height:44px}
+.check input{width:20px;height:20px;min-height:0;flex:none}
+.small{font-size:13px}
+.empty{padding:28px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:14px}
+.desc{font-size:15px;color:var(--mute);margin:6px 0 0}
+.pbar{height:10px;display:flex;gap:2px;border-radius:4px;overflow:hidden;background:var(--panel);margin:14px 0 6px}
+.pbar i{display:block;height:100%}
+@media (max-width:900px){.dgrid{grid-template-columns:minmax(0,1fr)}.ladder{position:static}.two{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){
+ .hb{gap:6px;padding:6px 0}
+ nav{order:3;width:100%;justify-content:space-between}
+ nav a{padding:8px 8px;font-size:14px}
+ .tools{grid-template-columns:minmax(0,1fr)}
+ .dtable th,.dtable td{padding:0 6px}
+ .dtable .gearc{width:36px}
+ .ans{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;position:sticky;bottom:calc(8px + env(safe-area-inset-bottom,0px))}
+ .ans button{min-height:58px;font-size:15px;box-shadow:0 4px 14px -6px rgba(0,0,0,.25)}
+ .card{padding:20px 16px;min-height:300px}
+ table.list.stack thead{display:none}
+ table.list.stack tr{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
+ table.list.stack td{border:0;padding:0}
+ table.list.stack td:nth-child(1){grid-row:span 3}
+ table.list.stack td.hide-s{display:none}
+}
+@media (prefers-reduced-motion:no-preference){.card.flip{animation:fl .22s ease-out}@keyframes fl{from{opacity:.4;transform:translateY(6px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<header><div class="wrap hb">
+ <a class="brand" href="#bo-the"><span class="seal">汉</span><span>HSK 3.0 · Thẻ nhớ</span></a>
+ <nav id="nav">
+  <a href="#bo-the" data-v="bo-the">Bộ thẻ</a>
+  <a href="#them" data-v="them">Thêm</a>
+  <a href="#duyet" data-v="duyet">Duyệt</a>
+  <a href="#thong-ke" data-v="thong-ke">Thống kê</a>
+  <a href="#tuy-chon" data-v="tuy-chon">Tùy chọn</a>
+ </nav>
+ <div class="sync" id="sync" data-s="local" title="Trạng thái lưu"><i></i><span>Lưu trên máy này</span></div>
+ <div class="ctags"><claude-people></claude-people><claude-comment></claude-comment><claude-share></claude-share></div>
+</div></header>
+<main class="wrap" id="app"><p class="muted">Đang mở bộ thẻ…</p></main>
+<div class="tip" id="tip"></div>
+<script type="application/json" id="d-hsk"></script>
+<script type="application/json" id="d-top"></script>
+<script>
+{
+/* ================= DỮ LIỆU ================= */
+let HSK = [], TOP = [], READY = false;
+const SIZES = {"h":1859303,"t":103608};
+const $ = (s, r = document) => r.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const app = $('#app');
+const LSKEY = 'hsk30anki:v1';
+const DAYMS = 864e5, MIN = 6e4;
+const POS = {n:'danh từ',v:'động từ',a:'tính từ',d:'phó từ',p:'giới từ',c:'liên từ',u:'trợ từ',y:'ngữ khí từ',r:'đại từ',m:'số từ',q:'lượng từ',mq:'số lượng từ',qv:'lượng từ',t:'từ thời gian',f:'phương vị từ',s:'từ nơi chốn',e:'thán từ',o:'tượng thanh',i:'thành ngữ',l:'quán ngữ',j:'viết tắt',nr:'tên người',ns:'địa danh',nt:'tổ chức',nz:'danh từ riêng',vn:'danh động từ',an:'danh tính từ',ad:'phó tính từ',vd:'phó động từ',b:'khu biệt từ',z:'trạng thái từ',h:'tiền tố',k:'hậu tố'};
+
+const NOTES = new Map(), topNotes = {};
+let hskNotes = [];
+function initData() {
+  hskNotes = HSK.map(r => {
+    const n = {id:'h:' + r[0], w:r[0], py:r[1], hv:r[2], vi:r[3], en:r[4], cls:r[5], pos:r[6], t:r[7], n:r[8], q:r[9], trad:r[10], src:'hsk'};
+    NOTES.set(n.id, n); return n;
+  });
+  for (const d of TOP) {
+    topNotes[d.id] = d.notes.map((r, i) => {
+      const n = {id:'t:' + d.id + ':' + r[0], w:r[0], py:r[1], hv:r[2], vi:r[3], note:r[4], exz:r[5], exv:r[6], deck:'cd-' + d.id, ord:i, src:'topic'};
+      NOTES.set(n.id, n); return n;
+    });
+  }
+}
+
+/* ================= TRẠNG THÁI ================= */
+const DEF_SET = {std:'2025', rollover:4, font:'serif', pyFront:false, tone:true, en:true, hvFront:false, auto:'back', rate:0.85, voice:'', learnAhead:20, collapsed:{}};
+const DEF_OPT = {newDay:20, revDay:200, lsteps:'1 10', rsteps:'10', grad:1, easy:4, ease:250, easyB:130, hardF:120, mod:100, maxIvl:36500, lapse:0, leech:8, leechAct:'tag', order:'freq', mix:'mix', tpl:'r', bury:true};
+function freshSet(o) { return {...DEF_SET, ...(o || {}), collapsed:{...DEF_SET.collapsed, ...((o && o.collapsed) || {})}}; }
+let S = {v:1, dev:'', cards:{}, marks:{}, edits:{}, unotes:{}, udecks:{}, set:{...freshSet(), u:0}, dopts:{u:0}, hist:{}, extra:{}, bury:{}, lastBackup:0};
+let storageOK = true;
+function randId(n = 8) { const a = 'abcdefghijkmnpqrstuvwxyz23456789'; let s = ''; for (let i = 0; i < n; i++) s += a[Math.floor(Math.random() * a.length)]; return s; }
+function decodeCard(v) { if (typeof v !== 'string') return v; const a = v.split(',').map(Number); return {t:a[0], d:a[1], i:a[2], e:a[3], r:a[4], l:a[5], s:a[6], u:a[7], fd:a[8], rd:a[9], su:a[10], lc:a[11], bd:a[12]}; }
+function encodeCard(c) { return [c.t, c.d, c.i, c.e, c.r, c.l, c.s, c.u, c.fd || 0, c.rd || 0, c.su || 0, c.lc || 0, c.bd || 0].join(','); }
+function load() {
+  try {
+    const raw = localStorage.getItem(LSKEY);
+    if (raw) {
+      const o = JSON.parse(raw);
+      S = {...S, ...o, set:freshSet(o.set), dopts:{u:0, ...(o.dopts || {})}};
+      for (const k in S.marks) if (Array.isArray(S.marks[k])) S.marks[k] = {m:S.marks[k][0], u:S.marks[k][1] || 0};
+      const c = {}; for (const k in (o.cards || {})) c[k] = decodeCard(o.cards[k]); S.cards = c;
+    }
+  } catch (e) { storageOK = false; }
+  if (!S.dev) S.dev = randId(10);
+  if (!S.hist[S.dev]) S.hist[S.dev] = {};
+}
+let saveT = 0;
+function save() { clearTimeout(saveT); saveT = setTimeout(saveNow, 400); }
+function saveNow() {
+  clearTimeout(saveT);
+  try {
+    const c = {}; for (const k in S.cards) c[k] = encodeCard(S.cards[k]);
+    localStorage.setItem(LSKEY, JSON.stringify({...S, cards:c}));
+    storageOK = true;
+  } catch (e) { storageOK = false; }
+}
+load();
+
+/* ================= NGÀY ================= */
+function dayOf(ms) { const d = new Date(ms); return Math.floor((ms - d.getTimezoneOffset() * MIN - S.set.rollover * 36e5) / DAYMS); }
+function today() { return dayOf(Date.now()); }
+function dayStartMs(day) { const guess = day * DAYMS + S.set.rollover * 36e5; const off = new Date(guess).getTimezoneOffset() * MIN; return guess + off; }
+function dateLabel(day) { const d = new Date(dayStartMs(day) + 12 * 36e5); return d.getDate() + '/' + (d.getMonth() + 1); }
+
+/* ================= BỘ THẺ ================= */
+let DECKS = new Map(), ROOTS = [], noteDeck = new Map();
+function lvlName(l) { return l === 7 ? 'HSK 7–9' : 'HSK ' + l; }
+function buildDecks() {
+  HAY.clear();
+  DECKS = new Map(); ROOTS = []; noteDeck = new Map();
+  const add = (id, name, parent, extra = {}) => { const d = {id, name, parent, children:[], notes:null, desc:'', ...extra}; DECKS.set(id, d); if (parent) DECKS.get(parent).children.push(id); else ROOTS.push(id); return d; };
+  const std = S.set.std, key = std === '2025' ? 't' : 'n';
+  const other = std === '2025' ? '2021' : '2025';
+  add('hsk', 'HSK 3.0', null, {desc: std === '2025'
+    ? 'Phân cấp theo đề cương thi HSK 3.0 bản 2025 (thi từ 7/2026): HSK 1–6 tích lũy khoảng 300 / 500 / 1.000 / 2.000 / 3.600 / 5.400 từ, rồi HSK 7–9. Từ chỉ có trong Tiêu chuẩn 2021 nằm ở bộ cuối. Đổi chuẩn trong Tùy chọn, tiến độ không mất.'
+    : 'Phân cấp theo Tiêu chuẩn trình độ tiếng Trung quốc tế 2021 (GF 0025-2021, 11.092 từ chính thức; ở đây mỗi cách viết là một thẻ nên số thẻ mỗi cấp lệch vài từ). Từ chỉ có trong đề cương 2025 nằm ở bộ cuối.'});
+  const by = {};
+  for (const n of hskNotes) { const l = n[key] || 0; (by[l] = by[l] || []).push(n); }
+  for (const l of [1, 2, 3, 4, 5, 6, 7, 0]) {
+    const arr = (by[l] || []).slice().sort((a, b) => a.q - b.q || (a.w < b.w ? -1 : 1));
+    if (!arr.length) continue;
+    const id = 'hsk-' + l;
+    const name = l ? lvlName(l) : (std === '2025' ? 'Chỉ có trong chuẩn 2021' : 'Chỉ có trong đề cương 2025');
+    const d = add(id, name, 'hsk', {lvl:l});
+    if (arr.length > 800) {
+      const parts = Math.ceil(arr.length / 600), size = Math.ceil(arr.length / parts);
+      for (let p = 0; p < parts; p++) {
+        const sl = arr.slice(p * size, (p + 1) * size);
+        const c = add(id + '-p' + (p + 1), 'Phần ' + (p + 1) + (p === 0 ? ' · thông dụng nhất' : p === parts - 1 ? ' · ít gặp nhất' : ''), id, {notes:sl, lvl:l});
+        sl.forEach(n => noteDeck.set(n.id, c.id));
+      }
+      d.desc = arr.length.toLocaleString('vi') + ' từ, chia ' + parts + ' phần theo tần suất: phần 1 là từ hay gặp nhất.';
+    } else { d.notes = arr; arr.forEach(n => noteDeck.set(n.id, id)); d.desc = arr.length.toLocaleString('vi') + ' từ, xếp từ thông dụng đến ít gặp.'; }
+    if (!l) d.desc = arr.length.toLocaleString('vi') + ' từ có trong chuẩn ' + other + ' nhưng không có trong chuẩn ' + std + '. Vẫn đáng học nếu nhắm trình độ cao.';
+  }
+  add('cd', 'Chuyên đề', null, {desc:'Thành ngữ, ví von, từ lóng mạng, ngôn ngữ ngoại giao, lời xã giao, tâm lý – đàm phán. Mỗi thẻ có ghi chú nghĩa ngầm và ví dụ.'});
+  for (const t of TOP) { const d = add('cd-' + t.id, t.name, 'cd', {notes:topNotes[t.id], desc:t.desc}); d.notes.forEach(n => noteDeck.set(n.id, d.id)); }
+  add('my', 'Từ của tôi', null, {desc:'Từ và cụm từ bạn tự thêm. Tạo thêm bộ riêng ở mục Thêm.'});
+  const myMain = add('my-0', 'Sổ tay', 'my', {notes:[]});
+  const ud = Object.entries(S.udecks).filter(([, v]) => !v.del).sort((a, b) => (a[1].c || 0) - (b[1].c || 0));
+  for (const [id, v] of ud) add(id, v.name, 'my', {notes:[]});
+  const uns = Object.entries(S.unotes).filter(([, v]) => !v.del).sort((a, b) => (a[1].c || 0) - (b[1].c || 0));
+  for (const [id, v] of uns) {
+    const n = {...v, id, src:'user'}; NOTES.set(id, n);
+    const dk = DECKS.has(v.deck) && DECKS.get(v.deck).notes ? v.deck : 'my-0';
+    DECKS.get(dk).notes.push(n); noteDeck.set(id, dk);
+  }
+  void myMain;
+}
+function leaves(id) { const d = DECKS.get(id); if (!d) return []; if (!d.children.length) return [id]; return d.children.flatMap(leaves).concat(d.notes ? [id] : []); }
+function ancestors(id) { const a = []; let d = DECKS.get(id); while (d) { a.unshift(d.id); d = d.parent ? DECKS.get(d.parent) : null; } return a; }
+function deckPath(id) { return ancestors(id).map(x => DECKS.get(x).name).join(' › '); }
+function opts(id) {
+  const o = {...DEF_OPT, ...(S.dopts.all || {})};
+  for (const a of ancestors(id)) Object.assign(o, S.dopts[a] || {});
+  const parse = s => String(s).trim().split(/[\s,]+/).map(Number).filter(x => x > 0);
+  o.L = parse(o.lsteps); o.R = parse(o.rsteps);
+  return o;
+}
+function tplsOf(id) { const t = opts(id).tpl; return t === 'rp' ? ['r', 'p'] : t === 'p' ? ['p'] : ['r']; }
+function noteOf(cid) { return NOTES.get(cid.slice(0, cid.lastIndexOf('|'))); }
+function view(n) { const e = S.edits[n.id]; return e ? {...n, ...e} : n; }
+
+/* ================= LỊCH ÔN (SM-2 kiểu Anki) ================= */
+function hash(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+function fuzz(ivl, seed, max) {
+  if (ivl < 3) return Math.min(ivl, max);
+  const r = ivl < 7 ? Math.max(1, Math.round(ivl * .15)) : ivl < 30 ? Math.max(2, Math.round(ivl * .1)) : Math.max(4, Math.round(ivl * .05));
+  const x = (hash(seed) % 1000) / 999;
+  return Math.max(1, Math.min(max, ivl - r + Math.round(x * 2 * r)));
+}
+function hardDelay(steps, s) { if (!steps.length) return 1; if (s === 0) return steps.length > 1 ? (steps[0] + steps[1]) / 2 : Math.min(steps[0] * 1.5, steps[0] + 1440); return steps[Math.min(s, steps.length - 1)]; }
+function schedule(prev, ease, now, td, o, cid) {
+  const isNew = !prev || !prev.t;
+  const c = isNew ? {t:1, d:now, i:0, e:o.ease * 10, r:0, l:0, s:0, su:prev ? prev.su : 0, lc:prev ? prev.lc : 0, bd:0, fd:0, rd:0} : {...prev};
+  c.r = (c.r || 0) + 1;
+  const max = o.maxIvl;
+  const grad = easy => {
+    if (c.t === 1) { c.i = Math.min(max, easy ? o.easy : o.grad); }
+    else { c.i = Math.max(1, c.i + (easy ? 1 : 0)); }
+    c.t = 2; c.s = 0; c.d = td + c.i;
+  };
+  if (c.t === 1 || c.t === 3) {
+    const steps = c.t === 1 ? o.L : o.R;
+    if (!steps.length && ease > 1) grad(ease === 4);
+    else if (ease === 1) {
+      if (!steps.length) { c.t = 2; c.d = td + Math.max(1, c.i); }
+      else { c.s = 0; c.d = now + steps[0] * MIN; }
+    } else if (ease === 2) { c.d = now + hardDelay(steps, c.s) * MIN; }
+    else if (ease === 3) { if (c.s + 1 < steps.length) { c.s++; c.d = now + steps[c.s] * MIN; } else grad(false); }
+    else grad(true);
+  } else {
+    const late = Math.max(0, td - c.d), ivl = Math.max(1, c.i), ef = c.e / 1000, m = o.mod / 100;
+    const hardI = Math.max(ivl + 1, Math.round((ivl + late / 4) * o.hardF / 100 * m));
+    const goodI = Math.max(hardI + 1, Math.round((ivl + late / 2) * ef * m));
+    const easyI = Math.max(goodI + 1, Math.round((ivl + late) * ef * o.easyB / 100 * m));
+    const seed = cid + ':' + c.r;
+    if (ease === 1) {
+      c.l = (c.l || 0) + 1; c.e = Math.max(1300, c.e - 200);
+      c.i = Math.max(1, Math.round(ivl * o.lapse / 100));
+      if (o.R.length) { c.t = 3; c.s = 0; c.d = now + o.R[0] * MIN; } else { c.d = td + c.i; }
+      const th = o.leech;
+      if (th > 0 && c.l >= th && (c.l - th) % Math.max(1, Math.ceil(th / 2)) === 0) { c.lc = 1; if (o.leechAct === 'suspend') c.su = 1; c._leech = 1; }
+    } else if (ease === 2) { c.e = Math.max(1300, c.e - 150); c.i = fuzz(Math.min(hardI, max), seed, max); c.d = td + c.i; }
+    else if (ease === 3) { c.i = fuzz(Math.min(goodI, max), seed, max); c.d = td + c.i; }
+    else { c.e += 150; c.i = fuzz(Math.min(easyI, max), seed, max); c.d = td + c.i; }
+  }
+  return c;
+}
+function ivlLabel(c, now, td) {
+  if (c.t === 1 || c.t === 3) { const m = Math.max(0, Math.round((c.d - now) / MIN)); return m < 1 ? '<1 phút' : m < 60 ? m + ' phút' : m < 1440 ? +(m / 60).toFixed(1) + ' giờ' : Math.round(m / 1440) + ' ngày'; }
+  const d = Math.max(1, c.d - td);
+  if (d < 30) return d + ' ngày';
+  if (d < 365) return String(+(d / 30).toFixed(1)).replace('.', ',') + ' tháng';
+  return String(+(d / 365).toFixed(1)).replace('.', ',') + ' năm';
+}
+
+/* ================= ĐẾM & HÀNG ĐỢI ================= */
+function leafCards(leaf) {
+  const d = DECKS.get(leaf); const tp = tplsOf(leaf); const out = [];
+  if (!d.notes) return out;
+  if (tp.length === 1) { for (const n of d.notes) out.push(n.id + '|' + tp[0]); }
+  else { for (const n of d.notes) for (const t of tp) out.push(n.id + '|' + t); }
+  return out;
+}
+function buriedFor(cid, td) {
+  const b = S.bury; if (!b || b.day !== td) return false;
+  const nid = cid.slice(0, cid.lastIndexOf('|')); const x = b.n[nid];
+  return !!x && x !== cid;
+}
+function leafStats(leaf, td, now) {
+  const endOfDay = dayStartMs(td + 1);
+  const st = {nw:0, lrn:0, due:0, newDone:0, revDone:0, total:0, young:0, mature:0, learning:0, susp:0};
+  for (const cid of leafCards(leaf)) {
+    st.total++;
+    const c = S.cards[cid];
+    if (c && c.fd === td) st.newDone++;
+    if (c && c.rd === td) st.revDone++;
+    if (!c || !c.t) { if (c && c.su) { st.susp++; continue; } if (!buriedFor(cid, td)) st.nw++; continue; }
+    if (c.su) { st.susp++; continue; }
+    if (c.t === 1 || c.t === 3) { st.learning++; if (c.d < endOfDay) st.lrn++; }
+    else { if (c.i >= 21) st.mature++; else st.young++; if (c.d <= td && c.bd !== td && !buriedFor(cid, td)) st.due++; }
+  }
+  return st;
+}
+function extraNew(id, td) { const e = S.extra; return e && e.day === td ? (e.d[id] || 0) : 0; }
+function computeCounts() {
+  const td = today(), now = Date.now(), res = new Map();
+  const walk = id => {
+    const d = DECKS.get(id); const o = opts(id);
+    let raw;
+    if (!d.children.length) raw = leafStats(id, td, now);
+    else {
+      raw = {nw:0, lrn:0, due:0, newDone:0, revDone:0, total:0, young:0, mature:0, learning:0, susp:0, shownNew:0, shownDue:0};
+      for (const ch of d.children) { const r = walk(ch); for (const k in raw) if (k !== 'shownNew' && k !== 'shownDue') raw[k] += r[k]; raw.shownNew += r.showNew; raw.shownDue += r.showDue; }
+      if (d.notes) { const r = leafStats(id, td, now); for (const k in r) raw[k] += r[k]; raw.shownNew += r.nw; raw.shownDue += r.due; }
+    }
+    const capN = Math.max(0, o.newDay + extraNew(id, td) - raw.newDone), capR = Math.max(0, o.revDay - raw.revDone);
+    raw.showNew = Math.min(d.children.length ? raw.shownNew : raw.nw, capN);
+    raw.showDue = Math.min(d.children.length ? raw.shownDue : raw.due, capR);
+    res.set(id, raw); return raw;
+  };
+  ROOTS.forEach(walk);
+  return res;
+}
+let SESSION = null;
+function seeded(seed) { let s = hash(String(seed)) || 1; return () => (s = Math.imul(s, 16807) % 2147483647 >>> 0) / 2147483647; }
+function buildSession(id) {
+  const td = today(), now = Date.now(), o = opts(id), counts = computeCounts();
+  const capN = new Map(), capR = new Map(), newQ = [], revQ = [];
+  const room = (cap, path) => Math.min(...path.map(x => cap.get(x)));
+  const take = (cap, path) => path.forEach(x => cap.set(x, cap.get(x) - 1));
+  const leaf = (did, path) => {
+    const lo = opts(did), cards = leafCards(did), seen = new Set();
+    const order = lo.order === 'random' ? shuffle(cards.slice(), seeded(did + td)) : cards;
+    for (const cid of order) {
+      if (room(capN, path) <= 0) break;
+      const c = S.cards[cid];
+      if ((c && (c.t || c.su)) || buriedFor(cid, td)) continue;
+      const nid = cid.slice(0, cid.lastIndexOf('|'));
+      if (lo.bury && seen.has(nid)) continue;
+      seen.add(nid); newQ.push(cid); take(capN, path);
+    }
+    const due = [];
+    for (const cid of cards) { const c = S.cards[cid]; if (c && c.t === 2 && !c.su && c.d <= td && c.bd !== td && !buriedFor(cid, td)) due.push(cid); }
+    due.sort((a, b) => S.cards[a].d - S.cards[b].d);
+    for (const cid of due) { if (room(capR, path) <= 0) break; revQ.push(cid); take(capR, path); }
+  };
+  const walk = (did, path) => {
+    const d = DECKS.get(did), c = counts.get(did), p = path.concat(did);
+    capN.set(did, c.showNew); capR.set(did, c.showDue);
+    if (d.notes) leaf(did, p);
+    d.children.forEach(ch => walk(ch, p));
+  };
+  walk(id, []);
+  shuffle(revQ, seeded('r' + td + id));
+  revQ.sort((a, b) => S.cards[a].d - S.cards[b].d);
+  return {id, newQ, revQ, n:0, mix:o.mix, last:null, start:now, cur:null, shown:false, t0:now, timer:0};
+}
+function shuffle(a, rnd) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function learningIn(id) {
+  const set = new Set(leaves(id)), out = [];
+  for (const cid in S.cards) { const c = S.cards[cid]; if ((c.t === 1 || c.t === 3) && !c.su) { const n = noteOf(cid), dk = n && noteDeck.get(n.id); if (dk && set.has(dk) && tplsOf(dk).includes(cid.slice(-1))) out.push([cid, c.d]); } }
+  return out.sort((a, b) => a[1] - b[1]);
+}
+function eligible(cid, kind, td) {
+  const c = S.cards[cid];
+  if (buriedFor(cid, td)) return false;
+  if (kind === 'n') return !c || (!c.t && !c.su);
+  return c && c.t === 2 && !c.su && c.d <= td && c.bd !== td;
+}
+function nextCard() {
+  const s = SESSION, now = Date.now(), td = today();
+  s.newQ = s.newQ.filter(c => eligible(c, 'n', td)); s.revQ = s.revQ.filter(c => eligible(c, 'r', td));
+  const L = learningIn(s.id);
+  const pickL = lim => { for (const [cid, d] of L) { if (d > lim) break; if (cid !== s.last || L.filter(x => x[1] <= lim).length === 1 && !s.newQ.length && !s.revQ.length) return cid; } return null; };
+  let c = pickL(now); if (c) return c;
+  const nn = s.newQ.length, nr = s.revQ.length;
+  if (nn || nr) {
+    let takeNew;
+    if (!nr) takeNew = true; else if (!nn) takeNew = false;
+    else if (s.mix === 'before') takeNew = true; else if (s.mix === 'after') takeNew = false;
+    else { const every = Math.max(1, Math.floor((nn + nr) / nn)); takeNew = s.n % every === every - 1; }
+    return takeNew ? s.newQ[0] : s.revQ[0];
+  }
+  c = pickL(now + S.set.learnAhead * MIN); if (c) return c;
+  return null;
+}
+
+/* ================= TRẢ LỜI & HOÀN TÁC ================= */
+const UNDO = [];
+function histToday() { const h = S.hist[S.dev] = S.hist[S.dev] || {}; const td = today(); return h[td] = h[td] || [0, 0, 0, 0]; }
+function answer(cid, ease) {
+  const now = Date.now(), td = today(), n = noteOf(cid), deck = noteDeck.get(n.id), o = opts(deck);
+  const prev = S.cards[cid] ? {...S.cards[cid]} : null;
+  const c = schedule(prev, ease, now, td, o, cid);
+  const wasNew = !prev || !prev.t, wasRev = prev && prev.t === 2;
+  if (wasNew) c.fd = td; else c.fd = prev.fd || 0;
+  if (wasRev) c.rd = td; else c.rd = prev ? prev.rd || 0 : 0;
+  c.u = now;
+  const leech = c._leech; delete c._leech;
+  S.cards[cid] = c;
+  const h = histToday(); const ms = Math.min(60000, now - (SESSION ? SESSION.t0 : now));
+  const prevBury = S.bury ? JSON.parse(JSON.stringify(S.bury)) : null;
+  if (o.bury) { if (!S.bury || S.bury.day !== td) S.bury = {day:td, n:{}}; if (!S.bury.n[n.id]) S.bury.n[n.id] = cid; }
+  h[0]++; if (ease === 1) h[1]++; if (wasNew) h[2]++; h[3] += ms;
+  UNDO.push({cid, prev, ease, wasNew, ms, td, bury:prevBury, sess:SESSION ? {newQ:SESSION.newQ.slice(), revQ:SESSION.revQ.slice(), n:SESSION.n} : null});
+  if (UNDO.length > 50) UNDO.shift();
+  dirtyCard(cid); dirty('h-' + S.dev); save();
+  if (leech) toast('Thẻ "' + n.w + '" quên ' + c.l + ' lần — đã gắn nhãn "khó nhớ"' + (c.su ? ' và tạm ngưng.' : '.'));
+}
+function undo() {
+  const u = UNDO.pop(); if (!u) { toast('Không còn gì để hoàn tác.'); return false; }
+  if (u.prev) S.cards[u.cid] = {...u.prev, u:Date.now()}; else S.cards[u.cid] = {t:0, d:0, i:0, e:0, r:0, l:0, s:0, u:Date.now(), fd:0, rd:0, su:0, lc:0, bd:0};
+  const h = S.hist[S.dev][u.td]; if (h) { h[0]--; if (u.ease === 1) h[1]--; if (u.wasNew) h[2]--; h[3] -= u.ms; }
+  S.bury = u.bury || {};
+  if (SESSION && u.sess) { SESSION.newQ = u.sess.newQ; SESSION.revQ = u.sess.revQ; SESSION.n = u.sess.n; }
+  dirtyCard(u.cid); dirty('h-' + S.dev); save();
+  return u.cid;
+}
+function setCardFlag(cid, patch) {
+  const c = S.cards[cid] ? {...S.cards[cid]} : {t:0, d:0, i:0, e:0, r:0, l:0, s:0, fd:0, rd:0, su:0, lc:0, bd:0};
+  Object.assign(c, patch, {u:Date.now()}); S.cards[cid] = c; dirtyCard(cid); save();
+}
+function resetCard(cid) { setCardFlag(cid, {t:0, d:0, i:0, e:0, r:0, l:0, s:0, fd:0, rd:0, lc:0, bd:0}); }
+
+/* ================= ĐỒNG BỘ (khi chạy trong Claude) ================= */
+const SY = {db:null, col:null, ready:false, dirty:new Set(), busy:false, timer:0, off:false};
+const NB = 24;
+function bucketOf(cid) { return 'c' + String(hash(cid) % NB).padStart(2, '0'); }
+function nbucketOf(id) { return 'n' + (hash(id) % 8); }
+function dirtyCard(cid) { dirty(bucketOf(cid)); }
+function dirty(name) { if (!SY.db || SY.off) return; SY.dirty.add(name); clearTimeout(SY.timer); SY.timer = setTimeout(flush, 2500); syncStatus('busy', 'Chờ đồng bộ…'); }
+function syncStatus(s, txt) { const el = $('#sync'); el.dataset.s = s; el.lastElementChild.textContent = txt; }
+function bodyOf(name) {
+  if (name[0] === 'c' && name.length === 3) { const o = {}; for (const k in S.cards) if (bucketOf(k) === name) o[k] = encodeCard(S.cards[k]); return {k:o}; }
+  if (name[0] === 'n' && name.length === 2) { const o = {}; for (const k in S.unotes) if (nbucketOf(k) === name) o[k] = S.unotes[k]; return {k:o}; }
+  if (name === 'meta') return {set:S.set, dopts:S.dopts, udecks:S.udecks, marks:S.marks, edits:S.edits, extra:S.extra || {}};
+  if (name.startsWith('h-')) return {k:S.hist[name.slice(2)] || {}};
+  return null;
+}
+async function flush() {
+  if (!SY.db || !SY.ready || SY.busy || SY.off) return;
+  SY.busy = true; syncStatus('busy', 'Đang đồng bộ…');
+  try {
+    while (SY.dirty.size) {
+      const name = SY.dirty.values().next().value; SY.dirty.delete(name);
+      const body = bodyOf(name); if (!body) continue;
+      try { await SY.col.doc(name).set(body); }
+      catch (e) {
+        if (e && (e.code === 'invalid_argument' || e.code === 'not_granted' || e.code === 'revoked' || e.code === 'capability_disabled')) { SY.off = true; syncStatus('local', 'Lưu trên máy này'); SY.busy = false; return; }
+        if (e && e.code === 'quota_exceeded') { syncStatus('err', 'Kho đồng bộ đầy'); SY.busy = false; return; }
+        SY.dirty.add(name); await new Promise(r => setTimeout(r, 1500 + Math.random() * 1500));
+      }
+    }
+    syncStatus('ok', 'Đã đồng bộ');
+  } finally { SY.busy = false; }
+}
+function newer(a, b) { return (a && a.u || 0) > (b && b.u || 0); }
+function mergeDoc(name, body, mark) {
+  let changed = false, localNewer = false;
+  if (!body) return false;
+  if (name[0] === 'c' && name.length === 3) {
+    const r = body.k || {};
+    for (const k in r) { const rc = decodeCard(r[k]), lc = S.cards[k]; if (!lc || rc.u > lc.u) { S.cards[k] = rc; changed = true; } else if (lc.u > rc.u) localNewer = true; }
+    for (const k in S.cards) if (bucketOf(k) === name && !(k in r)) localNewer = true;
+  } else if (name[0] === 'n' && name.length === 2) {
+    const r = body.k || {};
+    for (const k in r) { if (newer(r[k], S.unotes[k])) { S.unotes[k] = r[k]; changed = true; } else if (newer(S.unotes[k], r[k])) localNewer = true; }
+    for (const k in S.unotes) if (nbucketOf(k) === name && !(k in r)) localNewer = true;
+  } else if (name === 'meta') {
+    if (newer(body.set, S.set)) { S.set = freshSet(body.set); changed = true; } else if (newer(S.set, body.set)) localNewer = true;
+    if (newer(body.dopts, S.dopts)) { S.dopts = {...body.dopts}; changed = true; } else if (newer(S.dopts, body.dopts)) localNewer = true;
+    for (const f of ['udecks', 'edits', 'marks']) {
+      const r = body[f] || {}; S[f] = S[f] || {};
+      for (const k in r) { if (newer(r[k], S[f][k])) { S[f][k] = r[k]; changed = true; } else if (newer(S[f][k], r[k])) localNewer = true; }
+      for (const k in S[f]) if (!(k in r)) localNewer = true;
+    }
+    const e = body.extra; if (e && e.day && (!S.extra || e.day > S.extra.day)) { S.extra = e; changed = true; }
+  } else if (name.startsWith('h-')) {
+    const dv = name.slice(2);
+    if (dv !== S.dev) { S.hist[dv] = body.k || {}; changed = true; }
+    else { const mine = S.hist[S.dev] = S.hist[S.dev] || {}, r = body.k || {}; for (const d in r) if (!mine[d]) { mine[d] = r[d]; changed = true; } for (const d in mine) if (!r[d] || String(r[d]) !== String(mine[d])) localNewer = true; }
+  }
+  if (mark && localNewer) SY.dirty.add(name);
+  return changed;
+}
+async function initSync() {
+  if (!window.claude || typeof window.claude.use !== 'function') return;
+  let db, user;
+  try { [db, user] = await Promise.all([window.claude.use('db'), window.claude.use('user')]); } catch (e) { return; }
+  if (!db || !user) return;
+  let uid = null; try { uid = await user.id(); } catch (e) {}
+  if (!uid) return;
+  SY.db = db;
+  try { SY.col = db.collection('data/users/' + uid); } catch (e) { SY.db = null; return; }
+  syncStatus('busy', 'Đang tải tiến độ…');
+  const slow = setTimeout(() => { if (!SY.ready) syncStatus('err', 'Chưa kết nối được kho đồng bộ'); }, 10000);
+  SY.col.onSnapshot(snap => {
+    const first = !SY.ready;
+    if (snap.metadata.fromCache && first) { let ch = false; for (const d of snap.docs) ch = mergeDoc(d.id, d.data(), false) || ch; if (ch) afterRemote(); return; }
+    clearTimeout(slow);
+    let ch = false;
+    const docs = first ? snap.docs : snap.docChanges().filter(x => x.type !== 'removed').map(x => x.doc);
+    const seen = new Set();
+    for (const d of docs) { seen.add(d.id); ch = mergeDoc(d.id, d.data(), true) || ch; }
+    if (first) {
+      SY.ready = true;
+      for (const k in S.cards) { const b = bucketOf(k); if (!snap.docs.some(d => d.id === b)) SY.dirty.add(b); }
+      if (!snap.docs.some(d => d.id === 'meta') && (S.set.u || S.dopts.u || Object.keys(S.edits).length || Object.keys(S.udecks).length || Object.keys(S.marks).length)) SY.dirty.add('meta');
+      for (const k in S.unotes) { const b = nbucketOf(k); if (!snap.docs.some(d => d.id === b)) SY.dirty.add(b); }
+      if (Object.keys(S.hist[S.dev] || {}).length && !snap.docs.some(d => d.id === 'h-' + S.dev)) SY.dirty.add('h-' + S.dev);
+    }
+    if (ch) afterRemote();
+    if (SY.dirty.size) flush(); else syncStatus('ok', 'Đã đồng bộ');
+  }, () => { clearTimeout(slow); SY.off = true; syncStatus('local', 'Lưu trên máy này'); });
+}
+let remoteT = 0;
+function afterRemote() { saveNow(); clearTimeout(remoteT); remoteT = setTimeout(() => { applyLook(); buildDecks(); if (route() !== 'hoc') render(); }, 300); }
+addEventListener('pagehide', () => { saveNow(); flush(); });
+document.addEventListener('visibilitychange', () => { if (document.hidden) { saveNow(); flush(); } });
+
+/* ================= TIỆN ÍCH HIỂN THỊ ================= */
+const TONEMAP = {'ā':1,'á':2,'ǎ':3,'à':4,'ē':1,'é':2,'ě':3,'è':4,'ī':1,'í':2,'ǐ':3,'ì':4,'ō':1,'ó':2,'ǒ':3,'ò':4,'ū':1,'ú':2,'ǔ':3,'ù':4,'ǖ':1,'ǘ':2,'ǚ':3,'ǜ':4};
+function toneOf(s) { for (const ch of s) if (TONEMAP[ch]) return TONEMAP[ch]; return 5; }
+const isHan = ch => /\p{Script=Han}/u.test(ch);
+function pyHTML(py) { return py.split(/(\s+|\/|，|,|——|—)/).map(p => /[a-zA-ZüÀ-ɏ]/.test(p) ? '<span class="t' + toneOf(p) + '">' + esc(p) + '</span>' : esc(p)).join(''); }
+function hzHTML(w, py) {
+  const first = py.split(' / ')[0];
+  const syl = first.split(/[\s,，—]+/).filter(x => /[a-zA-ZüÀ-ɏ]/.test(x));
+  const chars = [...w].filter(isHan);
+  if (/（/.test(w) || syl.length !== chars.length) return esc(w);
+  let i = 0;
+  return [...w].map(ch => isHan(ch) ? '<span class="t' + toneOf(syl[i++]) + '">' + esc(ch) + '</span>' : esc(ch)).join('');
+}
+function viHTML(vi) {
+  if (!vi) return '';
+  const parts = vi.split(' ‖ ');
+  if (parts.length === 1) return '<div>' + esc(vi) + '</div>';
+  return '<ul>' + parts.map(p => { const m = p.match(/^([^:]+):\s(.*)$/); return '<li>' + (m ? '<b>' + pyHTML(m[1]) + '</b>: ' + esc(m[2]) : esc(p)) + '</li>'; }).join('') + '</ul>';
+}
+function posText(pos) { const out = []; for (const p of String(pos || '').split(',')) if (POS[p] && !out.includes(POS[p])) out.push(POS[p]); return out.slice(0, 3).join(', '); }
+function levelText(n) { if (n.src !== 'hsk') return DECKS.get(noteDeck.get(n.id))?.name || ''; const a = []; if (n.t) a.push('Đề cương 2025: ' + lvlName(n.t)); else a.push('Không có trong đề cương 2025'); if (n.n) a.push('Chuẩn 2021: ' + lvlName(n.n)); return a.join(' · '); }
+function wordClass(w) { const l = [...w].length; return l > 9 ? 'word xlong' : l > 5 ? 'word long' : 'word'; }
+const CHEV_R = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const CHEV_D = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const GEAR = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>';
+const SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+let voices = [];
+function loadVoices() { try { voices = speechSynthesis.getVoices().filter(v => /^zh|cmn/i.test(v.lang)); } catch (e) { voices = []; } }
+if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+function speak(text) {
+  if (!('speechSynthesis' in window)) { toast('Trình duyệt này không hỗ trợ đọc.'); return; }
+  try {
+    const t = String(text).replace(/（[^）]*）/g, '').replace(/——/g, '，');
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(t); u.lang = 'zh-CN'; u.rate = S.set.rate;
+    const v = voices.find(x => x.name === S.set.voice) || voices.find(x => /zh[-_]CN/i.test(x.lang)) || voices[0];
+    if (v) u.voice = v;
+    speechSynthesis.speak(u);
+  } catch (e) {}
+}
+let toastT = 0;
+function toast(msg) { let t = $('.toast'); if (!t) { t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); document.body.append(t); } t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, 3200); }
+function modal(html, wide) {
+  closeModal();
+  const s = document.createElement('div'); s.className = 'scrim'; s.id = 'scrim';
+  s.innerHTML = '<div class="dlg' + (wide ? ' wide' : '') + '" role="dialog" aria-modal="true">' + html + '</div>';
+  s.addEventListener('click', e => { if (e.target === s || e.target.closest('[data-close]')) closeModal(); });
+  document.body.append(s);
+  const f = s.querySelector('input,select,textarea,button.pri,button.seal'); if (f) f.focus();
+  return s;
+}
+function closeModal() { const s = $('#scrim'); if (s) s.remove(); }
+function ask(title, text, okLabel, onOk, danger) {
+  const m = modal('<h2>' + esc(title) + '</h2><p class="muted">' + esc(text) + '</p><div class="acts"><button class="btn" data-close>Hủy</button><button class="btn ' + (danger ? 'seal' : 'pri') + '" id="okb">' + esc(okLabel) + '</button></div>');
+  m.querySelector('#okb').onclick = () => { closeModal(); onOk(); };
+}
+function stateOf(cid, td) {
+  const c = S.cards[cid];
+  if (c && c.su) return ['Tạm ngưng', 'muted'];
+  if (!c || !c.t) return ['Mới', 'cn'];
+  if (c.t === 1 || c.t === 3) return ['Đang học', 'cl'];
+  const d = c.d - td;
+  return [(d <= 0 ? 'Đến hạn' : 'Ôn sau ' + d + ' ng') + ' · ' + c.i + ' ng', 'cd'];
+}
+
+/* ================= GIAO DIỆN CHUNG ================= */
+function applyLook() {
+  const r = document.documentElement;
+  if (S.set.font && S.set.font !== 'serif') r.dataset.font = S.set.font; else delete r.dataset.font;
+}
+function route() { const h = location.hash.replace('#', ''); return ['bo-the', 'hoc', 'them', 'duyet', 'thong-ke', 'tuy-chon'].includes(h) ? h : 'bo-the'; }
+function go(h) { if (location.hash === '#' + h) render(); else location.hash = h; }
+let STATS_RO = null;
+function render() {
+  if (!READY) return;
+  const r = route();
+  app.onclick = null; if (STATS_RO) { STATS_RO.disconnect(); STATS_RO = null; }
+  for (const a of document.querySelectorAll('#nav a')) { if (a.dataset.v === r || (r === 'hoc' && a.dataset.v === 'bo-the')) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
+  if (r !== 'hoc' && SESSION) { SESSION = null; }
+  ({'bo-the':renderDecks, hoc:renderStudy, them:renderAdd, duyet:renderBrowse, 'thong-ke':renderStats, 'tuy-chon':renderOptions})[r]();
+}
+addEventListener('hashchange', render);
+
+/* ================= MÀN BỘ THẺ ================= */
+function isCollapsed(id) { const v = S.set.collapsed[id]; return v === undefined ? /^hsk-\d$/.test(id) : !!v; }
+function shortDeck(dk) { const a = ancestors(dk); return a.slice(a.length > 1 ? 1 : 0).map(x => DECKS.get(x).name.replace(/ · .*$/, '')).join(' · '); }
+function streak() {
+  const days = new Set(); for (const dv in S.hist) for (const d in S.hist[dv]) if (S.hist[dv][d][0] > 0) days.add(+d);
+  let td = today(), s = 0; if (!days.has(td)) td--; while (days.has(td)) { s++; td--; } return s;
+}
+function todayTotals() { const td = today(); let n = 0, a = 0, ms = 0, nw = 0; for (const dv in S.hist) { const h = S.hist[dv][td]; if (h) { n += h[0]; a += h[1]; nw += h[2]; ms += h[3]; } } return {n, a, ms, nw}; }
+function renderDecks() {
+  const C = computeCounts(); const tt = todayTotals();
+  const rows = [];
+  const walk = (id, depth) => {
+    const d = DECKS.get(id), c = C.get(id); const col = isCollapsed(id);
+    const has = d.children.length > 0;
+    rows.push('<tr class="' + (depth ? '' : 'root') + '"><td><div class="dname" style="padding-left:' + depth * 18 + 'px"><button class="tw" data-tw="' + id + '" aria-label="' + (col ? 'Mở' : 'Thu gọn') + '"' + (has ? '' : ' hidden') + '>' + (col ? CHEV_R : CHEV_D) + '</button><button class="dk" data-open="' + id + '">' + esc(d.name) + '</button></div></td>'
+      + '<td class="' + (c.showNew ? 'cn' : 'z') + '">' + c.showNew + '</td><td class="' + (c.lrn ? 'cl' : 'z') + '">' + c.lrn + '</td><td class="' + (c.showDue ? 'cd' : 'z') + '">' + c.showDue + '</td><td class="gearc"><button class="gear" data-opt="' + id + '" aria-label="Tùy chọn bộ ' + esc(d.name) + '">' + GEAR + '</button></td></tr>');
+    if (has && !col) d.children.forEach(ch => walk(ch, depth + 1));
+  };
+  ROOTS.forEach(r => walk(r, 0));
+  const lad = [];
+  for (const id of DECKS.get('hsk').children) {
+    const c = C.get(id), d = DECKS.get(id); const tot = c.total || 1;
+    const pct = x => (x / tot * 100).toFixed(2) + '%';
+    const known = c.young + c.mature + c.learning;
+    lad.push('<div class="rung"><b>' + esc(d.lvl ? lvlName(d.lvl) : 'Ngoài chuẩn') + '</b><div class="bar" title="' + known + ' / ' + c.total + ' thẻ đã học">' + '<i style="width:' + pct(c.mature) + ';background:var(--s4)"></i><i style="width:' + pct(c.young) + ';background:var(--s3)"></i><i style="width:' + pct(c.learning) + ';background:var(--s2)"></i></div><span class="num muted" style="text-align:right">' + Math.round(known / tot * 100) + '%</span></div>');
+  }
+  const totalHSK = C.get('hsk');
+  app.innerHTML = '<h1>Hôm nay học gì?</h1><p class="sub">Bấm tên một bộ để bắt đầu. Bộ cha gom thẻ của các bộ con theo thứ tự.</p>'
+    + '<div class="today"><div><b>' + tt.n + '</b><span>thẻ đã ôn hôm nay</span></div><div><b>' + Math.round(tt.ms / 60000) + ' phút</b><span>thời gian học</span></div><div><b>' + (tt.n ? Math.round((1 - tt.a / tt.n) * 100) + '%' : '—') + '</b><span>trả lời đúng</span></div><div><b>' + streak() + ' ngày</b><span>chuỗi học liên tục</span></div></div>'
+    + '<div class="dgrid"><div class="scroll"><table class="dtable"><thead><tr><th>Bộ thẻ</th><th>Mới</th><th>Đang học</th><th>Đến hạn</th><th class="gearc"><span hidden>Tùy chọn</span></th></tr></thead><tbody>' + rows.join('') + '</tbody></table>'
+    + '<div class="row" style="margin-top:14px"><button class="btn sm" id="newdeck">＋ Tạo bộ riêng</button><a class="btn sm ghost" href="#them">Thêm từ mới</a></div></div>'
+    + '<aside class="ladder"><h3>Thang HSK của bạn</h3><p class="small muted" style="margin:0">' + (totalHSK.young + totalHSK.mature + totalHSK.learning).toLocaleString('vi') + ' / ' + totalHSK.total.toLocaleString('vi') + ' thẻ HSK đã học · chuẩn ' + S.set.std + '</p>' + lad.join('')
+    + '<div class="legend"><span style="--c:var(--s4)">Đã thuộc (≥21 ngày)</span><span style="--c:var(--s3)">Đang ôn</span><span style="--c:var(--s2)">Đang học</span></div></aside></div>';
+  app.onclick = e => {
+    const t = e.target.closest('[data-tw],[data-open],[data-opt],#newdeck'); if (!t) return;
+    if (t.dataset.tw) { S.set.collapsed[t.dataset.tw] = isCollapsed(t.dataset.tw) ? 0 : 1; save(); renderDecks(); }
+    else if (t.dataset.open) overview(t.dataset.open);
+    else if (t.dataset.opt) deckOptions(t.dataset.opt);
+    else if (t.id === 'newdeck') newDeckDialog(() => renderDecks());
+  };
+}
+function overview(id) {
+  const d = DECKS.get(id), c = computeCounts().get(id), tot = c.total || 1;
+  const pct = x => (x / tot * 100).toFixed(2) + '%';
+  const m = modal('<h2>' + esc(deckPath(id)) + '</h2>' + (d.desc ? '<p class="desc">' + esc(d.desc) + '</p>' : '')
+    + '<div class="today" style="margin:16px 0 4px"><div><b class="cn">' + c.showNew + '</b><span>mới hôm nay</span></div><div><b class="cl">' + c.lrn + '</b><span>đang học</span></div><div><b class="cd">' + c.showDue + '</b><span>đến hạn ôn</span></div></div>'
+    + '<div class="pbar" aria-hidden="true"><i style="width:' + pct(c.mature) + ';background:var(--s4)"></i><i style="width:' + pct(c.young) + ';background:var(--s3)"></i><i style="width:' + pct(c.learning) + ';background:var(--s2)"></i></div>'
+    + '<p class="small muted" style="margin:0">' + c.total.toLocaleString('vi') + ' thẻ · đã thuộc ' + c.mature + ' · đang ôn ' + c.young + ' · đang học ' + c.learning + ' · chưa học ' + (c.total - c.mature - c.young - c.learning - c.susp) + (c.susp ? ' · tạm ngưng ' + c.susp : '') + '</p>'
+    + '<div class="acts"><button class="btn" id="ov-more">＋10 thẻ mới hôm nay</button><button class="btn" id="ov-br">Duyệt</button><button class="btn" id="ov-opt">Tùy chọn</button><button class="btn seal" id="ov-go">Học ngay</button></div>');
+  m.querySelector('#ov-go').onclick = () => { closeModal(); startStudy(id); };
+  m.querySelector('#ov-opt').onclick = () => deckOptions(id);
+  m.querySelector('#ov-br').onclick = () => { closeModal(); BR.deck = id; BR.page = 0; go('duyet'); };
+  m.querySelector('#ov-more').onclick = () => { const td = today(); if (!S.extra || S.extra.day !== td) S.extra = {day:td, d:{}}; S.extra.d[id] = (S.extra.d[id] || 0) + 10; dirty('meta'); save(); toast('Đã thêm 10 thẻ mới cho hôm nay.'); overview(id); };
+}
+function newDeckDialog(done) {
+  const m = modal('<h2>Tạo bộ riêng</h2><div class="field"><label for="nd-name">Tên bộ</label><input id="nd-name" maxlength="60" placeholder="Ví dụ: Từ khách sạn – lễ tân"></div><div class="acts"><button class="btn" data-close>Hủy</button><button class="btn pri" id="nd-ok">Tạo</button></div>');
+  const ok = () => { const v = m.querySelector('#nd-name').value.trim(); if (!v) return; const id = 'my-' + randId(6); S.udecks[id] = {name:v, c:Date.now(), u:Date.now()}; dirty('meta'); save(); buildDecks(); closeModal(); toast('Đã tạo bộ "' + v + '".'); done && done(id); };
+  m.querySelector('#nd-ok').onclick = ok; m.querySelector('#nd-name').onkeydown = e => { if (e.key === 'Enter') ok(); };
+}
+function deckOptions(id) {
+  const o = opts(id), own = S.dopts[id] || {};
+  const f = (k, label, type, extra) => '<div class="field"><label for="o-' + k + '">' + label + (k in own ? ' <span class="small cl">· riêng bộ này</span>' : '') + '</label>' + (type === 'sel' ? '<select id="o-' + k + '">' + extra.map(([v, t]) => '<option value="' + v + '"' + (String(o[k]) === v ? ' selected' : '') + '>' + t + '</option>').join('') + '</select>' : '<input id="o-' + k + '" ' + (type === 'num' ? 'type="number" inputmode="numeric" min="0"' : '') + ' value="' + esc(o[k]) + '">') + '</div>';
+  const m = modal('<h2>Tùy chọn: ' + esc(DECKS.get(id).name) + '</h2><p class="small muted" style="margin-top:0">Áp dụng cho bộ này và các bộ con. Bộ cha giới hạn tổng số thẻ khi bạn học từ bộ cha.</p>'
+    + '<div class="opts">' + f('newDay', 'Thẻ mới mỗi ngày', 'num') + f('revDay', 'Ôn tối đa mỗi ngày', 'num')
+    + f('tpl', 'Kiểu thẻ', 'sel', [['r', 'Hán → Việt (nhận diện)'], ['p', 'Việt → Hán (nhớ lại)'], ['rp', 'Cả hai chiều']])
+    + f('order', 'Thứ tự thẻ mới', 'sel', [['freq', 'Theo tần suất (thông dụng trước)'], ['random', 'Ngẫu nhiên']])
+    + f('mix', 'Thẻ mới so với thẻ ôn', 'sel', [['mix', 'Xen kẽ'], ['after', 'Sau khi ôn xong'], ['before', 'Trước thẻ ôn']])
+    + f('lsteps', 'Bước học (phút)', 'txt') + f('rsteps', 'Bước học lại (phút)', 'txt') + f('grad', 'Khoảng tốt nghiệp (ngày)', 'num') + f('easy', 'Khoảng khi bấm Dễ (ngày)', 'num')
+    + f('ease', 'Độ dễ khởi đầu (%)', 'num') + f('easyB', 'Thưởng Dễ (%)', 'num') + f('hardF', 'Hệ số Khó (%)', 'num') + f('mod', 'Hệ số khoảng (%)', 'num') + f('maxIvl', 'Khoảng tối đa (ngày)', 'num') + f('lapse', 'Khoảng mới sau khi quên (%)', 'num') + f('leech', 'Ngưỡng thẻ khó nhớ (lần quên)', 'num')
+    + f('leechAct', 'Khi thành thẻ khó nhớ', 'sel', [['tag', 'Chỉ gắn nhãn'], ['suspend', 'Gắn nhãn và tạm ngưng']]) + '</div>'
+    + '<label class="check"><input type="checkbox" id="o-bury"' + (o.bury ? ' checked' : '') + '> Chôn thẻ anh em (thẻ ngược cùng từ) đến hôm sau</label>'
+    + (S.udecks[id] ? '<div class="sec"><div class="field"><label for="o-name">Tên bộ</label><input id="o-name" maxlength="60" value="' + esc(S.udecks[id].name) + '"></div><button class="btn sm seal" id="o-del">Xóa bộ (chuyển thẻ về Sổ tay)</button></div>' : '')
+    + '<div class="acts"><button class="btn" id="o-reset">Dùng mặc định</button><button class="btn" data-close>Hủy</button><button class="btn pri" id="o-save">Lưu</button></div>', true);
+  m.querySelector('#o-save').onclick = () => {
+    const nv = {};
+    for (const k of Object.keys(DEF_OPT)) {
+      const el = m.querySelector('#o-' + k); if (!el) continue;
+      let v = el.type === 'checkbox' ? el.checked : el.value;
+      if (typeof DEF_OPT[k] === 'number') { v = Math.max(0, Number(v) || 0); }
+      const parentVal = (() => { const p = DECKS.get(id).parent; return p ? opts(p)[k] : {...DEF_OPT, ...(S.dopts.all || {})}[k]; })();
+      if (String(v) !== String(parentVal)) nv[k] = v;
+    }
+    if (nv.ease !== undefined && nv.ease < 130) nv.ease = 130;
+    const nm = m.querySelector('#o-name'); if (nm && nm.value.trim() && nm.value.trim() !== S.udecks[id].name) { S.udecks[id] = {...S.udecks[id], name:nm.value.trim(), u:Date.now()}; buildDecks(); }
+    S.dopts = {...S.dopts, [id]:nv, u:Date.now()}; if (!Object.keys(nv).length) delete S.dopts[id];
+    dirty('meta'); save(); closeModal(); toast('Đã lưu tùy chọn.'); if (route() === 'bo-the') renderDecks();
+  };
+  const od = m.querySelector('#o-del'); if (od) od.onclick = () => ask('Xóa bộ "' + S.udecks[id].name + '"?', 'Các thẻ trong bộ được chuyển về Sổ tay, tiến độ giữ nguyên.', 'Xóa bộ', () => {
+    const now = Date.now();
+    for (const k in S.unotes) if (S.unotes[k].deck === id) { S.unotes[k] = {...S.unotes[k], deck:'my-0', u:now}; dirty(nbucketOf(k)); }
+    S.udecks[id] = {...S.udecks[id], del:1, u:now}; dirty('meta'); save(); buildDecks(); toast('Đã xóa bộ.'); if (route() === 'bo-the') renderDecks();
+  }, true);
+  m.querySelector('#o-reset').onclick = () => { S.dopts = {...S.dopts, u:Date.now()}; delete S.dopts[id]; dirty('meta'); save(); closeModal(); toast('Bộ này dùng lại tùy chọn mặc định.'); if (route() === 'bo-the') renderDecks(); };
+}
+
+/* ================= MÀN HỌC ================= */
+function startStudy(id) { SESSION = buildSession(id); if (location.hash === '#hoc') renderStudy(); else location.hash = 'hoc'; }
+function renderStudy() {
+  if (!SESSION) { go('bo-the'); return; }
+  const s = SESSION; clearTimeout(s.timer);
+  if (!s.cur) { s.cur = nextCard(); s.shown = false; }
+  const cid = s.cur, td = today(), now = Date.now();
+  const L = learningIn(s.id); const lrnToday = L.filter(x => x[1] < dayStartMs(td + 1)).length;
+  const kind = cid ? (S.cards[cid] && S.cards[cid].t ? (S.cards[cid].t === 2 ? 'r' : 'l') : 'n') : '';
+  const cnt = '<div class="counts" aria-label="Còn lại"><span class="cn">' + (kind === 'n' ? '<u>' + s.newQ.length + '</u>' : s.newQ.length) + '</span><span class="cl">' + (kind === 'l' ? '<u>' + lrnToday + '</u>' : lrnToday) + '</span><span class="cd">' + (kind === 'r' ? '<u>' + s.revQ.length + '</u>' : s.revQ.length) + '</span></div>';
+  const top = '<div class="sbar"><a class="btn sm ghost" href="#bo-the">← Bộ thẻ</a><b>' + esc(DECKS.get(s.id).name) + '</b>' + cnt + '<button class="btn sm" id="st-undo"' + (UNDO.length ? '' : ' disabled') + ' title="Hoàn tác (Z)">↶ Hoàn tác</button><button class="btn sm" id="st-more" aria-label="Thêm thao tác">⋯</button></div>';
+  if (!cid) {
+    const wait = L.length ? L[0][1] : 0; const mins = wait ? Math.max(1, Math.ceil((wait - now) / MIN)) : 0;
+    app.innerHTML = top + '<div class="done"><div class="seal">' + (L.length ? '待' : '好') + '</div><h2>' + (L.length ? 'Còn ' + L.length + ' thẻ đang học, thẻ kế tiếp đến sau ' + mins + ' phút' : 'Xong phần hôm nay của bộ này') + '</h2><p class="muted">' + (L.length ? 'Nghỉ một chút rồi quay lại, hoặc học bộ khác.' : 'Ôn cố nhi tri tân — quay lại vào ngày mai. Muốn học thêm, mở bộ và bấm "＋10 thẻ mới hôm nay".') + '</p><div class="row" style="justify-content:center;margin-top:16px"><a class="btn" href="#bo-the">Về danh sách</a>' + (L.length ? '<button class="btn pri" id="st-ahead">Học trước ngay</button>' : '<button class="btn" id="st-more10">＋10 thẻ mới</button>') + '</div></div>';
+    const a = $('#st-ahead'); if (a) a.onclick = () => { s.cur = L[0][0]; s.shown = false; renderStudy(); };
+    if (L.length) s.timer = setTimeout(() => { if (SESSION === s && route() === 'hoc' && !s.cur && !$('#scrim')) renderStudy(); }, Math.max(1000, wait - S.set.learnAhead * MIN - now + 500));
+    const b = $('#st-more10'); if (b) b.onclick = () => { if (!S.extra || S.extra.day !== td) S.extra = {day:td, d:{}}; S.extra.d[s.id] = (S.extra.d[s.id] || 0) + 10; dirty('meta'); save(); SESSION = buildSession(s.id); renderStudy(); };
+    bindStudyTop(); return;
+  }
+  showCard(cid, top);
+}
+function cardFront(n, tpl) {
+  const v = view(n);
+  const meta = '<div class="meta"><span>' + esc(levelText(v)) + '</span><span>' + esc(posText(v.pos)) + '</span></div>';
+  if (tpl === 'p') {
+    return meta + '<div class="prompt">' + esc((v.vi || v.en || '').split(' ‖ ').map(x => x.replace(/^[^:]{1,14}:\s/, '')).join(' / ')) + '</div>' + (S.set.hvFront && v.hv ? '<div class="hvx">' + esc(v.hv) + '</div>' : '') + '<p class="hint">Nhớ lại chữ Hán và pinyin</p>';
+  }
+  return meta + '<div class="' + wordClass(v.w) + '" lang="zh-CN">' + esc(v.w) + '</div>' + (S.set.pyFront ? '<div class="py' + (S.set.tone ? '' : ' notone') + '">' + pyHTML(v.py) + '</div>' : '') + (S.set.hvFront && v.hv ? '<div class="hvx">' + esc(v.hv) + '</div>' : '');
+}
+function cardBack(n) {
+  const v = view(n);
+  const meta = '<div class="meta"><span>' + esc(levelText(v)) + '</span><span>' + esc(posText(v.pos)) + '</span></div>';
+  const chips = [];
+  if (v.cls) chips.push('Lượng từ: ' + v.cls);
+  if (v.trad && v.trad !== v.w) chips.push('Phồn thể: ' + v.trad);
+  if (isMarked(n.id)) chips.push('★ Đã đánh dấu');
+  const extra = [];
+  if (v.note) extra.push('<div class="note">' + esc(v.note) + '</div>');
+  if (v.exz) extra.push('<div class="ex"><div class="hz" lang="zh-CN">' + esc(v.exz) + ' <button class="say" data-say="' + esc(v.exz) + '" aria-label="Đọc ví dụ" style="width:34px;height:34px">' + SPK + '</button></div>' + (v.exv ? '<div class="muted">' + esc(v.exv) + '</div>' : '') + '</div>');
+  return meta + '<div class="' + wordClass(v.w) + (S.set.tone ? '' : ' notone') + '" lang="zh-CN">' + (S.set.tone ? hzHTML(v.w, v.py) : esc(v.w)) + '</div>'
+    + '<div class="py' + (S.set.tone ? '' : ' notone') + '">' + pyHTML(v.py) + '<button class="say" data-say="' + esc(v.w) + '" aria-label="Phát âm">' + SPK + '</button></div>'
+    + (v.hv ? '<div class="hvx">' + esc(v.hv) + '</div>' : '') + '<hr class="sep">'
+    + '<div class="vi">' + viHTML(v.vi || v.en) + '</div>' + (S.set.en && v.en && v.vi ? '<div class="en">' + esc(v.en) + '</div>' : '')
+    + (extra.length ? '<div class="extra">' + extra.join('') + '</div>' : '')
+    + (chips.length ? '<div class="chips">' + chips.map(c => '<span class="chip">' + esc(c) + '</span>').join('') + '</div>' : '');
+}
+function showCard(cid, top) {
+  const s = SESSION, n = noteOf(cid), tpl = cid.slice(-1);
+  if (!n) { s.newQ = s.newQ.filter(x => x !== cid); s.revQ = s.revQ.filter(x => x !== cid); s.cur = null; s.shown = false; renderStudy(); return; }
+  const now = Date.now(), td = today(), o = opts(noteDeck.get(n.id));
+  let body, btns;
+  if (!s.shown) {
+    body = cardFront(n, tpl);
+    btns = '<div class="ans one"><button class="show" id="st-show">Hiện đáp án <small style="color:inherit;opacity:.7">Phím cách</small></button></div>';
+  } else {
+    body = cardBack(n);
+    const prev = S.cards[cid] ? {...S.cards[cid]} : null;
+    const lab = e => ivlLabel(schedule(prev, e, now, td, o, cid), now, td);
+    btns = '<div class="ans"><button class="a1" data-e="1">Lại<small>' + lab(1) + '</small></button><button class="a2" data-e="2">Khó<small>' + lab(2) + '</small></button><button class="a3" data-e="3">Được<small>' + lab(3) + '</small></button><button class="a4" data-e="4">Dễ<small>' + lab(4) + '</small></button></div>';
+  }
+  const mark = isMarked(n.id);
+  app.innerHTML = top + '<div class="stage"><article class="card flip">' + (mark ? '<span class="stamp" title="Đã đánh dấu">记</span>' : '') + body + '</article></div>' + btns
+    + '<p class="kb">Phím: cách = hiện / Được · 1 Lại · 2 Khó · 3 Được · 4 Dễ · R đọc · Z hoàn tác · E sửa · M đánh dấu · − chôn · @ tạm ngưng</p>';
+  if (!s.shown && S.set.auto === 'front' && tpl === 'r') speak(view(n).w);
+  bindStudyTop();
+  const sh = $('#st-show'); if (sh) sh.onclick = () => reveal();
+  for (const b of app.querySelectorAll('[data-e]')) b.onclick = () => grade(+b.dataset.e);
+  for (const b of app.querySelectorAll('[data-say]')) b.onclick = () => speak(b.dataset.say);
+}
+function reveal() { const s = SESSION; if (!s || !s.cur || s.shown) return; s.shown = true; const n = noteOf(s.cur); renderStudy(); if (n && (S.set.auto === 'back' || (S.set.auto === 'front' && s.cur.slice(-1) === 'p'))) speak(view(n).w); }
+function grade(e) {
+  const s = SESSION; if (!s || !s.cur || !s.shown) return;
+  const cid = s.cur;
+  answer(cid, e);
+  s.newQ = s.newQ.filter(x => x !== cid); s.revQ = s.revQ.filter(x => x !== cid);
+  s.n++; s.last = cid; s.cur = null; s.shown = false; s.t0 = Date.now();
+  renderStudy();
+}
+function bindStudyTop() {
+  const u = $('#st-undo'); if (u) u.onclick = () => doUndo();
+  const m = $('#st-more'); if (m) m.onclick = () => studyMenu();
+}
+function doUndo() { const cid = undo(); if (!cid || !SESSION) return; SESSION.cur = cid; SESSION.shown = true; SESSION.n = Math.max(0, SESSION.n - 1); renderStudy(); toast('Đã hoàn tác.'); }
+function studyMenu() {
+  const s = SESSION; const cid = s && s.cur; const n = cid && noteOf(cid);
+  const m = modal('<h2>Thao tác</h2><div style="display:grid;gap:8px">'
+    + (cid ? '<button class="btn" id="m-edit">Sửa thẻ (E)</button><button class="btn" id="m-mark">' + (isMarked(n.id) ? 'Bỏ đánh dấu' : 'Đánh dấu ★') + ' (M)</button><button class="btn" id="m-bury">Chôn đến mai (-)</button><button class="btn" id="m-susp">Tạm ngưng thẻ (@)</button>' : '')
+    + '<label class="check"><input type="checkbox" id="m-py"' + (S.set.pyFront ? ' checked' : '') + '> Hiện pinyin ở mặt trước</label><label class="check"><input type="checkbox" id="m-hv"' + (S.set.hvFront ? ' checked' : '') + '> Hiện âm Hán Việt ở mặt trước</label>'
+    + '</div><div class="acts"><button class="btn" data-close>Đóng</button></div>');
+  const on = (id, f) => { const b = m.querySelector(id); if (b) b.onclick = f; };
+  on('#m-edit', () => { closeModal(); editNote(n.id, () => renderStudy()); });
+  on('#m-mark', () => { closeModal(); toggleMark(n.id); renderStudy(); });
+  on('#m-bury', () => { closeModal(); buryCard(cid); });
+  on('#m-susp', () => { closeModal(); suspendCur(); });
+  m.querySelector('#m-py').onchange = e => { S.set.pyFront = e.target.checked; S.set.u = Date.now(); dirty('meta'); save(); if (SESSION) renderStudy(); };
+  m.querySelector('#m-hv').onchange = e => { S.set.hvFront = e.target.checked; S.set.u = Date.now(); dirty('meta'); save(); if (SESSION) renderStudy(); };
+}
+function isMarked(nid) { const m = S.marks[nid]; return !!(m && m.m); }
+function toggleMark(nid) { const cur = isMarked(nid); S.marks[nid] = {m:cur ? 0 : 1, u:Date.now()}; dirty('meta'); save(); toast(cur ? 'Đã bỏ đánh dấu.' : 'Đã đánh dấu ★'); }
+function buryCard(cid) { const c = S.cards[cid]; if (c && c.t) setCardFlag(cid, {bd:today()}); else { const td = today(); if (!S.bury || S.bury.day !== td) S.bury = {day:td, n:{}}; const nid = cid.slice(0, cid.lastIndexOf('|')); S.bury.n[nid] = '#'; save(); } SESSION.newQ = SESSION.newQ.filter(x => x !== cid); SESSION.revQ = SESSION.revQ.filter(x => x !== cid); SESSION.cur = null; SESSION.shown = false; toast('Đã chôn thẻ đến ngày mai.'); renderStudy(); }
+function suspendCur() { const cid = SESSION.cur; setCardFlag(cid, {su:1}); SESSION.cur = null; SESSION.shown = false; toast('Đã tạm ngưng. Bỏ tạm ngưng trong mục Duyệt.'); renderStudy(); }
+document.addEventListener('keydown', e => {
+  if ($('#scrim')) { if (e.key === 'Escape') closeModal(); return; }
+  if (route() !== 'hoc' || !SESSION) return;
+  if (e.target.closest('input,textarea,select')) return;
+  if (e.ctrlKey || e.metaKey || e.altKey) { if ((e.key === 'z' || e.key === 'Z') && !e.altKey) { e.preventDefault(); doUndo(); } return; }
+  const s = SESSION;
+  if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (!s.cur) return; if (!s.shown) reveal(); else grade(3); }
+  else if (/^[1-4]$/.test(e.key) && s.shown) { e.preventDefault(); grade(+e.key); }
+  else if (e.key === 'r' || e.key === 'R') { if (s.cur) speak(view(noteOf(s.cur)).w); }
+  else if (e.key === 'z' || e.key === 'Z') doUndo();
+  else if ((e.key === 'e' || e.key === 'E') && s.cur) editNote(noteOf(s.cur).id, () => renderStudy());
+  else if ((e.key === 'm' || e.key === 'M' || e.key === '*') && s.cur) { toggleMark(noteOf(s.cur).id); renderStudy(); }
+  else if (e.key === '-' && s.cur) buryCard(s.cur);
+  else if (e.key === '@' && s.cur) suspendCur();
+  else if (e.key === 'Escape') go('bo-the');
+});
+
+/* ================= SỬA THẺ ================= */
+function editNote(nid, done) {
+  const n = NOTES.get(nid); const v = view(n); const user = n.src === 'user';
+  const fld = (k, label, ta) => '<div class="field"><label for="e-' + k + '">' + label + '</label>' + (ta ? '<textarea id="e-' + k + '">' + esc(v[k] || '') + '</textarea>' : '<input id="e-' + k + '" value="' + esc(v[k] || '') + '">') + '</div>';
+  const deckSel = user ? '<div class="field"><label for="e-deck">Bộ</label><select id="e-deck">' + userDeckOptions(n.deck || 'my-0') + '</select></div>' : '';
+  const m = modal('<h2>Sửa thẻ</h2>' + (user ? fld('w', 'Hán tự') : '<p class="hz" style="font-size:32px;margin:0 0 8px" lang="zh-CN">' + esc(n.w) + '</p>')
+    + fld('py', 'Pinyin') + fld('hv', 'Âm Hán Việt') + fld('vi', 'Nghĩa tiếng Việt', true) + fld('en', 'Nghĩa tiếng Anh') + fld('note', 'Ghi chú', true) + fld('exz', 'Câu ví dụ (tiếng Trung)') + fld('exv', 'Dịch câu ví dụ') + deckSel
+    + '<div class="acts">' + (user ? '<button class="btn seal" id="e-del">Xóa thẻ</button>' : (S.edits[nid] ? '<button class="btn" id="e-rev">Khôi phục bản gốc</button>' : '')) + '<button class="btn" data-close>Hủy</button><button class="btn pri" id="e-ok">Lưu</button></div>', true);
+  m.querySelector('#e-ok').onclick = () => {
+    const vals = {}; for (const k of ['w', 'py', 'hv', 'vi', 'en', 'note', 'exz', 'exv']) { const el = m.querySelector('#e-' + k); if (el) vals[k] = el.value.trim(); }
+    if (user) { if (!vals.w) { toast('Cần có Hán tự.'); return; } const dk = m.querySelector('#e-deck').value; S.unotes[nid] = {...S.unotes[nid], ...vals, deck:dk, u:Date.now()}; dirty(nbucketOf(nid)); buildDecks(); }
+    else { const diff = {}; for (const k in vals) if ((vals[k] || '') !== (n[k] || '')) diff[k] = vals[k]; if (Object.keys(diff).length) S.edits[nid] = {...diff, u:Date.now()}; else S.edits[nid] = {u:Date.now()}; dirty('meta'); }
+    HAY.delete(nid); save(); closeModal(); toast('Đã lưu.'); done && done();
+  };
+  const del = m.querySelector('#e-del'); if (del) del.onclick = () => ask('Xóa thẻ này?', 'Thẻ và tiến độ học của nó sẽ bị xóa.', 'Xóa', () => { S.unotes[nid] = {...S.unotes[nid], del:1, u:Date.now()}; dirty(nbucketOf(nid)); NOTES.delete(nid); buildDecks(); save(); if (SESSION) { SESSION.cur = null; SESSION.shown = false; } toast('Đã xóa.'); done && done(); }, true);
+  const rev = m.querySelector('#e-rev'); if (rev) rev.onclick = () => { S.edits[nid] = {u:Date.now()}; HAY.delete(nid); dirty('meta'); save(); closeModal(); toast('Đã khôi phục.'); done && done(); };
+}
+function userDeckOptions(sel) { return leaves('my').map(id => '<option value="' + id + '"' + (id === sel ? ' selected' : '') + '>' + esc(DECKS.get(id).name) + '</option>').join(''); }
+
+/* ================= MÀN THÊM ================= */
+let CHARPY = null, CHARHV = null;
+function buildCharMaps() {
+  if (CHARPY) return; CHARPY = new Map(); CHARHV = new Map(); const cp = {}, ch = {};
+  for (const n of hskNotes) {
+    const py = n.py.split(' / ')[0].split(/\s+/), hv = n.hv.split(' / ')[0].split(/\s+/), cs = [...n.w];
+    if (cs.length !== py.length) continue;
+    cs.forEach((c, i) => { if (!isHan(c)) return; const k = c + '\t' + py[i]; cp[k] = (cp[k] || 0) + 1; if (hv.length === cs.length) { const h = c + '\t' + hv[i]; ch[h] = (ch[h] || 0) + 1; } });
+  }
+  const best = (obj, map) => { for (const k in obj) { const [c, v] = k.split('\t'); const cur = map.get(c); if (!cur || obj[k] > cur[1]) map.set(c, [v, obj[k]]); } };
+  best(cp, CHARPY); best(ch, CHARHV);
+}
+function guess(w, map) { buildCharMaps(); const out = []; for (const c of w) { if (!isHan(c)) { if (c.trim()) out.push(c); continue; } const v = map.get(c); out.push(v ? v[0] : '?'); } return out.join(' '); }
+const byWord = () => { const m = new Map(); for (const n of NOTES.values()) { if (!m.has(n.w)) m.set(n.w, []); m.get(n.w).push(n); } return m; };
+function renderAdd() {
+  app.innerHTML = '<h1>Thêm từ, cụm từ mới</h1><p class="sub">Thêm từ bạn gặp trong công việc, phim, sách. Pinyin và âm Hán Việt có thể tự gợi ý từ dữ liệu HSK — nhớ kiểm tra chữ đa âm.</p>'
+    + '<div class="two"><form class="panel" id="addf" autocomplete="off"><h2>Một thẻ</h2>'
+    + '<div class="field"><label for="a-w">Hán tự *</label><input id="a-w" lang="zh-CN" required placeholder="Ví dụ: 出片"></div><div id="a-found"></div>'
+    + '<div class="field"><label for="a-py">Pinyin</label><div class="row" style="flex-wrap:nowrap"><input id="a-py" placeholder="chū piàn"><button type="button" class="btn sm" id="a-gpy">Gợi ý</button></div></div>'
+    + '<div class="field"><label for="a-hv">Âm Hán Việt</label><div class="row" style="flex-wrap:nowrap"><input id="a-hv" placeholder="xuất phiến"><button type="button" class="btn sm" id="a-ghv">Gợi ý</button></div></div>'
+    + '<div class="field"><label for="a-vi">Nghĩa tiếng Việt *</label><textarea id="a-vi" required style="min-height:70px"></textarea></div>'
+    + '<div class="field"><label for="a-note">Ghi chú (sắc thái, nghĩa ngầm)</label><textarea id="a-note" style="min-height:70px"></textarea></div>'
+    + '<div class="field"><label for="a-exz">Câu ví dụ</label><input id="a-exz" lang="zh-CN"></div><div class="field"><label for="a-exv">Dịch câu ví dụ</label><input id="a-exv"></div>'
+    + '<div class="field"><label for="a-deck">Vào bộ</label><div class="row" style="flex-wrap:nowrap"><select id="a-deck">' + userDeckOptions(S.set.lastDeck || 'my-0') + '</select><button type="button" class="btn sm" id="a-nd">＋ Bộ mới</button></div></div>'
+    + '<button class="btn pri" type="submit">Thêm thẻ</button></form>'
+    + '<div class="panel"><h2>Nhập nhiều dòng</h2><p class="small muted" style="margin-top:0">Mỗi dòng một thẻ: <b>Hán tự | pinyin | nghĩa | ghi chú</b> (dấu | hoặc Tab). Chỉ Hán tự và nghĩa là bắt buộc; pinyin trống sẽ được gợi ý.</p>'
+    + '<div class="field"><label for="b-txt">Danh sách</label><textarea id="b-txt" style="min-height:200px" lang="zh-CN" placeholder="打卡 | dǎ kǎ | check-in điểm nổi tiếng\n出片 | | lên ảnh đẹp | dùng khi quảng bá khách sạn"></textarea></div>'
+    + '<div class="field"><label for="b-deck">Vào bộ</label><select id="b-deck">' + userDeckOptions(S.set.lastDeck || 'my-0') + '</select></div><button class="btn" id="b-go">Nhập</button><p class="small muted" id="b-res"></p></div></div>';
+  const W = $('#a-w'), F = $('#a-found');
+  W.oninput = () => {
+    const w = W.value.trim(); if (!w) { F.innerHTML = ''; return; }
+    const hits = (byWord().get(w) || []);
+    F.innerHTML = hits.length ? '<div class="found">Đã có: ' + hits.map(n => '<b>' + esc(DECKS.get(noteDeck.get(n.id))?.name || '') + '</b> · ' + esc(n.py) + ' — ' + esc((view(n).vi || '').slice(0, 60))).join('<br>') + '</div>' : '';
+  };
+  $('#a-gpy').onclick = () => { if (W.value.trim()) $('#a-py').value = guess(W.value.trim(), CHARPY || (buildCharMaps(), CHARPY)); };
+  $('#a-ghv').onclick = () => { if (W.value.trim()) $('#a-hv').value = guess(W.value.trim(), CHARHV || (buildCharMaps(), CHARHV)); };
+  $('#a-nd').onclick = () => newDeckDialog(id => { for (const s of ['#a-deck', '#b-deck']) $(s).innerHTML = userDeckOptions(id); });
+  $('#addf').onsubmit = e => {
+    e.preventDefault();
+    const w = W.value.trim(), vi = $('#a-vi').value.trim(); if (!w || !vi) { toast('Cần Hán tự và nghĩa tiếng Việt.'); return; }
+    const deck = $('#a-deck').value; S.set.lastDeck = deck;
+    const py = $('#a-py').value.trim() || guess(w, (buildCharMaps(), CHARPY)), hv = $('#a-hv').value.trim() || guess(w, CHARHV);
+    addUserNote({w, py, hv, vi, note:$('#a-note').value.trim(), exz:$('#a-exz').value.trim(), exv:$('#a-exv').value.trim(), deck});
+    toast('Đã thêm "' + w + '" vào ' + DECKS.get(deck).name + '.');
+    for (const id of ['#a-w', '#a-py', '#a-hv', '#a-vi', '#a-note', '#a-exz', '#a-exv']) $(id).value = ''; F.innerHTML = ''; W.focus();
+  };
+  $('#b-go').onclick = () => {
+    const deck = $('#b-deck').value; const lines = $('#b-txt').value.split(/\r?\n/); let ok = 0, skip = 0;
+    const exist = new Set((DECKS.get(deck).notes || []).map(n => n.w));
+    for (const ln of lines) {
+      const f = ln.split(/\t|\|/).map(x => x.trim()); if (!f[0]) continue;
+      if (!f[2] || exist.has(f[0])) { skip++; continue; }
+      addUserNote({w:f[0], py:f[1] || guess(f[0], (buildCharMaps(), CHARPY)), hv:guess(f[0], CHARHV), vi:f[2], note:f[3] || '', exz:'', exv:'', deck}, true); exist.add(f[0]); ok++;
+    }
+    buildDecks(); save();
+    $('#b-res').textContent = 'Đã nhập ' + ok + ' thẻ' + (skip ? ', bỏ qua ' + skip + ' dòng (thiếu nghĩa hoặc đã có trong bộ).' : '.');
+    if (ok) $('#b-txt').value = '';
+  };
+}
+function addUserNote(v, batch) {
+  const id = 'u:' + Date.now().toString(36) + randId(4);
+  S.unotes[id] = {...v, c:Date.now(), u:Date.now()};
+  dirty(nbucketOf(id)); if (!batch) { buildDecks(); save(); }
+  return id;
+}
+
+/* ================= MÀN DUYỆT ================= */
+const BR = {q:'', deck:'', st:'', page:0};
+const HAY = new Map();
+function hayOf(n) { let h = HAY.get(n.id); if (h === undefined) { const v = view(n); h = v.w + ' ' + (v.trad || '') + ' ' + norm(v.py) + ' ' + norm(v.py).replace(/\s+/g, '') + ' ' + norm(v.hv) + ' ' + norm(v.vi) + ' ' + norm(v.en) + ' ' + norm(v.note); HAY.set(n.id, h); } return h; }
+const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').toLowerCase();
+function renderBrowse() {
+  const deckOpts = [['', 'Tất cả bộ']]; const walk = (id, dep) => { deckOpts.push([id, ' '.repeat(dep * 3) + DECKS.get(id).name]); DECKS.get(id).children.forEach(c => walk(c, dep + 1)); }; ROOTS.forEach(r => walk(r, 0));
+  app.innerHTML = '<h1>Duyệt thẻ</h1><p class="sub">Tìm theo chữ Hán, pinyin (không dấu cũng được), âm Hán Việt hoặc nghĩa. Bấm một dòng để xem, sửa, tạm ngưng hay đặt lại.</p>'
+    + '<div class="tools"><input id="br-q" type="search" placeholder="Ví dụ: 面子, mianzi, diện tử, thể diện" value="' + esc(BR.q) + '"><select id="br-d">' + deckOpts.map(([v, t]) => '<option value="' + v + '"' + (v === BR.deck ? ' selected' : '') + '>' + esc(t) + '</option>').join('') + '</select>'
+    + '<select id="br-s">' + [['', 'Mọi trạng thái'], ['new', 'Mới'], ['lrn', 'Đang học'], ['rev', 'Đang ôn'], ['due', 'Đến hạn'], ['today', 'Đã học hôm nay'], ['susp', 'Tạm ngưng'], ['mark', 'Đánh dấu ★'], ['leech', 'Khó nhớ'], ['edit', 'Đã sửa']].map(([v, t]) => '<option value="' + v + '"' + (v === BR.st ? ' selected' : '') + '>' + t + '</option>').join('') + '</select></div><div id="br-out"></div>';
+  let qt = 0;
+  $('#br-q').oninput = e => { clearTimeout(qt); qt = setTimeout(() => { BR.q = e.target.value; BR.page = 0; browseList(); }, 200); };
+  $('#br-d').onchange = e => { BR.deck = e.target.value; BR.page = 0; browseList(); };
+  $('#br-s').onchange = e => { BR.st = e.target.value; BR.page = 0; browseList(); };
+  browseList();
+}
+function browseList() {
+  const td = today(); const q = norm(BR.q.trim()); const qn = q.replace(/\s+/g, '');
+  const ls = BR.deck ? new Set(leaves(BR.deck)) : null;
+  const res = [];
+  for (const [nid, dk] of noteDeck) {
+    if (ls && !ls.has(dk)) continue;
+    const n = NOTES.get(nid); if (!n) continue; const v = view(n);
+    if (q) { const hay = hayOf(n); if (!hay.includes(q) && !hay.includes(qn) && !hay.includes(BR.q.trim())) continue; }
+    const tp = tplsOf(dk); const cid = nid + '|' + tp[0]; const c = S.cards[cid];
+    if (BR.st) {
+      const all = tp.map(t => S.cards[nid + '|' + t]);
+      const ok = {new:() => !c || !c.t, lrn:() => all.some(x => x && (x.t === 1 || x.t === 3)), rev:() => all.some(x => x && x.t === 2), due:() => all.some(x => x && x.t === 2 && x.d <= td), today:() => all.some(x => x && (x.fd === td || x.rd === td || dayOf(x.u) === td && x.t)), susp:() => all.some(x => x && x.su), mark:() => isMarked(nid), leech:() => all.some(x => x && x.lc), edit:() => S.edits[nid] && Object.keys(S.edits[nid]).length > 1}[BR.st];
+      if (!ok()) continue;
+    }
+    res.push([n, dk, cid]);
+  }
+  if (q) res.sort((a, b) => (a[0].w === BR.q.trim() ? -1 : 0) - (b[0].w === BR.q.trim() ? -1 : 0));
+  const per = 50, pages = Math.max(1, Math.ceil(res.length / per)); BR.page = Math.min(BR.page, pages - 1);
+  const slice = res.slice(BR.page * per, BR.page * per + per);
+  $('#br-out').innerHTML = res.length ? '<div class="scroll"><table class="list stack"><thead><tr><th>Từ</th><th>Pinyin</th><th>Nghĩa</th><th class="hide-s">Bộ</th><th>Trạng thái</th></tr></thead><tbody>'
+    + slice.map(([n, dk, cid]) => { const v = view(n); const [st, cl] = stateOf(cid, td); return '<tr data-n="' + esc(n.id) + '"><td class="hz" lang="zh-CN">' + esc(v.w) + (isMarked(n.id) ? ' <span class="small" style="color:var(--seal)">★</span>' : '') + '</td><td class="nw">' + pyHTML(v.py) + '</td><td>' + esc((v.vi || v.en || '').replace(/ ‖ /g, ' / ').slice(0, 90)) + '</td><td class="hide-s small muted">' + esc(shortDeck(dk)) + '</td><td><span class="st ' + cl + '">' + esc(st) + '</span></td></tr>'; }).join('')
+    + '</tbody></table></div><div class="pager"><span class="muted small">' + res.length.toLocaleString('vi') + ' thẻ · trang ' + (BR.page + 1) + '/' + pages + '</span><div class="row"><button class="btn sm" id="pg-p"' + (BR.page ? '' : ' disabled') + '>← Trước</button><button class="btn sm" id="pg-n"' + (BR.page < pages - 1 ? '' : ' disabled') + '>Sau →</button></div></div>'
+    : '<div class="empty">Không có thẻ nào khớp. Thử bỏ dấu, gõ pinyin liền (mianzi) hoặc đổi bộ lọc.</div>';
+  const p = $('#pg-p'), nx = $('#pg-n'); if (p) p.onclick = () => { BR.page--; browseList(); }; if (nx) nx.onclick = () => { BR.page++; browseList(); };
+  const tb = $('#br-out tbody'); if (tb) tb.onclick = e => { const tr = e.target.closest('tr[data-n]'); if (tr) noteDetail(tr.dataset.n); };
+}
+function noteDetail(nid) {
+  const n = NOTES.get(nid), dk = noteDeck.get(nid), td = today(); const tp = tplsOf(dk);
+  const cards = tp.map(t => [nid + '|' + t, t]);
+  const info = cards.map(([cid, t]) => { const c = S.cards[cid]; const [st] = stateOf(cid, td); return '<dt>' + (t === 'r' ? 'Hán → Việt' : 'Việt → Hán') + '</dt><dd>' + esc(st) + (c && c.t ? ' · độ dễ ' + (c.e / 10) + '% · ' + c.r + ' lần ôn · quên ' + (c.l || 0) + ' lần' + (c.t === 2 ? ' · hạn ' + dateLabel(c.d) : '') + (c.lc ? ' · khó nhớ' : '') : '') + '</dd>'; }).join('');
+  const anySusp = cards.some(([cid]) => S.cards[cid] && S.cards[cid].su);
+  const m = modal('<article class="card" style="box-shadow:none;border:0;padding:0;min-height:0">' + cardBack(n) + '</article><dl class="kv"><dt>Bộ</dt><dd>' + esc(deckPath(dk)) + '</dd>' + info + '</dl>'
+    + '<div class="acts"><button class="btn" id="d-mark">' + (isMarked(nid) ? 'Bỏ ★' : 'Đánh dấu ★') + '</button><button class="btn" id="d-susp">' + (anySusp ? 'Bỏ tạm ngưng' : 'Tạm ngưng') + '</button><button class="btn" id="d-reset">Đặt lại về mới</button><button class="btn" id="d-edit">Sửa</button><button class="btn pri" data-close>Đóng</button></div>', true);
+  for (const b of m.querySelectorAll('[data-say]')) b.onclick = () => speak(b.dataset.say);
+  m.querySelector('#d-mark').onclick = () => { toggleMark(nid); noteDetail(nid); browseList(); };
+  m.querySelector('#d-susp').onclick = () => { for (const [cid] of cards) setCardFlag(cid, {su:anySusp ? 0 : 1}); noteDetail(nid); browseList(); };
+  m.querySelector('#d-reset').onclick = () => ask('Đặt lại thẻ này về mới?', 'Lịch ôn và số lần học của thẻ sẽ bị xóa.', 'Đặt lại', () => { for (const [cid] of cards) resetCard(cid); browseList(); toast('Đã đặt lại.'); });
+  m.querySelector('#d-edit').onclick = () => editNote(nid, () => { browseList(); });
+}
+
+/* ================= MÀN THỐNG KÊ ================= */
+function bindTip(el) {
+  const tip = $('#tip');
+  el.onmousemove = e => { const t = e.target.closest('[data-tip]'); if (!t) { tip.style.display = 'none'; return; } tip.textContent = t.getAttribute('data-tip'); tip.style.display = 'block'; const w = tip.offsetWidth; tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, e.clientX + 12)) + 'px'; tip.style.top = (e.clientY + 16) + 'px'; };
+  el.onmouseleave = () => { tip.style.display = 'none'; };
+  el.onclick = e => { const t = e.target.closest('[data-tip]'); if (t) toast(t.getAttribute('data-tip')); };
+}
+function renderStats() {
+  const C = computeCounts(), td = today();
+  const hist = {}; for (const dv in S.hist) for (const d in S.hist[dv]) { const h = S.hist[dv][d]; const t = hist[d] = hist[d] || [0, 0, 0, 0]; for (let i = 0; i < 4; i++) t[i] += h[i]; }
+  const fc = new Array(31).fill(0);
+  for (const cid in S.cards) { const c = S.cards[cid]; if (c.t === 2 && !c.su) { const k = Math.max(0, c.d - td); if (k <= 30) fc[k]++; } else if ((c.t === 1 || c.t === 3) && !c.su) fc[0]++; }
+  const last30 = Array.from({length:30}, (_, i) => hist[td - i] || [0, 0, 0, 0]);
+  const sum30 = last30.reduce((a, h) => a + h[0], 0), again30 = last30.reduce((a, h) => a + h[1], 0), new30 = last30.reduce((a, h) => a + h[2], 0), ms30 = last30.reduce((a, h) => a + h[3], 0);
+  const studiedDays = last30.filter(h => h[0] > 0).length;
+  const rowsP = [];
+  const prow = (id, dep) => { const c = C.get(id), d = DECKS.get(id); const tot = c.total || 1; const nw = c.total - c.mature - c.young - c.learning - c.susp; const pct = x => (x / tot * 100).toFixed(2) + '%';
+    rowsP.push('<tr><td style="padding-left:' + (8 + dep * 16) + 'px;font-weight:' + (dep ? 500 : 700) + '">' + esc(d.name) + '</td><td style="min-width:120px;width:30%"><div class="bar"><i style="width:' + pct(c.mature) + ';background:var(--s4)"></i><i style="width:' + pct(c.young) + ';background:var(--s3)"></i><i style="width:' + pct(c.learning) + ';background:var(--s2)"></i><i style="width:' + pct(nw) + ';background:var(--s1);opacity:.28"></i></div></td><td class="num" style="text-align:right">' + c.mature + '</td><td class="num" style="text-align:right">' + c.young + '</td><td class="num" style="text-align:right">' + c.learning + '</td><td class="num" style="text-align:right">' + nw.toLocaleString('vi') + '</td></tr>'); };
+  for (const r of ROOTS) { prow(r, 0); for (const ch of DECKS.get(r).children) prow(ch, 1); }
+  const tomorrow = fc[1];
+  app.innerHTML = '<h1>' + (tomorrow ? 'Ngày mai có ' + tomorrow + ' thẻ đến hạn ôn' : 'Ngày mai chưa có thẻ nào đến hạn') + '</h1><p class="sub">30 ngày qua: học ' + studiedDays + ' ngày, ' + sum30.toLocaleString('vi') + ' lượt ôn, ' + new30 + ' thẻ mới, ' + Math.round(ms30 / 60000) + ' phút' + (sum30 ? ', đúng ' + Math.round((1 - again30 / sum30) * 100) + '%' : '') + '.</p>'
+    + '<div class="two"><section><h2>Dự báo ôn tập 30 ngày tới</h2><div class="fig" id="fc"><svg role="img" aria-label="Số thẻ đến hạn mỗi ngày trong 30 ngày tới"></svg></div><p class="small muted">Cột hôm nay gồm cả thẻ quá hạn và thẻ đang học.</p></section>'
+    + '<section><h2>Lịch học 26 tuần</h2><div class="heat" id="heat"></div><div class="legend"><span>Ít</span><span style="--c:light-dark(#b7e4c4,#1f4d2e)">1–20</span><span style="--c:light-dark(#6fcf8e,#2f7a45)">21–60</span><span style="--c:light-dark(#2ea25a,#3fa862)">61–150</span><span style="--c:light-dark(#11703a,#6ad890)">150+ lượt</span></div><p class="small muted" style="margin-top:12px">Chuỗi hiện tại: <b>' + streak() + ' ngày</b>.</p></section></div>'
+    + '<section class="sec"><h2>Tiến độ từng bộ</h2><div class="legend" style="margin:0 0 10px"><span style="--c:var(--s4)">Đã thuộc ≥21 ngày</span><span style="--c:var(--s3)">Đang ôn</span><span style="--c:var(--s2)">Đang học</span><span style="--c:color-mix(in srgb,var(--s1) 28%,var(--bg))">Chưa học</span></div><div class="scroll"><table class="list prog"><thead><tr><th>Bộ</th><th>Tỷ lệ</th><th style="text-align:right">Đã thuộc</th><th style="text-align:right">Đang ôn</th><th style="text-align:right">Đang học</th><th style="text-align:right">Chưa học</th></tr></thead><tbody>' + rowsP.join('') + '</tbody></table></div></section>';
+  const heat = $('#heat'); const start = td - 26 * 7 + 1; const startDow = new Date(dayStartMs(start) + 12 * 36e5).getDay(); const pad = (startDow + 6) % 7;
+  let cells = ''; for (let i = 0; i < pad; i++) cells += '<i style="visibility:hidden"></i>';
+  for (let d = start; d <= td; d++) { const n = (hist[d] || [0])[0]; const l = !n ? 0 : n <= 20 ? 1 : n <= 60 ? 2 : n <= 150 ? 3 : 4; cells += '<i data-l="' + l + '" data-tip="' + dateLabel(d) + ': ' + n + ' lượt ôn"' + (d === td ? ' class="today"' : '') + '></i>'; }
+  heat.innerHTML = cells;
+  bindTip(heat);
+  const box = $('#fc'), svg = box.querySelector('svg');
+  const draw = () => {
+    const W = box.clientWidth, H = box.clientHeight; if (!W) return;
+    const ml = 34, mr = 6, mt = 22, mb = 24, iw = W - ml - mr, ih = H - mt - mb; const mx = Math.max(4, ...fc);
+    const step = mx <= 5 ? 1 : Math.pow(10, Math.floor(Math.log10(mx / 4))) * ([1, 2, 5, 10].find(k => Math.pow(10, Math.floor(Math.log10(mx / 4))) * k * 4 >= mx) || 10);
+    const top = Math.ceil(mx / step) * step; const bw = iw / 31;
+    let s = '';
+    for (let v = 0; v <= top; v += step) { const y = mt + ih - v / top * ih; s += '<line x1="' + ml + '" x2="' + (W - mr) + '" y1="' + y + '" y2="' + y + '" stroke="var(--line)"/><text x="' + (ml - 6) + '" y="' + (y + 4) + '" text-anchor="end">' + v + '</text>'; }
+    fc.forEach((v, i) => { const h = v / top * ih; const x = ml + i * bw + 1; if (v) s += '<path d="M' + x + ',' + (mt + ih) + 'v' + (-(h - 3)) + 'q0,-3 3,-3h' + Math.max(0, bw - 8) + 'q3,0 3,3v' + (h - 3) + 'z" fill="var(--s1)"/>'; });
+    fc.forEach((v, i) => { s += '<rect x="' + (ml + i * bw) + '" y="' + mt + '" width="' + bw + '" height="' + ih + '" fill="transparent" data-tip="' + (i === 0 ? 'Hôm nay' : dateLabel(td + i) + ' (sau ' + i + ' ngày)') + ': ' + v + ' thẻ"/>'; });
+    const every = W < 520 ? 10 : 5;
+    for (let i = 0; i <= 30; i += every) s += '<text x="' + (ml + i * bw + bw / 2) + '" y="' + (H - 6) + '" text-anchor="middle">' + (i === 0 ? 'Nay' : '+' + i) + '</text>';
+    const mi = fc.indexOf(Math.max(...fc)); if (fc[mi]) s += '<text x="' + Math.min(W - mr - 4, Math.max(ml + 20, ml + mi * bw + bw / 2)) + '" y="' + (mt + ih - fc[mi] / top * ih - 6) + '" text-anchor="middle" style="fill:var(--ink);font-weight:600">' + fc[mi] + '</text>';
+    svg.innerHTML = s;
+  };
+  STATS_RO = new ResizeObserver(draw); STATS_RO.observe(box); draw();
+  bindTip(box);
+}
+
+/* ================= MÀN TÙY CHỌN ================= */
+function renderOptions() {
+  const st = S.set; const o = {...DEF_OPT, ...(S.dopts.all || {})};
+  const sel = (id, val, items) => '<select id="' + id + '">' + items.map(([v, t]) => '<option value="' + v + '"' + (String(val) === String(v) ? ' selected' : '') + '>' + t + '</option>').join('') + '</select>';
+  const vs = [['', 'Tự chọn giọng tiếng Trung']].concat(voices.map(v => [v.name, v.name + ' (' + v.lang + ')']));
+  const lb = S.lastBackup ? Math.floor((Date.now() - S.lastBackup) / DAYMS) : -1;
+  app.innerHTML = '<h1>Tùy chọn</h1><p class="sub">Thiết lập chung cho mọi bộ. Mỗi bộ có thể có tùy chọn riêng qua biểu tượng ⚙ ở màn Bộ thẻ.</p>'
+    + '<div class="two"><section><h2>Chuẩn HSK</h2><div class="field"><label for="s-std">Phân cấp từ vựng</label>' + sel('s-std', st.std, [['2025', 'Đề cương thi HSK 3.0 bản 2025 (mới nhất)'], ['2021', 'Tiêu chuẩn GF 0025-2021 (11.092 từ)']]) + '</div><p class="small muted">Đổi chuẩn chỉ sắp xếp lại các bộ; tiến độ của từng từ giữ nguyên.</p>'
+    + '<h2 style="margin-top:22px">Hiển thị</h2><div class="opts"><div class="field"><label for="s-font">Kiểu chữ Hán</label>' + sel('s-font', st.font, [['serif', 'Tống (có chân)'], ['sans', 'Hắc (không chân)'], ['kai', 'Khải (chữ viết tay)'], ['brush', 'Bút lông']]) + '</div></div>'
+    + '<label class="check"><input type="checkbox" id="s-tone"' + (st.tone ? ' checked' : '') + '> Tô màu theo thanh điệu (1 đỏ · 2 xanh lá · 3 xanh lam · 4 tím · nhẹ xám)</label>'
+    + '<label class="check"><input type="checkbox" id="s-pyf"' + (st.pyFront ? ' checked' : '') + '> Hiện pinyin ở mặt trước</label><label class="check"><input type="checkbox" id="s-hvf"' + (st.hvFront ? ' checked' : '') + '> Hiện âm Hán Việt ở mặt trước</label><label class="check"><input type="checkbox" id="s-en"' + (st.en ? ' checked' : '') + '> Hiện thêm nghĩa tiếng Anh</label>'
+    + '<h2 style="margin-top:22px">Phát âm</h2><div class="opts"><div class="field"><label for="s-auto">Tự đọc</label>' + sel('s-auto', st.auto, [['off', 'Tắt'], ['front', 'Khi hiện mặt trước'], ['back', 'Khi hiện đáp án']]) + '</div><div class="field"><label for="s-rate">Tốc độ đọc</label>' + sel('s-rate', st.rate, [['0.6', 'Chậm'], ['0.85', 'Vừa'], ['1', 'Bình thường']]) + '</div></div><div class="field"><label for="s-voice">Giọng đọc</label>' + sel('s-voice', st.voice, vs) + '</div>' + (voices.length ? '' : '<p class="small muted">Thiết bị chưa có giọng tiếng Trung. Trên điện thoại, cài giọng "Tiếng Trung (Trung Quốc)" trong phần Chuyển văn bản thành giọng nói.</p>') + '<button class="btn sm" id="s-test">Nghe thử 你好，很高兴认识你</button>'
+    + '<h2 style="margin-top:22px">Ngày học</h2><div class="field"><label for="s-roll">Giờ bắt đầu ngày mới</label>' + sel('s-roll', st.rollover, [0, 1, 2, 3, 4, 5, 6].map(h => [h, h + ':00'])) + '</div></section>'
+    + '<section><h2>Lịch ôn mặc định</h2><p class="small muted" style="margin-top:0">Thuật toán SM-2 như Anki: bấm Lại / Khó / Được / Dễ, khoảng ôn giãn dần theo độ dễ của từng thẻ.</p><div class="opts">'
+    + '<div class="field"><label for="g-newDay">Thẻ mới mỗi ngày (mỗi bộ)</label><input id="g-newDay" type="number" min="0" inputmode="numeric" value="' + o.newDay + '"></div><div class="field"><label for="g-revDay">Ôn tối đa mỗi ngày</label><input id="g-revDay" type="number" min="0" inputmode="numeric" value="' + o.revDay + '"></div>'
+    + '<div class="field"><label for="g-tpl">Kiểu thẻ</label>' + sel('g-tpl', o.tpl, [['r', 'Hán → Việt'], ['p', 'Việt → Hán'], ['rp', 'Cả hai chiều']]) + '</div><div class="field"><label for="g-lsteps">Bước học (phút)</label><input id="g-lsteps" value="' + esc(o.lsteps) + '"></div></div><button class="btn sm" id="g-save">Lưu lịch ôn mặc định</button>'
+    + '<h2 style="margin-top:22px">Sao lưu & đồng bộ</h2><p class="small muted" style="margin-top:0">' + (SY.db && !SY.off ? 'Tiến độ đang được đồng bộ vào tài khoản Claude của bạn, mở trên máy khác sẽ thấy cùng tiến độ.' : 'Tiến độ lưu trong trình duyệt này. Xuất bản sao lưu thường xuyên để không mất khi xóa dữ liệu trình duyệt.') + (storageOK ? '' : ' <b class="cl">Trình duyệt đang chặn lưu trữ — hãy xuất sao lưu trước khi đóng trang.</b>') + '</p><p class="small">' + (lb < 0 ? 'Chưa sao lưu lần nào.' : 'Sao lưu gần nhất: ' + (lb ? lb + ' ngày trước' : 'hôm nay') + '.') + '</p>'
+    + '<div class="row"><button class="btn sm" id="bk-out">Xuất sao lưu (.json)</button><button class="btn sm" id="bk-copy">Sao chép sao lưu</button><label class="btn sm" style="margin:0;font-weight:600">Nhập sao lưu<input type="file" id="bk-in" accept=".json,application/json" hidden></label></div>'
+    + '<div class="field" style="margin-top:12px"><label for="bk-paste">Hoặc dán nội dung sao lưu</label><textarea id="bk-paste" style="min-height:70px" placeholder="{&quot;v&quot;:1,…}"></textarea></div><button class="btn sm" id="bk-pgo">Khôi phục từ nội dung đã dán</button>'
+    + '<h2 style="margin-top:22px">Xuất sang Anki</h2><p class="small muted" style="margin-top:0">Tệp TSV (Hán tự, pinyin, Hán Việt, nghĩa Việt, nghĩa Anh, ghi chú, nhãn) để nhập vào Anki trên máy tính.</p><div class="row" style="flex-wrap:nowrap"><select id="tsv-d">' + ROOTS.flatMap(r => [r].concat(DECKS.get(r).children)).map(id => '<option value="' + id + '">' + esc(deckPath(id)) + '</option>').join('') + '</select><button class="btn sm" id="tsv-go">Xuất</button></div>'
+    + '<h2 style="margin-top:22px">Xóa tiến độ</h2><button class="btn sm seal" id="wipe">Xóa toàn bộ tiến độ học…</button>'
+    + '<h2 style="margin-top:22px">Nguồn dữ liệu</h2><p class="small muted">Danh sách từ HSK 3.0 (2021 và 2025): complete-hsk-vocabulary (MIT). Nghĩa tiếng Việt: CVDICT của Phong Phan, dịch từ CC-CEDICT (CC BY-SA 4.0) — dịch máy có rà soát nên vẫn có thể sót lỗi, sửa trực tiếp bằng nút Sửa. Âm Hán Việt: hanviet-pinyin-wordlist (MIT). Bộ chuyên đề soạn riêng cho ứng dụng này.</p></section></div>';
+  const setv = (k, v) => { S.set[k] = v; S.set.u = Date.now(); dirty('meta'); save(); };
+  $('#s-std').onchange = e => { setv('std', e.target.value); buildDecks(); toast('Đã đổi sang chuẩn ' + e.target.value + '.'); };
+  $('#s-font').onchange = e => { setv('font', e.target.value); applyLook(); };
+  $('#s-tone').onchange = e => setv('tone', e.target.checked);
+  $('#s-pyf').onchange = e => setv('pyFront', e.target.checked);
+  $('#s-hvf').onchange = e => setv('hvFront', e.target.checked);
+  $('#s-en').onchange = e => setv('en', e.target.checked);
+  $('#s-auto').onchange = e => setv('auto', e.target.value);
+  $('#s-rate').onchange = e => setv('rate', +e.target.value);
+  $('#s-voice').onchange = e => setv('voice', e.target.value);
+  $('#s-roll').onchange = e => setv('rollover', +e.target.value);
+  $('#s-test').onclick = () => speak('你好，很高兴认识你');
+  $('#g-save').onclick = () => { const a = {...(S.dopts.all || {})}; a.newDay = Math.max(0, +$('#g-newDay').value || 0); a.revDay = Math.max(0, +$('#g-revDay').value || 0); a.tpl = $('#g-tpl').value; a.lsteps = $('#g-lsteps').value.trim() || '1 10'; S.dopts = {...S.dopts, all:a, u:Date.now()}; dirty('meta'); save(); toast('Đã lưu lịch ôn mặc định.'); };
+  $('#bk-out').onclick = () => { const txt = backupText(); offerFile('hsk30-sao-luu-' + new Date().toLocaleDateString('sv') + '.json', txt, 'application/json'); };
+  $('#bk-copy').onclick = async () => { try { await navigator.clipboard.writeText(backupText()); S.lastBackup = Date.now(); save(); toast('Đã sao chép. Dán vào ghi chú hoặc email để cất giữ.'); } catch (e) { showText('Sao lưu', backupText()); } };
+  $('#bk-in').onchange = e => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => restore(String(r.result)); r.readAsText(f); };
+  $('#bk-pgo').onclick = () => { const t = $('#bk-paste').value.trim(); if (t) restore(t); };
+  $('#tsv-go').onclick = () => { const id = $('#tsv-d').value; offerFile('hsk30-' + id + '.tsv', tsvOf(id), 'text/tab-separated-values'); };
+  $('#wipe').onclick = () => { const m = modal('<h2>Xóa toàn bộ tiến độ?</h2><p class="muted">Mọi lịch ôn, thống kê sẽ về 0. Từ bạn tự thêm và phần sửa được giữ lại. Gõ <b>XOA</b> để xác nhận.</p><input id="wp" autocomplete="off"><div class="acts"><button class="btn" data-close>Hủy</button><button class="btn seal" id="wp-ok">Xóa tiến độ</button></div>'); m.querySelector('#wp-ok').onclick = () => { if (m.querySelector('#wp').value.trim().toUpperCase() !== 'XOA') { toast('Gõ XOA để xác nhận.'); return; } const now = Date.now(); for (const k in S.cards) { S.cards[k] = {t:0, d:0, i:0, e:0, r:0, l:0, s:0, u:now, fd:0, rd:0, su:0, lc:0, bd:0}; dirtyCard(k); } S.hist[S.dev] = {}; dirty('h-' + S.dev); save(); closeModal(); toast('Đã xóa tiến độ.'); }; };
+}
+function backupText() { const c = {}; for (const k in S.cards) c[k] = encodeCard(S.cards[k]); return JSON.stringify({...S, cards:c, exported:Date.now()}); }
+async function offerFile(name, text, type) {
+  let done = false;
+  try { if (window.claude && window.claude.use) { const dl = await window.claude.use('downloads'); if (dl) { await dl.save({filename:name, data:text}); done = true; } } } catch (e) { done = false; }
+  if (!done && !window.claude) { try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], {type})); a.download = name; document.body.append(a); a.click(); a.remove(); done = true; } catch (e) {} }
+  if (done) { if (name.endsWith('.json')) { S.lastBackup = Date.now(); save(); } toast('Đã tạo tệp ' + name + '.'); }
+  else showText(name, text);
+}
+function showText(title, text) {
+  const big = text.length > 400000;
+  const m = modal('<h2>' + esc(title) + '</h2><p class="small muted">Không tải tệp được ở đây. Bấm Sao chép rồi dán vào ghi chú, email hoặc tệp văn bản.</p>' + (big ? '' : '<textarea readonly style="min-height:200px;font-size:13px">' + esc(text) + '</textarea>') + '<div class="acts"><button class="btn" data-close>Đóng</button><button class="btn pri" id="cp">Sao chép</button></div>', true);
+  m.querySelector('#cp').onclick = async () => { try { await navigator.clipboard.writeText(text); toast('Đã sao chép.'); if (title.endsWith('.json') || title === 'Sao lưu') { S.lastBackup = Date.now(); save(); } } catch (e) { toast('Trình duyệt chặn sao chép — chọn văn bản và sao chép thủ công.'); } };
+}
+function restore(txt) {
+  let o; try { o = JSON.parse(txt); } catch (e) { toast('Tệp sao lưu không đọc được.'); return; }
+  if (!o || !o.cards || typeof o.cards !== 'object') { toast('Không phải tệp sao lưu của ứng dụng này.'); return; }
+  ask('Khôi phục sao lưu?', 'Tiến độ trong tệp (' + Object.keys(o.cards).length + ' thẻ đã học) sẽ thay tiến độ hiện tại.', 'Khôi phục', () => {
+    const dev = S.dev; const now = Date.now();
+    const cards = {}; for (const k in o.cards) { const c = decodeCard(o.cards[k]); c.u = Math.max(c.u || 0, now); cards[k] = c; }
+    for (const k in S.cards) if (!cards[k]) cards[k] = {t:0, d:0, i:0, e:0, r:0, l:0, s:0, u:now, fd:0, rd:0, su:0, lc:0, bd:0};
+    const stamp = obj => { const r = {}; for (const k in (obj || {})) r[k] = {...obj[k], u:now}; return r; };
+    S = {...S, cards, marks:o.marks || {}, edits:stamp(o.edits), unotes:stamp(o.unotes), udecks:stamp(o.udecks), set:{...freshSet(o.set), u:now}, dopts:{...(o.dopts || {}), u:now}, hist:{...(o.hist || {})}, dev};
+    for (const k in S.marks) { const v = S.marks[k]; S.marks[k] = {m:Array.isArray(v) ? v[0] : v && v.m ? 1 : 0, u:now}; }
+    if (!S.hist[dev]) S.hist[dev] = {};
+    saveNow(); applyLook(); buildDecks();
+    if (SY.db) { for (const k in S.cards) SY.dirty.add(bucketOf(k)); SY.dirty.add('meta'); for (const k in S.unotes) SY.dirty.add(nbucketOf(k)); SY.dirty.add('h-' + dev); flush(); }
+    toast('Đã khôi phục.'); go('bo-the');
+  });
+}
+function tsvOf(id) {
+  const ls = new Set(leaves(id)); const out = ['#separator:tab', '#html:false', '#columns:Hán tự\tPinyin\tHán Việt\tNghĩa Việt\tNghĩa Anh\tGhi chú\tTags'];
+  const clean = s => String(s || '').replace(/[\t\r\n]+/g, ' ');
+  for (const [nid, dk] of noteDeck) { if (!ls.has(dk)) continue; const v = view(NOTES.get(nid)); const note = [v.note, v.exz && (v.exz + (v.exv ? ' — ' + v.exv : ''))].filter(Boolean).join(' · '); out.push([v.w, v.py, v.hv, v.vi, v.en, note, deckPath(dk).replace(/\s+/g, '_').replace(/_›_/g, '::')].map(clean).join('\t')); }
+  return out.join('\n');
+}
+
+/* ================= KHỞI ĐỘNG ================= */
+const GOT = {h:0, t:0};
+function showProgress() {
+  const tot = SIZES.h + SIZES.t, got = GOT.h + GOT.t, mb = x => (x / 1048576).toFixed(1).replace('.', ',');
+  app.innerHTML = '<div class="done"><div class="seal">汉</div><h2>Đang tải ' + (HSK.length ? '' : '11.330 từ HSK và ') + 'các bộ chuyên đề…</h2><p class="muted num">' + mb(got) + (tot ? ' / ' + mb(tot) : '') + ' MB</p>' + (tot ? '<div class="pbar" style="max-width:320px;margin:10px auto"><i style="width:' + Math.min(100, got / tot * 100).toFixed(1) + '%;background:var(--seal)"></i></div>' : '') + '</div>';
+}
+async function loadJSON(elId, url, key) {
+  const el = document.getElementById(elId), t = el ? el.textContent.trim() : '';
+  if (t && !t.startsWith('/*')) return JSON.parse(t);
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(url + ' ' + r.status);
+  if (!r.body || !r.body.getReader) return r.json();
+  const rd = r.body.getReader(), parts = [];
+  for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); GOT[key] += value.length; showProgress(); }
+  const buf = new Uint8Array(GOT[key]); let o = 0; for (const p of parts) { buf.set(p, o); o += p.length; }
+  return JSON.parse(new TextDecoder().decode(buf));
+}
+(async () => {
+  try { [HSK, TOP] = await Promise.all([loadJSON('d-hsk', 'hsk.json', 'h'), loadJSON('d-top', 'topics.json', 't')]); }
+  catch (e) { app.innerHTML = '<div class="empty">Không tải được dữ liệu từ vựng. Tải lại trang để thử lại.</div>'; return; }
+  initData(); applyLook(); buildDecks(); READY = true;
+  if (route() === 'hoc') history.replaceState(null, '', '#bo-the');
+  render();
+  if (!storageOK) toast('Trình duyệt đang chặn lưu trữ — tiến độ chỉ giữ trong phiên này. Hãy xuất sao lưu.');
+  initSync();
+})();
+}
+</script>
+</body>
+</html>
