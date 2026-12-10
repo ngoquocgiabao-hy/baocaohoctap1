@@ -84,7 +84,8 @@ def hanviet(word, py):
     return s
 
 decks, cur, problems = [], None, []
-for path in sorted(glob.glob(os.path.join(HERE, "chuyen_de_*.txt"))):
+for path in sorted(glob.glob(os.path.join(HERE, "chuyen_de_*.txt")),
+                  key=lambda p: int(re.search(r"chuyen_de_(\d+)", p).group(1))):
     for ln in open(path, encoding="utf-8"):
         ln = ln.rstrip("\n")
         if not ln.strip() or ln.startswith("#"): continue

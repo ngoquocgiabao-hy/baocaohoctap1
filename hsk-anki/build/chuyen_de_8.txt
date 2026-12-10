@@ -1,0 +1,76 @@
+@xuongmu|Xưởng mũ · 帽厂生产|Từ dùng hằng ngày trong xưởng mũ: bộ phận của mũ, nguyên phụ liệu, công đoạn từ kéo vải, cắt, may, thêu đến ép vành, đóng gói, và từ về đơn hàng, kế hoạch sản xuất.
+六片帽|liù piàn mào|mũ 6 mảnh (mũ lưỡi trai)|Kiểu mũ baseball phổ biến nhất: 6 mảnh ghép lại, có nút ở đỉnh.|这批六片帽下周三必须出货。|Lô mũ 6 mảnh này thứ Tư tuần sau phải xuất hàng.|Họp sản xuất
+帽片|mào piàn|mảnh mũ (panel)|Mỗi mảnh vải tạo nên thân mũ. 六片帽 có 6 帽片, 前片 là mảnh trước.|这顶帽的帽片纹路方向不能裁反。|Hướng vân của các mảnh mũ này không được cắt ngược.|Xưởng cắt
+帽顶|mào dǐng|đỉnh mũ|Phần trên cùng, nơi gắn 顶扣. Hay đi cùng 帽冠 (thân mũ).|帽顶的中心点要对准六片的接缝。|Điểm giữa đỉnh mũ phải trùng với chỗ nối của 6 mảnh.|Xưởng may
+帽冠|mào guān|thân mũ (crown)|Phần thân phía trên vành, gồm các 帽片 ghép lại. Đo chiều cao 帽冠 khi kiểm size.|帽冠的高度要按尺寸表来做。|Chiều cao thân mũ phải làm theo bảng thông số.|Kiểm hàng
+顶扣|dǐng kòu|nút đỉnh|Nút bọc vải ở đỉnh mũ, thường cùng màu vải. Lỗi hay gặp: nút lệch, lộ chỉ.|顶扣有点歪，要重新钉一下。|Nút đỉnh hơi lệch, phải đóng lại một chút.|Xưởng may
+后扣|hòu kòu|khóa sau (chỉnh size)|Gọi chung phần khóa ở phía sau mũ: khóa kim loại, snapback, dây rút.|后扣的颜色客人要换成古铜色。|Khách muốn đổi màu khóa sau sang màu đồng cổ.|Phòng mẫu
+卡扣|kǎ kòu|khóa snapback (khóa bấm nhựa)|Hai mảnh nhựa có lỗ và chốt, bấm vào nhau để chỉnh size.|卡扣装反了，要全部拆下来。|Khóa snapback lắp ngược, phải tháo hết ra.|Xưởng may
+调节扣|tiáo jié kòu|khóa điều chỉnh size|Chung cho khóa kim loại, khóa trượt, dây strapback.|调节扣松紧要让工人试戴一下。|Độ chặt lỏng của khóa điều chỉnh phải cho công nhân đội thử.|Kiểm hàng
+魔术贴|mó shù tiē|băng gai dính (velcro)|Dùng cho mũ chỉnh size kiểu dán. Lỗi hay gặp: dính yếu, bong mép.|魔术贴的粘性不够，容易掉。|Băng gai dính kém dính, dễ bong ra.|Kho phụ liệu
+气眼|qì yǎn|lỗ thoáng khí (eyelet)|Lỗ nhỏ trên mảnh mũ, có thể có vành kim loại bọc.|气眼的位置要左右对称。|Vị trí lỗ thoáng khí phải đối xứng hai bên.|Xưởng may
+汗带|hàn dài|thun/đai chống mồ hôi|Đai lót sát trán bên trong mũ. Phải may phẳng, không nhăn.|汗带要缝得平整，不能起皱。|Đai chống mồ hôi phải may phẳng, không được nhăn.|Xưởng may
+帽眉|mào méi|vành mũ (cách gọi của xưởng)|Từ nội bộ xưởng, nghĩa như 帽檐. Nói với khách thì dùng 帽檐 cho chuẩn.|帽眉的弧度要跟样品一样。|Độ cong của vành mũ phải giống mẫu.|Xưởng may
+帽檐|mào yán|vành mũ, lưỡi trai (từ chuẩn)|Từ chuẩn trong tài liệu và email khách; xưởng hay nói 帽眉 cho cùng ý.|客户邮件里写的是帽檐，不是帽眉。|Trong email khách ghi là 帽檐, không phải 帽眉.|Họp sản xuất
+帽檐板|mào yán bǎn|lõi vành mũ|Tấm nhựa hoặc giấy cứng nằm trong vành. Mềm quá thì vành dễ biến dạng.|帽檐板太软，戴久了会变形。|Lõi vành quá mềm, đội lâu sẽ biến dạng.|Kho phụ liệu
+衬布|chèn bù|vải lót, keo lót|Dán sau mảnh mũ để giữ form, nhất là mảnh trước.|前片要贴衬布，不然会软塌。|Mảnh trước phải dán vải lót, không thì sẽ mềm xẹp.|Xưởng dán
+帽里|mào lǐ|lớp lót trong mũ|Còn gọi là 里布. Khác 衬布 (lót cứng để giữ form).|帽里的颜色要和面布配套。|Màu lớp lót trong phải hợp với vải chính.|Phòng mẫu
+面料|miàn liào|vải chính, vải mặt|Vải bên ngoài mũ; đối lập với vải lót 里布.|这批面料缩水率有点高。|Lô vải chính này độ co hơi cao.|Kho nguyên liệu
+网布|wǎng bù|vải lưới (mesh)|Hay dùng cho mảnh sau của mũ trucker.|后片用网布，前片用棉布。|Mảnh sau dùng vải lưới, mảnh trước dùng vải cotton.|Phòng mẫu
+棉布|mián bù|vải cotton|Mũ cotton twill thường gọi là 斜纹棉布.|这款帽用的是纯棉布。|Mẫu mũ này dùng vải cotton nguyên chất.|Phòng mẫu
+涤纶|dí lún|polyester|Cũng gọi 聚酯纤维. Mũ thể thao hay dùng, khô nhanh.|涤纶面料容易起静电。|Vải polyester dễ bị tĩnh điện.|Kho nguyên liệu
+灯芯绒|dēng xīn róng|vải nhung gân (corduroy)|Mũ thu đông; cần chú ý chiều vân khi cắt.|灯芯绒要顺着一个方向裁。|Vải nhung gân phải cắt cùng một chiều.|Xưởng cắt
+辅料|fǔ liào|phụ liệu|Đối lập với 面料: khóa, thun, nhãn, chỉ, thùng, túi nylon...|辅料还没到齐，不能开线。|Phụ liệu chưa về đủ, chưa thể chạy chuyền.|Họp sản xuất
+缝纫线|féng rèn xiàn|chỉ may|Nói gọn là 线. Chỉ phải cùng màu với vải theo mẫu duyệt.|缝纫线的颜色要和面料一致。|Màu chỉ may phải khớp với vải chính.|Kiểm hàng
+织带|zhī dài|dây dệt (webbing)|Dùng làm dây strapback, viền mũ, tay xách.|这款帽的后扣用织带。|Mẫu mũ này dùng dây dệt cho phần khóa sau.|Phòng mẫu
+唛头|mài tóu|nhãn mác (mark)|Từ gốc Quảng Đông, gọi chung các loại nhãn; trên thùng cũng gọi là 唛头 (shipping mark).|唛头的位置要缝在帽里中间。|Nhãn phải may ở giữa lớp lót trong.|Xưởng may
+主唛|zhǔ mài|nhãn chính (main label)|Nhãn thương hiệu, thường may ở đường nối sau mũ.|主唛不能缝歪，也不能缝反。|Nhãn chính không được may lệch hay may ngược.|Kiểm hàng
+洗水唛|xǐ shuǐ mài|nhãn giặt, nhãn thành phần|Care label ghi thành phần vải, nơi sản xuất, cách giặt.|洗水唛的字要清楚，不能模糊。|Chữ trên nhãn giặt phải rõ, không được mờ.|Kiểm hàng
+纸样|zhǐ yàng|rập|Rập giấy dùng để cắt. Mỗi size mũ có bộ rập riêng.|纸样改过了，请用新的版本。|Rập đã sửa rồi, xin dùng bản mới.|Xưởng cắt
+牛皮纸|niú pí zhǐ|giấy nâu lót khi cắt|Lót giữa các lớp vải để không dính hoặc để vẽ rập.|拉布的时候要垫一层牛皮纸。|Khi trải vải phải lót một lớp giấy nâu.|Xưởng cắt
+软尺|ruǎn chǐ|thước dây|Dùng đo vòng đầu và khoảng cách trên mũ. Khác 卷尺 (thước cuộn kim loại).|量帽围要用软尺。|Đo vòng mũ phải dùng thước dây.|Kiểm hàng
+拉布|lā bù|kéo vải, trải vải|Trải nhiều lớp vải trên bàn cắt trước khi chặt.|今天拉布要拉五十层。|Hôm nay phải trải vải năm mươi lớp.|Xưởng cắt
+裁剪|cái jiǎn|cắt (vải)|Công đoạn cắt vải thành các mảnh theo rập; có nơi gọi 裁床.|裁剪的数量要比订单多一点。|Số lượng cắt phải nhiều hơn đơn hàng một chút.|Xưởng cắt
+挑片|tiāo piàn|chọn mảnh|Chọn các mảnh cùng lô màu để ghép thành một mũ, tránh lệch màu.|挑片的时候要注意色差。|Lúc chọn mảnh phải chú ý lệch màu.|Xưởng cắt
+绑片|bǎng piàn|buộc mảnh|Buộc các mảnh đã chọn thành từng bộ, đánh số để không lẫn.|绑片要按订单号分开。|Buộc mảnh phải tách riêng theo số đơn hàng.|Xưởng cắt
+贴合|tiē hé|dán vải chính với lót|Ép keo cho vải chính và vải lót dính nhau. Lỗi hay gặp: bong keo, nổi bọt.|贴合的温度不能太高。|Nhiệt độ dán vải không được quá cao.|Xưởng dán
+转印|zhuǎn yìn|ép logo, chuyển in|In chuyển nhiệt từ giấy sang vải.|这个图案是用转印做的。|Hoa văn này làm bằng cách chuyển in.|Xưởng in
+弯眉整烫|wān méi zhěng tàng|ép cong vành|Ép định hình độ cong cho vành mũ bằng máy ép.|弯眉整烫的弧度要用样板对一下。|Độ cong khi ép vành phải đối chiếu với khuôn mẫu.|Xưởng hoàn thiện
+样品室|yàng pǐn shì|phòng mẫu|Nơi làm mẫu và lưu mẫu duyệt của khách.|确认样放在样品室里。|Mẫu duyệt để ở trong phòng mẫu.|Phòng mẫu
+车缝|chē féng|may máy|Chỉ công đoạn may bằng máy may công nghiệp.|车缝的针距要均匀。|Mũi may máy phải đều.|Xưởng may
+平车|píng chē|máy may một kim (máy bằng)|Máy may thẳng cơ bản trên chuyền; 平车工 là thợ may máy bằng.|平车坏了，请叫机修来看一下。|Máy may bằng hỏng rồi, gọi thợ cơ khí đến xem.|Xưởng may
+包边|bāo biān|bọc viền, vắt viền|Dùng dải vải bọc mép đường nối bên trong mũ.|帽里的接缝都要包边。|Các đường nối bên trong mũ đều phải bọc viền.|Xưởng may
+压线|yā xiàn|may đè (diễu chỉ)|Đường chỉ nổi ở mép vành hoặc quanh mảnh, vừa trang trí vừa giữ form.|帽眉上压线要压六圈。|Vành mũ phải diễu sáu đường chỉ.|Xưởng may
+绣花|xiù huā|thêu|Nói chung là thêu; chính thức hơn là 刺绣. Thêu phẳng, thêu nổi 3D.|前片的绣花要先送样确认。|Phần thêu mảnh trước phải gửi mẫu duyệt trước.|Xưởng thêu
+印花|yìn huā|in hoa văn|In lụa hoặc in trực tiếp lên vải. Khác 绣花 là thêu.|印花的颜色要和色卡一致。|Màu in phải giống bảng màu.|Xưởng in
+压胶|yā jiāo|ép keo (logo cao su, silicone)|Ép nhiệt logo keo, PVC lên mũ.|压胶的边缘不能翘起来。|Mép logo ép keo không được bong lên.|Xưởng in
+洗水|xǐ shuǐ|giặt, wash (mũ giặt phai)|Xử lý giặt cho mũ có hiệu ứng cũ. Cũng là từ trong 洗水唛.|这批帽要做洗水处理。|Lô mũ này phải xử lý giặt wash.|Xưởng giặt
+整烫|zhěng tàng|ủi, ép định hình|Ủi phẳng và tạo dáng mũ sau khi may xong.|整烫之后帽形才好看。|Ủi xong thì dáng mũ mới đẹp.|Xưởng hoàn thiện
+定型|dìng xíng|định hình (dáng mũ)|Cho mũ vào khuôn hơi nóng để giữ dáng; gần nghĩa 整烫.|定型时间要够，不然会回弹。|Thời gian định hình phải đủ, không thì mũ sẽ bật lại.|Xưởng hoàn thiện
+剪线头|jiǎn xiàn tóu|cắt chỉ thừa|Công đoạn cuối trước khi kiểm; chỉ thừa là lỗi hay gặp nhất.|剪线头的工人要再检查一遍。|Công nhân cắt chỉ thừa phải kiểm tra thêm một lần.|Xưởng hoàn thiện
+验针|yàn zhēn|dò kim (kiểm kim loại)|Qua máy dò kim để chắc không còn kim gãy trong mũ.|每箱货出厂前都要验针。|Mỗi thùng hàng trước khi xuất xưởng đều phải dò kim.|Kiểm hàng cuối
+过针|guò zhēn|cho qua máy dò kim|Cách nói khẩu ngữ của 验针.|这批货还没有过针。|Lô hàng này chưa qua máy dò kim.|Kiểm hàng cuối
+包装|bāo zhuāng|đóng gói|Gồm gập mũ, bỏ túi nylon, dán nhãn.|包装之前要先检查帽形。|Trước khi đóng gói phải kiểm tra dáng mũ.|Xưởng đóng gói
+装箱|zhuāng xiāng|đóng thùng|Xếp mũ vào thùng carton theo số lượng ghi trên đơn.|装箱的数量要跟装箱单一致。|Số lượng đóng thùng phải khớp với packing list.|Xưởng đóng gói
+订单|dìng dān|đơn hàng|Đơn đặt hàng của khách; số 订单号 ghi trên mọi thùng và nhãn.|这个订单的数量是两万顶。|Đơn hàng này số lượng là hai vạn chiếc.|Họp sản xuất
+大货|dà huò|hàng loạt, hàng đại trà|Sản xuất số lượng lớn sau khi mẫu được duyệt; đối lập với 样品.|大货的颜色要跟确认样一样。|Màu hàng loạt phải giống mẫu duyệt.|Họp sản xuất
+打样|dǎ yàng|làm mẫu|Làm mẫu theo yêu cầu khách trước khi sản xuất.|打样要在三天内完成。|Làm mẫu phải xong trong ba ngày.|Phòng mẫu
+产前样|chǎn qián yàng|mẫu tiền sản xuất (PP sample)|Mẫu làm bằng vật liệu thật trước khi chạy hàng loạt, gửi khách duyệt.|产前样客人已经批准了。|Khách đã duyệt mẫu tiền sản xuất rồi.|Phòng mẫu
+船样|chuán yàng|mẫu xuất hàng (shipping sample)|Mẫu lấy từ hàng thật, gửi khách trước hoặc cùng lúc hàng đi tàu.|船样明天要寄给客户。|Mẫu xuất hàng ngày mai phải gửi cho khách.|Phòng mẫu
+确认样|què rèn yàng|mẫu duyệt|Mẫu khách đã ký duyệt; là chuẩn so sánh khi kiểm hàng.|确认样要跟大货一起放在产线上。|Mẫu duyệt phải để trên chuyền cùng với hàng loạt.|Xưởng may
+交期|jiāo qī|ngày giao hàng|Hạn giao đã chốt với khách; trễ gọi là 延期.|这个订单的交期不能再拖了。|Ngày giao của đơn này không thể kéo dài nữa.|Họp sản xuất
+急单|jí dān|đơn gấp|Đơn có thời gian giao rất ngắn; thường phải 加班.|这是个急单，明天就要出货。|Đây là đơn gấp, ngày mai phải xuất hàng.|Họp sản xuất
+排产|pái chǎn|xếp kế hoạch sản xuất|Việc của bộ phận kế hoạch: phân đơn cho từng chuyền.|排产计划我们今天下午再确认。|Kế hoạch sản xuất chiều nay chúng ta xác nhận lại.|Họp sản xuất
+产能|chǎn néng|năng lực sản xuất|Số lượng tối đa làm được trong một ngày hoặc một tháng.|现在的产能做不完这个单。|Với năng lực hiện tại không làm kịp đơn này.|Họp sản xuất
+产量|chǎn liàng|sản lượng|Số lượng thực tế làm ra; so với 产能 là khả năng tối đa.|今天的产量只有八百顶。|Sản lượng hôm nay chỉ có tám trăm chiếc.|Báo cáo sếp
+良率|liáng lǜ|tỷ lệ đạt (yield)|Tỷ lệ sản phẩm tốt trong tổng số làm ra; thấp nghĩa là nhiều lỗi.|这条线的良率只有九成。|Chuyền này tỷ lệ đạt chỉ có chín phần mười.|Báo cáo sếp
+赶货|gǎn huò|chạy hàng, đuổi hàng|Tăng tốc để kịp ngày giao; dễ phát sinh lỗi.|赶货的时候品质不能放松。|Khi chạy hàng gấp, chất lượng không được lơi lỏng.|Họp sản xuất
+加班|jiā bān|tăng ca|Làm thêm giờ; phải có ghi nhận đúng khi bị đánh giá nhà máy.|这个星期赶货要加班。|Tuần này chạy hàng phải tăng ca.|Xưởng may
+跟单|gēn dān|theo dõi đơn hàng (merchandiser)|Người theo dõi đơn từ mẫu tới giao hàng; cũng gọi 跟单员.|跟单会通知客户我们的进度。|Nhân viên theo đơn sẽ báo khách tiến độ của mình.|Văn phòng
+物料|wù liào|vật tư, nguyên phụ liệu|Gọi chung nguyên liệu, phụ liệu, bao bì.|物料已经入库了。|Vật tư đã nhập kho rồi.|Kho phụ liệu
+缺料|quē liào|thiếu liệu|Thiếu vải hoặc phụ liệu nên phải ngừng chuyền.|因为缺料，产线停了两个小时。|Vì thiếu liệu nên chuyền dừng hai tiếng.|Xưởng may
+工序|gōng xù|công đoạn|Mỗi bước trong quy trình; mỗi công nhân phụ trách một hoặc vài 工序.|这个工序要增加一个人。|Công đoạn này phải thêm một người.|Xưởng may
+流水线|liú shuǐ xiàn|chuyền sản xuất|Còn gọi 生产线 hoặc 产线. Hàng đi lần lượt qua các công đoạn.|第三条流水线今天做绣花帽。|Chuyền số ba hôm nay làm mũ thêu.|Xưởng may
+车间|chē jiān|xưởng, phân xưởng|Khu sản xuất; có 裁剪车间, 缝纫车间.|车间里请不要吃东西。|Trong xưởng xin đừng ăn uống.|Xưởng may
+主管|zhǔ guǎn|chủ quản, trưởng bộ phận|Cấp trên 组长; thường gọi kèm họ: 王主管.|王主管请你去一下办公室。|Chủ quản Vương mời bạn đến văn phòng một chút.|Văn phòng
+组长|zǔ zhǎng|tổ trưởng|Phụ trách một chuyền hoặc tổ; báo cáo cho 主管.|组长要负责每天的出货数量。|Tổ trưởng phải chịu trách nhiệm số lượng xuất mỗi ngày.|Xưởng may

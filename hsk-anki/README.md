@@ -1,6 +1,6 @@
 # HSK 3.0 · Thẻ nhớ
 
-Ứng dụng thẻ nhớ kiểu Anki cho toàn bộ từ vựng HSK 3.0, từ cấp 1 đến 7–9. Mỗi từ có nghĩa tiếng Việt, âm Hán Việt và pinyin tô màu theo thanh điệu. Lật thẻ ra, mỗi từ có thêm một câu ví dụ đặt trong tình huống cụ thể, kèm pinyin và bản dịch. Kèm 7 bộ chuyên đề gồm ngôn ngữ ngoại giao, lời nịnh và xã giao, tâm lý và thao túng (học để nhận diện và phòng thủ), thể diện và mưu lược, ví von và yết hậu ngữ, từ lóng mạng, đàm phán và bán hàng.
+Ứng dụng thẻ nhớ kiểu Anki cho toàn bộ từ vựng HSK 3.0, từ cấp 1 đến 7–9. Mỗi từ có nghĩa tiếng Việt, âm Hán Việt và pinyin tô màu theo thanh điệu. Lật thẻ ra, mỗi từ có thêm một câu ví dụ đặt trong tình huống cụ thể, kèm pinyin và bản dịch. Kèm 12 bộ chuyên đề gồm ngôn ngữ ngoại giao, lời nịnh và xã giao, tâm lý và thao túng (học để nhận diện và phòng thủ), thể diện và mưu lược, ví von và yết hậu ngữ, từ lóng mạng, đàm phán và bán hàng, xưởng mũ, QC và kiểm hàng, báo cáo và họp với sếp, tất niên và nâng ly, phát âm cho người Việt. Màn **Luyện nói** giúp tập nói trơn: tập lời dẫn mờ dần, khởi động giọng, phản xạ nói, lộ trình đếm ngược tới ngày dẫn.
 
 ## Mở ứng dụng
 
@@ -22,12 +22,13 @@ Số thẻ mỗi cấp (mỗi cách viết là một thẻ):
 
 ## Câu ví dụ
 
-Mặt sau của mọi thẻ (11.330 từ HSK và 576 mục chuyên đề) có một khối ví dụ gồm:
+Mặt sau của mọi thẻ (11.330 từ HSK và 868 mục chuyên đề) có một khối ví dụ gồm:
 
 - **Tình huống**: ví dụ ở nhà hàng, khách sạn, công sở, đàm phán, họp báo.
 - **Câu tiếng Trung**, từ đang học được tô đậm; bấm loa để nghe cả câu.
 - **Pinyin của cả câu**, ghép theo từ. Có thể tắt trong Tùy chọn (*Hiện pinyin dưới câu ví dụ*).
 - **Bản dịch tiếng Việt**.
+- **Nút micro** *Nói câu ví dụ*: nói to, máy nghe rồi tô đỏ chữ nói chưa rõ.
 
 Câu ví dụ do AI viết theo nghĩa của từng từ rồi được kiểm tra tự động: câu phải chứa đúng từ đó, dùng dấu câu tiếng Trung, và từ nhiều âm đọc phải ghi rõ âm dùng trong câu. Pinyin của câu được sinh bằng chương trình. Âm của từ đang học lấy từ dữ liệu HSK. Tên người và địa danh chỉ được viết hoa khi bản dịch tiếng Việt cũng viết hoa (Hà Nội → Hénèi). Vì vậy đôi chỗ vẫn có thể chưa chuẩn. Thấy sai thì bấm **E** để sửa câu, pinyin, bản dịch hoặc tình huống. Nút *Gợi ý* sẽ tạo lại pinyin cho câu vừa sửa.
 
@@ -42,7 +43,12 @@ Dùng thuật toán SM-2 như Anki:
 - Quên thẻ thì học lại sau 10 phút. Quên 8 lần thẻ bị gắn nhãn khó nhớ.
 - Mỗi bộ mặc định 20 thẻ mới và tối đa 200 lượt ôn mỗi ngày. Ngày mới bắt đầu lúc 4 giờ sáng.
 
-Mỗi bộ có tùy chọn riêng: kiểu thẻ Hán→Việt, Việt→Hán hoặc cả hai; thứ tự; các bước học.
+Mỗi bộ có tùy chọn riêng: thứ tự, các bước học và kiểu thẻ:
+
+- **Hán → Việt**: nhìn chữ, nhớ nghĩa.
+- **Việt → Hán**: nhìn nghĩa, nói to từ hoặc câu tiếng Trung. Bấm micro (phím V), nói xong thẻ tự lật và chấm.
+- **Nghe → nghĩa**: máy đọc, bạn nhớ lại nghĩa. Luyện tai.
+- Ghép được: cả hai chiều, Hán → Việt và Nghe, hoặc cả ba.
 
 Phím tắt:
 
@@ -51,11 +57,25 @@ Phím tắt:
 | Cách | Lật thẻ, rồi chấm Được |
 | 1 / 2 / 3 / 4 | Lại / Khó / Được / Dễ |
 | R | Đọc |
+| V | Bật/tắt micro |
 | Z | Hoàn tác |
 | E | Sửa thẻ |
 | M | Đánh dấu |
 | − | Chôn đến mai |
 | @ | Tạm ngưng |
+
+## Luyện nói
+
+Mục **Luyện nói** trên thanh menu có 4 phần:
+
+- **Kịch bản MC**: dán lời dẫn của bạn (mỗi đoạn mở bằng `## Tên đoạn | giờ`, mỗi dòng `câu tiếng Trung | nghĩa Việt | ghi chú`). Ký hiệu `/` ngắt ngắn, `//` ngắt dài, `⟦…⟧` trọng âm, `——` kéo dài, `↗` `↘` lên/xuống giọng, `[…]` chỗ chờ điền tên. Tập theo 5 mức mờ dần: đủ chữ → chữ Hán → chữ đầu → nghĩa Việt → thẻ tay. Có nghe từng câu, bấm giờ, ghi âm, in thẻ tay và tự chấm 5 tiêu chí.
+- **Khởi động 15 phút**: thở 4–4–6, giữ hơi “sì——”, khẩu hình, 7 câu líu lưỡi có nghe chậm/vừa/nhanh, đếm chuỗi ngày.
+- **Phản xạ nói**: máy hiện nghĩa tiếng Việt, bạn nói câu tiếng Trung trước khi hết giờ. Câu chưa được quay lại cuối lượt và có thể đánh dấu ★.
+- **Lộ trình**: nhập ngày dẫn để có kế hoạch hôm nay, phương pháp 5 vòng (thẻ nhớ, tập mờ dần, nói đuổi MC thật, micro và video, khởi động).
+
+Micro dùng bộ nghe giọng nói của trình duyệt (Chrome trên máy tính hoặc Android) và so từng âm tiết, bỏ qua thanh điệu, nên chữ đồng âm vẫn tính đúng. Máy không chấm thanh điệu, nhịp hay trọng âm: phần đó tự nghe lại bản ghi âm.
+
+Gói kịch bản riêng (`mc.json`) không nằm trong kho này. `build_html.py --mc mc.json` thêm bộ thẻ lời dẫn và nội dung màn Luyện nói vào `index.html`, và tạo `hsk-mc-offline.html`.
 
 ## Dựng lại dữ liệu
 

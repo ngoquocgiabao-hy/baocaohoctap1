@@ -1,0 +1,48 @@
+@phatam|Phát âm cho người Việt · 发音|Những chỗ người Việt hay đọc sai khi nói tiếng Trung: hai thanh 3 liền, biến điệu 一 và 不, nửa thanh 3, zh/ch/sh – z/c/s, r, đuôi -n/-ng, thanh nhẹ, ü. Ghi chú mỗi thẻ ghi cách đọc thật. Lật thẻ rồi bấm micro ở câu ví dụ để máy nghe thử.
+有请|yǒu qǐng|xin mời (lên sân khấu)|Hai thanh 3 liền: chữ đầu đọc thanh 2 → yóu qǐng. Từ MC dùng nhiều nhất.|下面有请我们的总经理致辞。|Sau đây xin mời tổng giám đốc của chúng ta phát biểu.|MC mời lãnh đạo
+领导|lǐng dǎo|lãnh đạo, sếp|Hai thanh 3 liền: đọc líng dǎo.|领导好，这是今天的报告。|Chào sếp, đây là báo cáo hôm nay.|Đưa báo cáo cho sếp
+你好|nǐ hǎo|xin chào|Ví dụ kinh điển của biến điệu 3-3: đọc ní hǎo.|你好，我是质检部的小陈。|Xin chào, tôi là Trần ở phòng chất lượng.|Tự giới thiệu
+美好|měi hǎo|tươi đẹp|Hai thanh 3 liền: đọc méi hǎo.|祝大家新的一年更加美好！|Chúc mọi người một năm mới tươi đẹp hơn!|Lời chúc cuối năm
+举起|jǔ qǐ|giơ lên, nâng lên|Hai thanh 3 liền: đọc jú qǐ.|请大家举起手中的酒杯！|Mời mọi người nâng ly trong tay lên!|Nâng ly
+管理|guǎn lǐ|quản lý|Hai thanh 3 liền: đọc guán lǐ.|车间管理要从细节做起。|Quản lý xưởng phải bắt đầu từ chi tiết.|Họp giao ban
+只有|zhǐ yǒu|chỉ có|Hai thanh 3 liền: đọc zhí yǒu.|这次只有三个人报名。|Lần này chỉ có ba người đăng ký.|Báo số người
+很好|hěn hǎo|rất tốt|Đọc hén hǎo. Ba thanh 3 liền như 我很好 thì đọc wǒ hén hǎo.|这批货的质量很好。|Chất lượng lô hàng này rất tốt.|Kiểm hàng
+展览|zhǎn lǎn|triển lãm|Hai thanh 3 liền: đọc zhán lǎn.|明年我们一起去看展览。|Năm sau chúng ta cùng đi xem triển lãm.|Kế hoạch năm sau
+所以|suǒ yǐ|cho nên|Hai thanh 3 liền: đọc suó yǐ.|机器坏了，所以今天要加班。|Máy hỏng, cho nên hôm nay phải tăng ca.|Giải thích với sếp
+一起|yì qǐ|cùng nhau|一 trước thanh 1, 2, 3 đọc yì.|我们一起努力吧！|Chúng ta cùng cố gắng nhé!|Động viên cả đội
+一定|yí dìng|nhất định|一 trước thanh 4 đọc yí.|我一定按时完成。|Tôi nhất định hoàn thành đúng hạn.|Hứa với sếp
+一年|yì nián|một năm|一 trước thanh 2 đọc yì.|这一年大家辛苦了！|Một năm qua mọi người vất vả rồi!|Cảm ơn cuối năm
+一下|yí xià|một chút, qua một chút|一 trước thanh 4 đọc yí; trong 看一下 chữ 一 thường đọc nhẹ.|请您看一下这份报告。|Mời anh xem qua bản báo cáo này.|Đưa tài liệu
+一般|yì bān|thông thường|一 trước thanh 1 đọc yì.|一般情况下，我们七点上班。|Thông thường chúng tôi vào làm lúc bảy giờ.|Giới thiệu giờ làm
+第一|dì yī|thứ nhất|Số thứ tự, đếm số hoặc 一 đứng cuối: giữ nguyên yī. Đếm 一、二、三 cũng đọc yī.|第一，安全最重要。|Thứ nhất, an toàn là quan trọng nhất.|Phổ biến nội quy
+不要|bú yào|đừng, không cần|不 trước thanh 4 đọc bú.|不要在车间里跑。|Đừng chạy trong xưởng.|Nhắc nội quy
+不是|bú shì|không phải|不 trước thanh 4 đọc bú.|这不是我们的产品。|Đây không phải sản phẩm của chúng tôi.|Khách gửi nhầm ảnh
+不客气|bú kè qi|không có gì|不 trước thanh 4 đọc bú; 气 đọc nhẹ.|不客气，有问题随时找我。|Không có gì, có vấn đề cứ tìm tôi.|Đáp lời cảm ơn
+不行|bù xíng|không được|不 trước thanh 1, 2, 3 giữ nguyên bù.|这样做不行，要重新来。|Làm thế này không được, phải làm lại.|Sếp duyệt lại
+感谢|gǎn xiè|cảm ơn|Thanh 3 đứng trước thanh khác chỉ đọc nửa: xuống thấp rồi dừng, không vòng lên.|感谢大家一年来的付出！|Cảm ơn mọi người đã cống hiến suốt một năm!|Phát biểu cuối năm
+起立|qǐ lì|đứng dậy|Nửa thanh 3 ở qǐ: xuống thấp rồi dừng.|现在请大家起立。|Bây giờ mời mọi người đứng dậy.|Nghi lễ nâng ly
+品质|pǐn zhì|chất lượng|Nửa thanh 3 ở pǐn.|品质是工厂的生命。|Chất lượng là sinh mệnh của nhà máy.|Khẩu hiệu chất lượng
+好吃|hǎo chī|ngon|Nửa thanh 3 trước thanh 1.|今天的菜真好吃！|Món ăn hôm nay ngon thật!|Khen bữa tiệc
+主持|zhǔ chí|dẫn chương trình|zh, ch uốn lưỡi: đầu lưỡi cong lên chạm phía sau lợi trên.|今晚由我来主持。|Tối nay do tôi dẫn chương trình.|MC tự giới thiệu
+尊敬|zūn jìng|kính trọng, kính thưa|z phẳng lưỡi, không cong. Đừng đọc thành zhūn.|尊敬的各位来宾，晚上好！|Kính thưa quý vị khách quý, chào buổi tối!|Mở màn
+四十|sì shí|bốn mươi|s phẳng rồi sh uốn. Luyện cùng câu líu lưỡi 四是四.|一共四十个人。|Tổng cộng bốn mươi người.|Báo số lượng
+十四|shí sì|mười bốn|Ngược với 四十: shí uốn trước, sì phẳng sau.|今天是十四号。|Hôm nay là ngày mười bốn.|Hỏi ngày
+春节|chūn jié|Tết Nguyên đán|ch uốn lưỡi và bật hơi.|春节前要把货赶出来。|Trước Tết phải chạy xong hàng.|Kế hoạch sản xuất
+自助餐|zì zhù cān|tiệc buffet|z phẳng, zh uốn, c phẳng bật hơi: ba âm liền nhau.|今晚的晚宴是自助餐。|Bữa tối nay là tiệc buffet.|Thông báo bữa tiệc
+生产|shēng chǎn|sản xuất|sh, ch đều uốn lưỡi; -eng mở họng, -an đóng ở lợi.|我们按计划安排生产。|Chúng tôi sắp xếp sản xuất theo kế hoạch.|Báo cáo kế hoạch
+参加|cān jiā|tham gia|c phẳng lưỡi và bật hơi; đừng đọc thành chān.|欢迎大家参加今晚的游戏！|Chào mừng mọi người tham gia trò chơi tối nay!|Mời chơi trò chơi
+欢迎|huān yíng|chào mừng|-an đóng lưỡi ở lợi trên; -ing mở họng, lưỡi lùi về sau.|欢迎各位领导莅临指导！|Chào mừng các vị lãnh đạo đến thăm và chỉ đạo!|Đón đoàn lãnh đạo
+新春|xīn chūn|xuân mới|Cả hai đều là -n: đừng kéo thành -ng.|祝大家新春快乐！|Chúc mọi người xuân mới vui vẻ!|Chúc Tết
+精彩|jīng cǎi|đặc sắc, hay|-ing mở họng, lưỡi lùi về sau.|今晚的节目非常精彩。|Các tiết mục tối nay rất đặc sắc.|Khen văn nghệ
+经营|jīng yíng|kinh doanh|Hai đuôi -ing liền nhau. So với 金银 jīn yín (vàng bạc).|公司经营得越来越好。|Công ty kinh doanh ngày càng tốt.|Tổng kết năm
+平安|píng ān|bình an|-ing rồi -an.|祝您一路平安！|Chúc anh thượng lộ bình an!|Tiễn khách
+认真|rèn zhēn|nghiêm túc|Hai đuôi -en. r uốn lưỡi như sh nhưng có rung, không phải z hay l.|他工作非常认真。|Anh ấy làm việc rất nghiêm túc.|Nhận xét nhân viên
+热烈|rè liè|nồng nhiệt|r uốn lưỡi; người Việt hay đọc thành z hoặc l.|让我们以热烈的掌声欢迎他！|Hãy dành tràng pháo tay nồng nhiệt chào đón anh ấy!|MC mời lên sân khấu
+荣幸|róng xìng|vinh dự|r uốn lưỡi; -ong rồi -ing.|非常荣幸能为大家主持。|Rất vinh dự được dẫn chương trình cho mọi người.|MC mở lời
+谢谢|xiè xie|cảm ơn|Chữ sau thanh nhẹ: ngắn và nhẹ, không đọc đủ thanh 4.|谢谢大家的支持！|Cảm ơn sự ủng hộ của mọi người!|Kết bài phát biểu
+朋友|péng you|bạn bè|you đọc nhẹ và ngắn.|欢迎各位新老朋友！|Chào mừng các bạn cũ và mới!|Chào khách
+先生|xiān sheng|ông, ngài|sheng đọc nhẹ.|李先生，请这边走。|Ông Lý, mời đi lối này.|Dẫn khách
+明白|míng bai|hiểu rõ|bai đọc nhẹ. Khán giả đáp 明白!|大家听明白了吗？|Mọi người nghe rõ chưa?|Hỏi khán giả
+意思|yì si|ý, ý nghĩa|si đọc nhẹ. 不好意思 đọc bù hǎo yìsi.|不好意思，我来晚了。|Xin lỗi, tôi đến muộn.|Xin lỗi khi đến muộn
+绿色|lǜ sè|màu xanh lá|ü: tròn môi như u nhưng lưỡi đặt như i.|绿色的帽子已经卖完了。|Mũ màu xanh lá đã bán hết rồi.|Hỏi hàng
+旅游|lǚ yóu|du lịch|ü rồi -ou: đừng đọc thành lủ.|春节你去哪儿旅游？|Tết bạn đi du lịch ở đâu?|Hỏi chuyện Tết

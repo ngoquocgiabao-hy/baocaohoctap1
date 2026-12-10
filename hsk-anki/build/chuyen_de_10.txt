@@ -1,0 +1,54 @@
+@huibao|Báo cáo & họp với sếp · 汇报与开会|Câu và cụm dùng khi báo cáo công việc, xin chỉ thị, nhận lỗi, đề xuất và phát biểu trong cuộc họp với cấp trên người Trung – nói gọn, đúng mực, không mất điểm.
+汇报|huì bào|báo cáo (lên cấp trên)|Chỉ dùng khi báo cáo lên trên; với cấp dưới hoặc ngang cấp thì nói 通知 hay 说明.|我每天早上向主管汇报生产情况。|Mỗi sáng tôi báo cáo tình hình sản xuất cho trưởng bộ phận.|Báo cáo tiến độ
+向您汇报一下|xiàng nín huì bào yī xià|xin báo cáo với ngài một chút|Câu mở đầu chuẩn khi gặp sếp. Dùng 您 và 一下 để lịch sự mà vẫn gọn.|王总，我向您汇报一下本月的生产情况。|Tổng giám đốc Vương, tôi xin báo cáo tình hình sản xuất tháng này.|Mở đầu báo cáo
+简单汇报|jiǎn dān huì bào|báo cáo ngắn gọn|Nói trước là sẽ ngắn, sếp bận sẽ có thiện cảm; sau đó phải ngắn thật.|我简单汇报三点，不会占用您太多时间。|Tôi xin báo cáo ngắn ba điểm, không chiếm nhiều thời gian của ngài.|Mở đầu báo cáo
+先说结论|xiān shuō jié lùn|nói kết luận trước|Sếp Trung thích nghe kết quả trước, lý do sau. Đừng kể dài từ đầu rồi mới vào ý chính.|先说结论：这批货可以按时出。|Nói kết luận trước: lô hàng này xuất đúng hạn được.|Họp sản xuất
+目前进度|mù qián jìn dù|tiến độ hiện tại|Dùng để mở phần cập nhật; nên kèm con số cụ thể thay vì nói chung chung.|目前进度正常，已经完成了一半。|Tiến độ hiện tại bình thường, đã xong một nửa.|Báo cáo tiến độ
+截至今天|jié zhì jīn tiān|tính đến hôm nay|Văn viết/trang trọng, hay đi với số liệu. Khẩu ngữ có thể nói 到今天为止.|截至今天，订单已经完成了百分之八十。|Tính đến hôm nay, đơn hàng đã hoàn thành 80%.|Báo cáo tiến độ
+按计划|àn jì huà|theo kế hoạch|Ba chữ báo tin tốt, sếp nghe là yên tâm. Nếu lệch kế hoạch phải nói rõ lệch bao nhiêu.|目前一切都按计划进行，请您放心。|Hiện mọi thứ đang theo kế hoạch, xin ngài yên tâm.|Báo cáo tiến độ
+提前|tí qián|sớm hơn dự kiến|Báo tin tốt về thời hạn. Đừng hứa quá, kẻo lần sau sếp đòi sớm hơn nữa.|这条线的任务提前两天完成了。|Nhiệm vụ của chuyền này đã xong sớm hai ngày.|Báo cáo tiến độ
+延误|yán wù|chậm trễ, trễ nải|Trang trọng hơn 晚了. Báo kèm nguyên nhân và thời gian bù, đừng chỉ báo mỗi chữ "trễ".|因为缺料，出货可能会延误一天。|Vì thiếu nguyên liệu nên xuất hàng có thể trễ một ngày.|Báo tin xấu
+完成率|wán chéng lǜ|tỷ lệ hoàn thành|Chữ 率 đọc lǜ, không đọc shuài. Sếp hay hỏi số này đầu tiên.|本周的订单完成率是百分之九十五。|Tỷ lệ hoàn thành đơn hàng tuần này là 95%.|Báo cáo tiến độ
+数据显示|shù jù xiǎn shì|số liệu cho thấy|Dẫn số liệu để lời nói có sức nặng, nhất là khi nêu vấn đề cho sếp.|数据显示，不良品主要出现在夜班。|Số liệu cho thấy hàng lỗi chủ yếu xuất hiện ở ca đêm.|Họp sản xuất
+同比|tóng bǐ|so với cùng kỳ năm trước|Hay đi với 增长/下降. Còn 环比 là so với kỳ trước liền kề.|这个月产量同比增长了百分之十。|Sản lượng tháng này tăng 10% so với cùng kỳ.|Báo cáo số liệu
+下一步|xià yī bù|bước tiếp theo|Kết thúc phần báo cáo bằng kế hoạch hành động, sếp thích người có phương hướng.|下一步，我们会重点检查包装工序。|Bước tiếp theo, chúng tôi sẽ tập trung kiểm tra công đoạn đóng gói.|Báo cáo tiến độ
+请示|qǐng shì|xin chỉ thị|Dùng khi cần sếp quyết hoặc cho phép trước khi làm. Báo cáo xong việc dùng 汇报, chưa làm thì 请示.|这件事我想向您请示一下。|Việc này tôi muốn xin chỉ thị của ngài.|Xin chỉ thị
+请问|qǐng wèn|xin hỏi|Mở lời hỏi sếp bằng 请问 + chức danh nghe lễ phép hơn là hỏi trống không.|请问王总，这批货是不是要加急？|Xin hỏi Tổng Vương, lô hàng này có cần gấp không ạ?|Xin chỉ thị
+您看这样行不行|nín kàn zhè yàng xíng bù xíng|ngài xem thế này được không|Đưa phương án mình đã nghĩ sẵn rồi xin sếp gật đầu, khéo hơn là hỏi "làm sao đây".|我想周六加班赶货，您看这样行不行？|Tôi muốn làm thêm thứ Bảy để chạy hàng, ngài xem thế này được không?|Xin chỉ thị
+请您定夺|qǐng nín dìng duó|xin ngài quyết định|Trang trọng, dùng sau khi đã nêu ưu nhược điểm. Chữ 夺 đọc duó.|两个方案各有利弊，请您定夺。|Hai phương án đều có lợi và hại, xin ngài quyết định.|Xin chỉ thị
+听您的安排|tīng nín de ān pái|nghe theo sự sắp xếp của ngài|Chốt lại khi sếp đã quyết; thể hiện thái độ phối hợp, không tranh cãi nữa.|那就听您的安排，我们周一开始换线。|Vậy xin nghe sắp xếp của ngài, thứ Hai chúng tôi bắt đầu đổi chuyền.|Xin chỉ thị
+您的意思是|nín de yì si shì|ý ngài là|Dùng khi chưa chắc hiểu đúng ý sếp. Hỏi lại như vậy tốt hơn là gật bừa rồi làm sai.|您的意思是，这批货要提前出吗？|Ý ngài là lô hàng này phải xuất sớm phải không ạ?|Xác nhận ý sếp
+跟您确认一下|gēn nín què rèn yī xià|xác nhận với ngài một chút|Dùng cuối buổi trao đổi để chắc chắn thời gian, số lượng, người phụ trách.|我跟您确认一下，出货时间是周五，对吗？|Tôi xác nhận với ngài, thời gian xuất hàng là thứ Sáu, đúng không ạ?|Xác nhận ý sếp
+我有个建议|wǒ yǒu gè jiàn yì|tôi có một đề xuất|Mở lời mềm, không phản đối thẳng. Nói xong nên kèm lý do và lợi ích cho công ty.|我有个建议，能不能把检验提前到下午？|Tôi có một đề xuất, có thể dời kiểm tra lên buổi chiều không ạ?|Đề xuất
+建议我们|jiàn yì wǒ men|đề nghị chúng ta|Dùng "chúng ta" thay "tôi" để sếp thấy là việc chung, không phải đang chỉ đạo ngược.|建议我们先试产一百件，再决定要不要量产。|Đề nghị chúng ta chạy thử một trăm cái, rồi quyết định có sản xuất hàng loạt không.|Đề xuất
+第一个方案|dì yī gè fāng àn|phương án thứ nhất|Đưa hai phương án và nêu rõ ưu nhược, để sếp chọn; đừng chỉ đem vấn đề đến.|第一个方案成本低，但是交期比较长。|Phương án thứ nhất chi phí thấp nhưng thời gian giao hàng khá dài.|Đề xuất
+解决办法|jiě jué bàn fǎ|cách giải quyết|Quy tắc vàng: nêu vấn đề phải đi kèm giải pháp, nếu không sếp nghe như than phiền.|我想到两个解决办法，请您看看。|Tôi nghĩ ra hai cách giải quyết, xin ngài xem qua.|Đề xuất
+有个情况需要跟您说一下|yǒu gè qíng kuàng xū yào gēn nín shuō yī xià|có tình hình cần nói với ngài|Dùng để báo tin không vui một cách nhẹ nhàng, chuẩn bị tâm lý cho sếp trước.|王总，有个情况需要跟您说一下，客人改单了。|Tổng Vương, có chuyện cần nói với ngài: khách đã đổi đơn.|Báo tin xấu
+遇到一个问题|yù dào yī gè wèn tí|gặp một vấn đề|Nói "gặp vấn đề" nghe nhẹ hơn "出问题了" và không đổ lỗi cho ai.|我们在试产时遇到一个问题，良率偏低。|Lúc chạy thử chúng tôi gặp một vấn đề, tỷ lệ đạt hơi thấp.|Báo tin xấu
+风险|fēng xiǎn|rủi ro|Cảnh báo sớm được sếp đánh giá cao hơn là để đến khi trễ mới báo.|这个交期有一定的风险，主要是原料。|Thời hạn giao này có rủi ro nhất định, chủ yếu là về nguyên liệu.|Cảnh báo rủi ro
+来不及|lái bu jí|không kịp|Nói thẳng nhưng đừng đứng một mình; nên thêm "nếu tăng ca/tăng người thì có thể kịp".|照现在的速度，下周三可能来不及。|Với tốc độ hiện nay, thứ Tư tuần sau có thể không kịp.|Báo tin xấu
+需要协调|xū yào xié tiáo|cần phối hợp điều phối|Khi việc vượt quyền mình (kho, mua hàng, bộ phận khác), xin sếp ra mặt điều phối.|这件事需要协调一下采购和仓库。|Việc này cần điều phối giữa bộ phận mua hàng và kho.|Báo tin xấu
+是我的疏忽|shì wǒ de shū hu|là sơ suất của tôi|Nhận lỗi gọn, không biện minh. Nhận trước, giải thích sau, sếp sẽ bớt giận.|这次出错是我的疏忽，我向您道歉。|Lần này sai là do sơ suất của tôi, tôi xin lỗi ngài.|Nhận lỗi
+我马上整改|wǒ mǎ shàng zhěng gǎi|tôi sẽ chấn chỉnh ngay|Nhận lỗi phải đi kèm hành động. 整改 là cách nói quen thuộc trong xưởng.|问题已经查明，我马上整改。|Đã tìm ra vấn đề, tôi sẽ chấn chỉnh ngay.|Nhận lỗi
+下不为例|xià bù wéi lì|lần này thôi, không có lần sau|Thường là sếp nói để tha. Mình nói thì kèm 我保证 để nghe chân thành.|这次是我不对，我保证下不为例。|Lần này tôi sai, tôi xin cam đoan không có lần sau.|Nhận lỗi
+给您添麻烦了|gěi nín tiān má fan le|làm phiền ngài rồi|Xin lỗi nhẹ khi việc của mình gây thêm việc cho sếp.|这次的错误给您添麻烦了，真的很抱歉。|Lỗi lần này làm phiền ngài rồi, thật sự xin lỗi.|Nhận lỗi
+我会吸取教训|wǒ huì xī qǔ jiào xùn|tôi sẽ rút kinh nghiệm|Câu kết khi nhận lỗi, cho thấy mình có học được. Nên nói thêm biện pháp cụ thể.|我会吸取教训，以后出货前一定复查。|Tôi sẽ rút kinh nghiệm, sau này trước khi xuất hàng nhất định kiểm tra lại.|Nhận lỗi
+根本原因|gēn běn yuán yīn|nguyên nhân gốc|Sếp muốn nghe nguyên nhân gốc, không phải chỉ hiện tượng. Hay đi với 分析.|我们已经找到问题的根本原因。|Chúng tôi đã tìm ra nguyên nhân gốc của vấn đề.|Nhận lỗi
+明白|míng bai|hiểu rồi, rõ|Phản hồi ngắn khi nhận chỉ thị. Nếu chưa hiểu thật thì hỏi lại, đừng nói bừa 明白.|好的，王总，明白。|Vâng, Tổng Vương, tôi rõ rồi.|Nhận chỉ thị
+收到|shōu dào|đã nhận được|Dùng khi nhận tin nhắn, tài liệu, chỉ thị. Trả lời nhanh để sếp biết mình đã thấy.|您发的文件我收到了。|Tài liệu ngài gửi tôi đã nhận được.|Nhận chỉ thị
+我这边跟进|wǒ zhè biān gēn jìn|bên tôi sẽ theo dõi tiếp|Nhận trách nhiệm theo việc đến cùng; "bên tôi" chỉ phạm vi mình phụ trách.|这件事我这边跟进，有结果马上告诉您。|Việc này bên tôi sẽ theo dõi, có kết quả sẽ báo ngài ngay.|Nhận chỉ thị
+落实|luò shí|triển khai thực hiện|Từ khóa trong họp: quyết rồi phải 落实. Nói "我们会落实" nghĩa là cam kết làm thật.|会议决定的事项，我们会尽快落实。|Những việc đã quyết trong họp, chúng tôi sẽ triển khai sớm.|Nhận chỉ thị
+抓紧|zhuā jǐn|khẩn trương, nắm chặt|Thể hiện thái độ gấp rút khi sếp giục. Dễ nghe hơn là chỉ nói "được".|我们会抓紧时间，争取周四出货。|Chúng tôi sẽ khẩn trương, cố gắng xuất hàng thứ Năm.|Nhận chỉ thị
+今天下班前给您回复|jīn tiān xià bān qián gěi nín huí fù|trước khi tan làm hôm nay trả lời ngài|Hẹn thời hạn cụ thể thì sếp tin hơn là "sẽ báo sau". Hẹn rồi phải giữ.|我今天下班前给您回复，可以吗？|Trước khi tan làm hôm nay tôi sẽ trả lời ngài, được không ạ?|Hẹn trả lời
+这个我需要确认一下再回复您|zhè ge wǒ xū yào què rèn yī xià zài huí fù nín|việc này tôi cần xác nhận rồi trả lời ngài|Câu câu giờ lịch sự. Đừng nói "不知道" hay đoán bừa, nghe thiếu trách nhiệm.|这个我需要确认一下再回复您，可以吗？|Việc này tôi cần xác nhận lại rồi trả lời ngài, được không ạ?|Câu giờ lịch sự
+有问题随时联系我|yǒu wèn tí suí shí lián xì wǒ|có gì cứ liên hệ tôi bất cứ lúc nào|Câu kết thư/tin nhắn bàn giao, cho thấy mình sẵn sàng hỗ trợ.|资料都在这里，有问题随时联系我。|Tài liệu đều ở đây, có vấn đề gì cứ liên hệ tôi bất cứ lúc nào.|Bàn giao
+麻烦您|má fan nín|phiền ngài|Đặt trước yêu cầu nhờ sếp: ký giấy, xem báo cáo. Dùng 您 chứ không dùng 你.|麻烦您看一下这份报表。|Phiền ngài xem qua bản báo cáo này.|Nhờ sếp
+打扰一下|dǎ rǎo yī xià|xin làm phiền một chút|Dùng khi ngắt lời sếp hoặc gõ cửa phòng. Nói nhẹ, rồi vào việc ngay.|王总，打扰一下，有份文件需要您签字。|Tổng Vương, xin làm phiền một chút, có văn bản cần ngài ký.|Nhờ sếp
+抱歉|bào qiàn|xin lỗi, rất tiếc|Xin lỗi nhẹ, dùng khi đến trễ hoặc làm sếp phải chờ. Lỗi nặng dùng 对不起 hoặc 道歉.|抱歉，让您久等了，我刚从车间回来。|Xin lỗi để ngài đợi lâu, tôi vừa từ xưởng về.|Xin lỗi nhẹ
+开会|kāi huì|họp|Động từ tách: 开个会, 开了会. Đừng nói 开会议 khi nói chuyện thường.|王总，下午三点开会，您方便吗？|Tổng Vương, ba giờ chiều họp, ngài tiện không ạ?|Họp
+议程|yì chéng|chương trình nghị sự|Gửi trước agenda cho sếp được đánh giá chuyên nghiệp, buổi họp cũng ngắn hơn.|今天会议的议程一共有四项。|Chương trình cuộc họp hôm nay có tất cả bốn mục.|Họp
+补充一点|bǔ chōng yī diǎn|bổ sung một điểm|Cách chen lời vào họp lịch sự, thường dùng sau khi người khác nói xong.|我补充一点，客人要求周五前确认。|Tôi bổ sung một điểm, khách yêu cầu xác nhận trước thứ Sáu.|Họp
+我同意您的看法|wǒ tóng yì nín de kàn fǎ|tôi đồng ý với ý kiến của ngài|Nên nói thêm lý do của mình để không bị coi là gật đầu cho có.|我同意您的看法，先稳住品质再提速。|Tôi đồng ý với ý kiến của ngài, giữ ổn chất lượng rồi mới tăng tốc.|Họp
+我有不同的看法|wǒ yǒu bù tóng de kàn fǎ|tôi có cách nhìn khác|Phản biện mềm. Nên xin phép trước, không nói thẳng "不对", nhất là trước mặt nhiều người.|我有不同的看法，不知道能不能说一下？|Tôi có cách nhìn khác, không biết có thể nói không ạ?|Họp
+散会|sàn huì|tan họp|Thường sếp tuyên bố. Mình nói thì chỉ dùng khi chủ trì, ví dụ ở cuộc họp nhỏ.|好，今天就到这里，散会。|Được, hôm nay đến đây thôi, tan họp.|Họp
+会议纪要|huì yì jì yào|biên bản họp|Gửi biên bản ngay sau họp giúp chốt việc và người chịu trách nhiệm, rất được lòng sếp.|会议纪要我下班前发到您邮箱。|Biên bản họp tôi sẽ gửi vào email ngài trước khi tan làm.|Sau họp
