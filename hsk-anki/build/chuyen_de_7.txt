@@ -1,77 +1,77 @@
 @sale|Đàm phán & bán hàng 商务谈判·销售|Từ trên bàn đàm phán và trong bán hàng – dịch vụ cao cấp: mặc cả, cọc, hoa hồng, câu từ chối khéo của người Trung, và từ marketing (khan hiếm, độc quyền, tôn quý).
 讨价还价|tǎo jià huán jià|mặc cả|Cả trong mua bán lẫn đàm phán điều kiện.|在市场买东西可以讨价还价。|Mua đồ ở chợ có thể mặc cả.
-砍价|kǎn jià|chém giá, trả giá|Khẩu ngữ: 帮我砍一刀 (Pinduoduo).||
-开价|kāi jià|ra giá|开价太高 = hét giá quá cao.||
+砍价|kǎn jià|chém giá, trả giá|Khẩu ngữ: 帮我砍一刀 (Pinduoduo).|这个包太贵了，我们跟老板砍价吧。|Cái túi này đắt quá, mình đi trả giá với chủ đi.|Mua sắm
+开价|kāi jià|ra giá|开价太高 = hét giá quá cao.|对方开价太高，我们要还价。|Bên kia ra giá quá cao, ta phải trả giá.|Đàm phán giá
 报价|bào jià|báo giá|报价单 = bảng báo giá.|请给我们一个报价。|Xin gửi chúng tôi một báo giá.
-底价|dǐ jià|giá sàn, giá chót|Đừng để lộ giá sàn sớm.||
-让步|ràng bù|nhượng bộ|Mỗi lần nhượng nên đổi lấy một thứ.||
-让利|ràng lì|nhường lợi nhuận, giảm giá|Cách nói đẹp của "giảm giá".||
-成交|chéng jiāo|chốt giao dịch|成交！= Chốt!||
-拍板|pāi bǎn|quyết định, chốt|"谁拍板?" = ai là người quyết? Hỏi sớm để không phí công.||
-敲定|qiāo dìng|chốt hạ|敲定细节 = chốt chi tiết.||
-定金|dìng jīn|tiền cọc (có ràng buộc)|Luật TQ: bên đưa cọc bỏ thì mất cọc; bên nhận cọc vi phạm phải trả gấp đôi. Khác 订金.||
-订金|dìng jīn|tiền đặt trước (có thể hoàn)|Đồng âm với 定金 nhưng không có chế tài gấp đôi — xem kỹ chữ trên hợp đồng.||
+底价|dǐ jià|giá sàn, giá chót|Đừng để lộ giá sàn sớm.|这已经是我们的底价，不能再低了。|Đây đã là giá sàn của chúng tôi, không thể thấp hơn nữa.|Đàm phán giá
+让步|ràng bù|nhượng bộ|Mỗi lần nhượng nên đổi lấy một thứ.|我们可以让步，但你们也得做出让步。|Chúng tôi có thể nhượng bộ nhưng các anh cũng phải nhượng bộ.|Đàm phán
+让利|ràng lì|nhường lợi nhuận, giảm giá|Cách nói đẹp của "giảm giá".|这次我们让利百分之十，请您考虑。|Lần này chúng tôi nhường lợi nhuận mười phần trăm, xin ngài cân nhắc.|Bán hàng
+成交|chéng jiāo|chốt giao dịch|成交！= Chốt!|好，就这个价，成交！|Được, giá này luôn, chốt!|Đàm phán giá
+拍板|pāi bǎn|quyết định, chốt|"谁拍板?" = ai là người quyết? Hỏi sớm để không phí công.|这件事最后由谁拍板？|Việc này cuối cùng ai là người quyết định?|Họp đối tác
+敲定|qiāo dìng|chốt hạ|敲定细节 = chốt chi tiết.|我们今天就把交货日期敲定。|Hôm nay chúng ta chốt hạ ngày giao hàng.|Họp đối tác
+定金|dìng jīn|tiền cọc (có ràng buộc)|Luật TQ: bên đưa cọc bỏ thì mất cọc; bên nhận cọc vi phạm phải trả gấp đôi. Khác 订金.|合同里写的是定金，你先付一万。|Hợp đồng ghi là tiền cọc, anh đặt trước mười nghìn.|Hợp đồng
+订金|dìng jīn|tiền đặt trước (có thể hoàn)|Đồng âm với 定金 nhưng không có chế tài gấp đôi — xem kỹ chữ trên hợp đồng.|订金可以退，但定金不能退，签之前要看清楚。|Tiền đặt trước có thể hoàn nhưng tiền cọc thì không, trước khi ký phải xem kỹ.|Hợp đồng
 押金|yā jīn|tiền đặt cọc bảo đảm|Như cọc phòng khách sạn, trả lại khi trả phòng.|入住需要交押金。|Nhận phòng cần đặt cọc.
-回扣|huí kòu|tiền lại quả|Kickback — vùng xám, dễ thành hối lộ thương mại.||
-返点|fǎn diǎn|hoàn điểm, chiết khấu lại|Phần trăm trả lại cho đại lý, hướng dẫn viên.||
-佣金|yòng jīn|hoa hồng|Commission hợp pháp, ghi rõ trên hợp đồng.||
-薄利多销|bó lì duō xiāo|lãi mỏng bán nhiều|Chiến lược đại trà — ngược với định vị cao cấp.||
-物超所值|wù chāo suǒ zhí|đáng hơn số tiền bỏ ra|Câu chốt sale được khách Trung ưa.||
-性价比|xìng jià bǐ|tỷ lệ giá trị/giá|性价比高 = đáng tiền. Khách Trung hỏi rất nhiều.||
+回扣|huí kòu|tiền lại quả|Kickback — vùng xám, dễ thành hối lộ thương mại.|他私下问我要不要给他回扣，我拒绝了。|Anh ta hỏi riêng tôi có chịu chi tiền lại quả không, tôi từ chối.|Đàm phán
+返点|fǎn diǎn|hoàn điểm, chiết khấu lại|Phần trăm trả lại cho đại lý, hướng dẫn viên.|每带一个团，旅行社给导游百分之五的返点。|Mỗi đoàn dẫn đến, công ty lữ hành hoàn lại cho hướng dẫn viên năm phần trăm.|Đối tác du lịch
+佣金|yòng jīn|hoa hồng|Commission hợp pháp, ghi rõ trên hợp đồng.|佣金比例要写进合同里。|Tỷ lệ hoa hồng phải ghi vào hợp đồng.|Hợp đồng
+薄利多销|bó lì duō xiāo|lãi mỏng bán nhiều|Chiến lược đại trà — ngược với định vị cao cấp.|我们的策略是薄利多销，靠量取胜。|Chiến lược của chúng tôi là lãi mỏng bán nhiều, thắng nhờ số lượng.|Bán hàng
+物超所值|wù chāo suǒ zhí|đáng hơn số tiền bỏ ra|Câu chốt sale được khách Trung ưa.|这个套餐物超所值，很多客人都回购。|Gói này đáng hơn số tiền bỏ ra, nhiều khách mua lại.|Bán hàng
+性价比|xìng jià bǐ|tỷ lệ giá trị/giá|性价比高 = đáng tiền. Khách Trung hỏi rất nhiều.|客户问得最多的就是性价比。|Điều khách hỏi nhiều nhất là tỷ lệ giá trị trên giá.|Bán hàng
 一分钱一分货|yī fēn qián yī fēn huò|tiền nào của nấy|Câu bảo vệ giá cao.|一分钱一分货，品质您放心。|Tiền nào của nấy, chất lượng anh chị yên tâm.
-便宜没好货|pián yi méi hǎo huò|của rẻ là của ôi|Vế sau: 好货不便宜.||
-买卖不成仁义在|mǎi mài bù chéng rén yì zài|mua bán không thành, tình nghĩa vẫn còn|Câu kết đẹp khi không chốt được — giữ quan hệ cho lần sau.||
-和气生财|hé qì shēng cái|hòa khí sinh tài|Treo trong cửa hàng.||
-生意兴隆|shēng yi xīng lóng|buôn may bán đắt|Câu chúc khai trương.||
-财源广进|cái yuán guǎng jìn|tiền vào như nước|Câu chúc kinh doanh, Tết.||
-开门红|kāi mén hóng|mở hàng thuận lợi|Khởi đầu năm/dự án suôn sẻ.||
-回头客|huí tóu kè|khách quay lại|Thước đo dịch vụ tốt.||
-口碑|kǒu bēi|tiếng tốt truyền miệng|口碑好 = được khen truyền miệng.||
-独家|dú jiā|độc quyền|独家合作 = hợp tác độc quyền.||
-限量|xiàn liàng|giới hạn số lượng|限量版 = phiên bản giới hạn.||
-饥饿营销|jī è yíng xiāo|marketing gây đói|Cố tình khan hiếm để kích cầu — nếu khan hiếm giả thì mất uy tín khi bị lộ.||
-优惠|yōu huì|ưu đãi|优惠价 = giá ưu đãi.||
+便宜没好货|pián yi méi hǎo huò|của rẻ là của ôi|Vế sau: 好货不便宜.|客户嫌贵时我说：便宜没好货，好货不便宜。|Khi khách chê đắt tôi nói: của rẻ là của ôi, hàng tốt không rẻ.|Bán hàng
+买卖不成仁义在|mǎi mài bù chéng rén yì zài|mua bán không thành, tình nghĩa vẫn còn|Câu kết đẹp khi không chốt được — giữ quan hệ cho lần sau.|这次没谈成没关系，买卖不成仁义在。|Lần này không chốt được cũng không sao, mua bán không thành tình nghĩa vẫn còn.|Bán hàng
+和气生财|hé qì shēng cái|hòa khí sinh tài|Treo trong cửa hàng.|店里挂着“和气生财”四个字。|Trong quán treo bốn chữ “hòa khí sinh tài”.|Cửa hàng
+生意兴隆|shēng yi xīng lóng|buôn may bán đắt|Câu chúc khai trương.|祝您的新店生意兴隆！|Chúc cửa hàng mới của ngài buôn may bán đắt!|Khai trương
+财源广进|cái yuán guǎng jìn|tiền vào như nước|Câu chúc kinh doanh, Tết.|新年快乐，祝您财源广进！|Chúc mừng năm mới, chúc ngài tiền vào như nước!|Ngày Tết
+开门红|kāi mén hóng|mở hàng thuận lợi|Khởi đầu năm/dự án suôn sẻ.|新年第一单拿下了，开门红！|Đơn đầu năm đã chốt xong, mở hàng thuận lợi!|Họp nội bộ
+回头客|huí tóu kè|khách quay lại|Thước đo dịch vụ tốt.|我们的生意主要靠回头客。|Việc làm ăn của chúng tôi chủ yếu nhờ khách quay lại.|Cửa hàng
+口碑|kǒu bēi|tiếng tốt truyền miệng|口碑好 = được khen truyền miệng.|做服务业最重要的是口碑。|Làm ngành dịch vụ quan trọng nhất là tiếng tốt truyền miệng.|Họp nội bộ
+独家|dú jiā|độc quyền|独家合作 = hợp tác độc quyền.|我们想和您谈独家合作。|Chúng tôi muốn bàn với ngài về hợp tác độc quyền.|Họp đối tác
+限量|xiàn liàng|giới hạn số lượng|限量版 = phiên bản giới hạn.|这款是限量版，只有两百件。|Mẫu này là bản giới hạn, chỉ có hai trăm chiếc.|Bán hàng
+饥饿营销|jī è yíng xiāo|marketing gây đói|Cố tình khan hiếm để kích cầu — nếu khan hiếm giả thì mất uy tín khi bị lộ.|他们总说“只剩最后几件”，这是饥饿营销。|Họ cứ nói “chỉ còn mấy cái cuối”, đó là marketing gây đói.|Nhận diện chiêu
+优惠|yōu huì|ưu đãi|优惠价 = giá ưu đãi.|现在下单有优惠，您考虑一下。|Giờ đặt hàng có ưu đãi, ngài cân nhắc nhé.|Bán hàng
 打折|dǎ zhé|giảm giá|Chú ý: 打八折 = bán 80% giá, tức giảm 20%, không phải giảm 80%.|全场打八折。|Toàn bộ cửa hàng giảm 20%.
-套餐|tào cān|combo, gói|Gói dịch vụ: 蜜月套餐 (gói trăng mật).||
-包价|bāo jià|giá trọn gói|包价旅游 = tour trọn gói.||
-增值服务|zēng zhí fú wù|dịch vụ giá trị gia tăng|Thêm giá trị thay vì giảm giá.||
-双赢|shuāng yíng|đôi bên cùng thắng|Câu kết đề xuất hợp tác.||
+套餐|tào cān|combo, gói|Gói dịch vụ: 蜜月套餐 (gói trăng mật).|我们推出了蜜月套餐，含晚餐和花束。|Chúng tôi ra mắt gói trăng mật, gồm bữa tối và hoa.|Khách sạn
+包价|bāo jià|giá trọn gói|包价旅游 = tour trọn gói.|这是包价旅游，机票、住宿都包括。|Đây là tour giá trọn gói, đã gồm vé máy bay và chỗ ở.|Bán tour
+增值服务|zēng zhí fú wù|dịch vụ giá trị gia tăng|Thêm giá trị thay vì giảm giá.|不降价，我们增加免费接送机的增值服务。|Không giảm giá, chúng tôi bổ sung dịch vụ giá trị gia tăng đưa đón sân bay miễn phí.|Bán hàng
+双赢|shuāng yíng|đôi bên cùng thắng|Câu kết đề xuất hợp tác.|这个方案对双方都有利，是个双赢的选择。|Phương án này có lợi cho cả hai, là lựa chọn đôi bên cùng thắng.|Họp đối tác
 合作愉快|hé zuò yú kuài|hợp tác vui vẻ|Câu khi bắt tay chốt deal.|合作愉快！|Chúc hợp tác vui vẻ!
-好商量|hǎo shāng liang|dễ thương lượng|价格好商量 — còn có thể bàn giá.||
-没得商量|méi de shāng liang|không có gì để bàn|Câu cứng rắn, đóng cửa thương lượng.||
-再考虑考虑|zài kǎo lǜ kǎo lǜ|để tôi suy nghĩ thêm|Thường là từ chối khéo. Đỡ: hỏi băn khoăn là ngân sách, thời điểm hay niềm tin vào kết quả.||
-研究研究|yán jiū yán jiū|để chúng tôi nghiên cứu đã|Văn hóa công sở TQ: thường nghĩa là "không".||
-回头再说|huí tóu zài shuō|để sau hãy nói|Gác lại, khả năng cao không quay lại. Đỡ: chốt lịch hẹn cụ thể ngay lúc đó.||
-原则上同意|yuán zé shang tóng yì|về nguyên tắc là đồng ý|Ngầm: còn điều kiện, chưa phải "có".||
+好商量|hǎo shāng liang|dễ thương lượng|价格好商量 — còn có thể bàn giá.|价格好商量，您说个数。|Giá dễ thương lượng, ngài nói con số đi.|Đàm phán giá
+没得商量|méi de shāng liang|không có gì để bàn|Câu cứng rắn, đóng cửa thương lượng.|付款方式这点没得商量。|Điều khoản thanh toán này không có gì để bàn.|Đàm phán
+再考虑考虑|zài kǎo lǜ kǎo lǜ|để tôi suy nghĩ thêm|Thường là từ chối khéo. Đỡ: hỏi băn khoăn là ngân sách, thời điểm hay niềm tin vào kết quả.|客户说“再考虑考虑”，多半是委婉拒绝，要问清他到底顾虑什么。|Khách nói “để tôi suy nghĩ thêm”, phần nhiều là từ chối khéo, cần hỏi rõ họ băn khoăn điều gì.|Nhận diện chiêu
+研究研究|yán jiū yán jiū|để chúng tôi nghiên cứu đã|Văn hóa công sở TQ: thường nghĩa là "không".|对方说“我们研究研究”，通常就是没有下文了。|Bên kia nói “để chúng tôi nghiên cứu đã”, thường nghĩa là không có tin tức gì nữa.|Họp đối tác
+回头再说|huí tóu zài shuō|để sau hãy nói|Gác lại, khả năng cao không quay lại. Đỡ: chốt lịch hẹn cụ thể ngay lúc đó.|他说“回头再说”，我们要马上约下次时间。|Ông ấy nói “để sau hãy nói”, ta phải hẹn luôn lịch lần sau.|Họp đối tác
+原则上同意|yuán zé shang tóng yì|về nguyên tắc là đồng ý|Ngầm: còn điều kiện, chưa phải "có".|他们原则上同意，但还有几个条件。|Họ về nguyên tắc là đồng ý nhưng còn vài điều kiện.|Họp đối tác
 尽量|jǐn liàng|cố gắng hết sức|Ngầm: không hứa chắc.|我尽量吧。|Tôi sẽ cố.
-不是钱的问题|bù shì qián de wèn tí|không phải chuyện tiền|Thường đúng là chuyện tiền — hoặc chuyện niềm tin, thể diện.||
-压价|yā jià|ép giá|Khách ép giá: đổi điều kiện (số lượng, thời hạn) thay vì giảm trơn.||
-抬价|tái jià|đẩy giá lên|Khi biết đối phương đang cần gấp.||
-杀熟|shā shú|chặt chém khách quen|大数据杀熟 = app tính giá cao hơn cho khách quen.||
-宰客|zǎi kè|chặt chém khách|Nỗi ám ảnh của khách du lịch Trung khi đi nước ngoài.||
-货比三家|huò bǐ sān jiā|so hàng ba nhà|Khách sẽ so sánh — chuẩn bị sẵn lý do mình khác biệt.||
-签合同|qiān hé tong|ký hợp đồng|白纸黑字 = giấy trắng mực đen.||
-违约金|wéi yuē jīn|tiền phạt vi phạm hợp đồng|Ghi rõ trong hợp đồng.||
-分期付款|fēn qī fù kuǎn|thanh toán theo đợt, trả góp|Giải pháp khi khách ngại ngân sách.||
-预付款|yù fù kuǎn|tiền trả trước|Thường 30–50% khi ký.||
-尾款|wěi kuǎn|khoản thanh toán còn lại|Trả khi bàn giao.||
-账期|zhàng qī|kỳ hạn công nợ|账期 30 天 = trả trong 30 ngày.||
-客户画像|kè hù huà xiàng|chân dung khách hàng|Phân tích khách mục tiêu.||
-痛点|tòng diǎn|điểm đau (pain point)|Vấn đề khiến khách khó chịu nhất — mở lời bằng nó.||
-卖点|mài diǎn|điểm bán hàng (USP)|核心卖点 = điểm bán cốt lõi.||
-引流|yǐn liú|kéo traffic, dẫn khách|Đưa khách từ kênh này sang kênh khác.||
-转化率|zhuǎn huà lǜ|tỷ lệ chuyển đổi|率 đọc lǜ.||
-复购|fù gòu|mua lại|复购率 = tỷ lệ mua lại.||
-私域流量|sī yù liú liàng|traffic riêng|Khách nằm trong WeChat/nhóm của mình, không phụ thuộc nền tảng.||
-背书|bèi shū|bảo chứng (endorse)|Nghĩa gốc: học thuộc lòng; nghĩa thương mại: đứng ra bảo đảm.||
-高端定制|gāo duān dìng zhì|thiết kế riêng cao cấp|Từ khóa marketing dịch vụ sang.||
-尊享|zūn xiǎng|tận hưởng tôn quý|尊享服务, 尊享套房 — từ cho phân khúc cao cấp.||
-贵宾|guì bīn|khách quý, VIP|贵宾室 = phòng VIP.||
-一站式服务|yī zhàn shì fú wù|dịch vụ trọn gói một điểm|Khách chỉ cần liên hệ một nơi.||
-物有所值|wù yǒu suǒ zhí|đáng đồng tiền|Nhẹ hơn 物超所值.||
-欲购从速|yù gòu cóng sù|muốn mua xin nhanh tay|Câu thúc giục cổ điển trên quảng cáo.||
-名额有限|míng é yǒu xiàn|số suất có hạn|Chỉ dùng khi thật sự có hạn.||
-先到先得|xiān dào xiān dé|ai đến trước được trước|First come first served.||
-包您满意|bāo nín mǎn yì|bảo đảm ngài hài lòng|Cam kết mạnh — chỉ nói khi làm được.||
-售后|shòu hòu|hậu mãi|售后无忧 = hậu mãi không lo.||
-投诉|tóu sù|khiếu nại|Xử lý khiếu nại nhanh giữ được 口碑.||
+不是钱的问题|bù shì qián de wèn tí|không phải chuyện tiền|Thường đúng là chuyện tiền — hoặc chuyện niềm tin, thể diện.|他说“不是钱的问题”，其实还是价格没谈拢。|Ông ấy nói “không phải chuyện tiền”, thật ra vẫn là giá chưa ngã ngũ.|Đàm phán
+压价|yā jià|ép giá|Khách ép giá: đổi điều kiện (số lượng, thời hạn) thay vì giảm trơn.|客户想压价，我们就要求他增加订货量。|Khách muốn ép giá, ta đòi họ tăng số lượng đặt hàng.|Đàm phán giá
+抬价|tái jià|đẩy giá lên|Khi biết đối phương đang cần gấp.|他知道我们急着用货，就趁机抬价。|Anh ta biết ta cần hàng gấp nên nhân cơ hội đẩy giá lên.|Đàm phán giá
+杀熟|shā shú|chặt chém khách quen|大数据杀熟 = app tính giá cao hơn cho khách quen.|同一个酒店，老用户反而更贵，这就是大数据杀熟。|Cùng một khách sạn mà người dùng lâu năm lại đắt hơn, đó là chặt chém khách quen bằng dữ liệu lớn.|Mua sắm
+宰客|zǎi kè|chặt chém khách|Nỗi ám ảnh của khách du lịch Trung khi đi nước ngoài.|游客最怕在国外被宰客。|Du khách sợ nhất là bị chặt chém khi ở nước ngoài.|Du lịch
+货比三家|huò bǐ sān jiā|so hàng ba nhà|Khách sẽ so sánh — chuẩn bị sẵn lý do mình khác biệt.|客户肯定会货比三家，我们要准备好差异点。|Khách chắc chắn sẽ so hàng ba nhà, ta phải chuẩn bị sẵn điểm khác biệt.|Mua sắm
+签合同|qiān hé tong|ký hợp đồng|白纸黑字 = giấy trắng mực đen.|我们先签合同，再付预付款。|Chúng ta ký hợp đồng trước, rồi mới trả tiền ứng trước.|Hợp đồng
+违约金|wéi yuē jīn|tiền phạt vi phạm hợp đồng|Ghi rõ trong hợp đồng.|违约金的比例要写清楚。|Tỷ lệ tiền phạt vi phạm hợp đồng phải ghi rõ.|Hợp đồng
+分期付款|fēn qī fù kuǎn|thanh toán theo đợt, trả góp|Giải pháp khi khách ngại ngân sách.|预算紧张的话，可以分期付款。|Nếu ngân sách eo hẹp thì có thể thanh toán theo đợt.|Bán hàng
+预付款|yù fù kuǎn|tiền trả trước|Thường 30–50% khi ký.|签约时先付百分之三十预付款。|Khi ký hợp đồng trả trước ba mươi phần trăm tiền ứng.|Hợp đồng
+尾款|wěi kuǎn|khoản thanh toán còn lại|Trả khi bàn giao.|尾款在验收合格后一周内支付。|Khoản còn lại thanh toán trong vòng một tuần sau khi nghiệm thu đạt.|Hợp đồng
+账期|zhàng qī|kỳ hạn công nợ|账期 30 天 = trả trong 30 ngày.|客户要求账期六十天，我们只能给三十天。|Khách yêu cầu kỳ hạn công nợ sáu mươi ngày, ta chỉ có thể cho ba mươi ngày.|Đàm phán
+客户画像|kè hù huà xiàng|chân dung khách hàng|Phân tích khách mục tiêu.|先做客户画像，再决定推广渠道。|Làm chân dung khách hàng trước, rồi mới quyết định kênh quảng bá.|Họp marketing
+痛点|tòng diǎn|điểm đau (pain point)|Vấn đề khiến khách khó chịu nhất — mở lời bằng nó.|先找到客户的痛点，再介绍我们的产品。|Tìm ra điểm đau của khách trước rồi hãy giới thiệu sản phẩm.|Bán hàng
+卖点|mài diǎn|điểm bán hàng (USP)|核心卖点 = điểm bán cốt lõi.|这款产品的核心卖点是省电。|Điểm bán cốt lõi của sản phẩm này là tiết kiệm điện.|Họp marketing
+引流|yǐn liú|kéo traffic, dẫn khách|Đưa khách từ kênh này sang kênh khác.|我们靠短视频给门店引流。|Chúng tôi dùng video ngắn để kéo khách về cửa hàng.|Họp marketing
+转化率|zhuǎn huà lǜ|tỷ lệ chuyển đổi|率 đọc lǜ.|这个页面的转化率太低了，要改。|Tỷ lệ chuyển đổi của trang này quá thấp, cần sửa.|Họp marketing
+复购|fù gòu|mua lại|复购率 = tỷ lệ mua lại.|新用户很多，但复购太少。|Người dùng mới nhiều nhưng mua lại quá ít.|Họp marketing
+私域流量|sī yù liú liàng|traffic riêng|Khách nằm trong WeChat/nhóm của mình, không phụ thuộc nền tảng.|我们把客人拉进微信群，做私域流量。|Chúng tôi kéo khách vào nhóm WeChat để xây traffic riêng.|Họp marketing
+背书|bèi shū|bảo chứng (endorse)|Nghĩa gốc: học thuộc lòng; nghĩa thương mại: đứng ra bảo đảm.|有大公司为我们背书，客户更容易信任。|Có công ty lớn bảo chứng cho chúng tôi nên khách dễ tin hơn.|Họp đối tác
+高端定制|gāo duān dìng zhì|thiết kế riêng cao cấp|Từ khóa marketing dịch vụ sang.|我们提供高端定制的旅行方案。|Chúng tôi cung cấp lịch trình du lịch thiết kế riêng cao cấp.|Bán hàng
+尊享|zūn xiǎng|tận hưởng tôn quý|尊享服务, 尊享套房 — từ cho phân khúc cao cấp.|入住行政楼层可尊享专属早餐。|Lưu trú tầng hành chính được tận hưởng bữa sáng riêng tôn quý.|Khách sạn
+贵宾|guì bīn|khách quý, VIP|贵宾室 = phòng VIP.|欢迎各位贵宾，请这边走。|Chào mừng các vị khách quý, xin mời đi lối này.|Khách sạn
+一站式服务|yī zhàn shì fú wù|dịch vụ trọn gói một điểm|Khách chỉ cần liên hệ một nơi.|我们提供机票、酒店到导游的一站式服务。|Chúng tôi cung cấp dịch vụ trọn gói một điểm, từ vé máy bay, khách sạn đến hướng dẫn viên.|Bán hàng
+物有所值|wù yǒu suǒ zhí|đáng đồng tiền|Nhẹ hơn 物超所值.|客人普遍反映价格物有所值。|Khách nhìn chung phản hồi giá cả đáng đồng tiền.|Bán hàng
+欲购从速|yù gòu cóng sù|muốn mua xin nhanh tay|Câu thúc giục cổ điển trên quảng cáo.|活动只到周日，欲购从速！|Chương trình chỉ đến Chủ nhật, muốn mua xin nhanh tay!|Quảng cáo
+名额有限|míng é yǒu xiàn|số suất có hạn|Chỉ dùng khi thật sự có hạn.|本次培训名额有限，报名从速。|Khóa đào tạo lần này số suất có hạn, đăng ký sớm nhé.|Quảng cáo
+先到先得|xiān dào xiān dé|ai đến trước được trước|First come first served.|优惠券先到先得，领完即止。|Phiếu giảm giá ai đến trước được trước, hết là thôi.|Quảng cáo
+包您满意|bāo nín mǎn yì|bảo đảm ngài hài lòng|Cam kết mạnh — chỉ nói khi làm được.|您试试看，保证质量，包您满意。|Ngài dùng thử đi, chất lượng được bảo đảm, ngài sẽ hài lòng.|Bán hàng
+售后|shòu hòu|hậu mãi|售后无忧 = hậu mãi không lo.|买了有问题请找我，我们售后无忧。|Mua có vấn đề cứ tìm tôi, chúng tôi hậu mãi không lo.|Bán hàng
+投诉|tóu sù|khiếu nại|Xử lý khiếu nại nhanh giữ được 口碑.|客人投诉后，我们必须在一小时内回复。|Sau khi khách khiếu nại, chúng ta phải phản hồi trong vòng một giờ.|Dịch vụ khách

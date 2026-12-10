@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Đọc chuyen_de_*.txt → topics.json, tự sinh âm Hán Việt, kiểm tra pinyin với pypinyin.
+Mỗi dòng: Hán tự|pinyin|nghĩa|ghi chú|câu ví dụ|dịch ví dụ[|tình huống]
 Cách chạy: python3 build_topics.py <DATA_DIR có hanviet.csv> <OUT_JSON> [--check]
 """
 import glob, json, os, re, sys, unicodedata
@@ -92,11 +93,12 @@ for path in sorted(glob.glob(os.path.join(HERE, "chuyen_de_*.txt"))):
             cur = {"id": i, "name": name, "desc": desc, "notes": []}
             decks.append(cur); continue
         f = ln.split("|")
-        if len(f) != 6:
+        if len(f) not in (6, 7):
             problems.append(("cột", len(f), ln)); continue
-        w, py, vi, note, exz, exv = [x.strip() for x in f]
+        f = [x.strip() for x in f] + [""] * (7 - len(f))
+        w, py, vi, note, exz, exv, ctx = f
         hv = hanviet(w, py)
-        cur["notes"].append([w, py, hv, vi, note, exz, exv])
+        cur["notes"].append([w, py, hv, vi, note, exz, exv, ctx])
         if CHECK:
             base = re.sub(r"（[^）]*）", "", w)
             hans = [c for c in base if is_han(c)]

@@ -1,89 +1,89 @@
 @vivon|Ví von · Tục ngữ · Yết hậu ngữ 比喻·俗语·歇后语|Cách người Trung so sánh và nói bóng gió hằng ngày. Yết hậu ngữ (歇后语) có hai vế nối bằng "——": người nói thường chỉ nói vế đầu, người nghe tự hiểu vế sau, nhiều câu chơi chữ đồng âm.
-井底之蛙|jǐng dǐ zhī wā|ếch ngồi đáy giếng|Người hiểu biết hạn hẹp.||
-对牛弹琴|duì niú tán qín|đàn gảy tai trâu|Nói với người không hiểu.||
-纸老虎|zhǐ lǎo hǔ|hổ giấy|Bề ngoài đáng sợ, thực chất yếu. Mao Trạch Đông dùng nổi tiếng.||
-铁饭碗|tiě fàn wǎn|bát cơm sắt|Việc làm ổn định suốt đời (biên chế nhà nước).||
+井底之蛙|jǐng dǐ zhī wā|ếch ngồi đáy giếng|Người hiểu biết hạn hẹp.|只看国内市场，就成了井底之蛙。|Chỉ nhìn thị trường trong nước thì thành ếch ngồi đáy giếng.|Bạn bè
+对牛弹琴|duì niú tán qín|đàn gảy tai trâu|Nói với người không hiểu.|跟他讲这些技术细节，简直是对牛弹琴。|Nói với anh ta mấy chi tiết kỹ thuật này đúng là đàn gảy tai trâu.|Bạn bè
+纸老虎|zhǐ lǎo hǔ|hổ giấy|Bề ngoài đáng sợ, thực chất yếu. Mao Trạch Đông dùng nổi tiếng.|对手看着很吓人，其实是纸老虎。|Đối thủ trông đáng sợ nhưng thực ra là hổ giấy.|Bình luận
+铁饭碗|tiě fàn wǎn|bát cơm sắt|Việc làm ổn định suốt đời (biên chế nhà nước).|他父母一直想让他考公务员，端个铁饭碗。|Bố mẹ anh ấy luôn muốn con thi công chức để có bát cơm sắt.|Gia đình
 马后炮|mǎ hòu pào|pháo sau mã — nói khi đã muộn|Từ cờ tướng: góp ý khi việc đã xong.|别放马后炮了。|Đừng nói khi mọi chuyện đã rồi.
-墙头草|qiáng tóu cǎo|cỏ đầu tường, ba phải|Gió chiều nào ngả chiều ấy.||
-替罪羊|tì zuì yáng|con dê tế thần|Người chịu tội thay.||
+墙头草|qiáng tóu cǎo|cỏ đầu tường, ba phải|Gió chiều nào ngả chiều ấy.|他就是墙头草，哪边强就倒向哪边。|Hắn đúng là cỏ đầu tường, bên nào mạnh thì ngả theo bên đó.|Công sở
+替罪羊|tì zuì yáng|con dê tế thần|Người chịu tội thay.|项目失败后，小王成了替罪羊。|Dự án thất bại, Tiểu Vương thành con dê tế thần.|Công sở
 炒鱿鱼|chǎo yóu yú|xào mực — đuổi việc|Mực xào cuộn lại như cuộn chăn gói đồ ra đi.|他被老板炒鱿鱼了。|Anh ta bị sếp đuổi việc rồi.
-吃醋|chī cù|ăn giấm — ghen|Ghen trong tình cảm.||
+吃醋|chī cù|ăn giấm — ghen|Ghen trong tình cảm.|你跟别的女生聊天，她吃醋了。|Cậu nói chuyện với cô gái khác, cô ấy ghen rồi.|Bạn bè
 放鸽子|fàng gē zi|thả chim bồ câu — cho leo cây|Hẹn rồi không đến.|他又放我鸽子了。|Anh ta lại cho tôi leo cây.
-穿小鞋|chuān xiǎo xié|đi giày chật — bị trù dập|Bị cấp trên gây khó dễ ngầm.||
-吹牛|chuī niú|thổi trâu — nói khoác|吹牛皮 cũng vậy.||
-背黑锅|bēi hēi guō|đeo nồi đen — gánh tội thay|Bị đổ lỗi oan.||
-敲竹杠|qiāo zhú gàng|gõ đòn tre — chặt chém|Lợi dụng tình thế để đòi giá cắt cổ.||
-碰钉子|pèng dīng zi|đụng phải đinh — bị từ chối thẳng|Bị cự tuyệt khi nhờ vả.||
-泼冷水|pō lěng shuǐ|dội nước lạnh|Làm người khác cụt hứng.||
-二百五|èr bǎi wǔ|đồ ngốc, ngớ ngẩn|Khẩu ngữ chê, khá nặng.||
-半瓶醋|bàn píng cù|nửa chai giấm — biết nửa vời|Thùng rỗng kêu to.||
-落汤鸡|luò tāng jī|gà rơi nồi canh — ướt như chuột lột|Bị mưa ướt sũng.||
-夜猫子|yè māo zi|cú đêm|Người hay thức khuya.||
-铁公鸡|tiě gōng jī|gà trống sắt — keo kiệt|Vế sau ngầm hiểu: 一毛不拔 (không nhổ một sợi lông).||
-母老虎|mǔ lǎo hǔ|cọp cái|Người phụ nữ dữ dằn (thường nói vợ).||
-热锅上的蚂蚁|rè guō shang de mǎ yǐ|kiến bò chảo nóng|Cuống cuồng lo lắng.||
-如鱼得水|rú yú dé shuǐ|như cá gặp nước|Gặp môi trường hợp với mình.||
-如虎添翼|rú hǔ tiān yì|như hổ thêm cánh|Đã mạnh lại thêm mạnh.||
-骑虎难下|qí hǔ nán xià|cưỡi hổ khó xuống|Đã lỡ làm, không dừng được.||
-打草惊蛇|dǎ cǎo jīng shé|đánh cỏ động rắn|Rút dây động rừng.||
-狗急跳墙|gǒu jí tiào qiáng|chó cùng rứt giậu|Bị dồn đến đường cùng thì làm liều — đừng dồn đối thủ vào chân tường.||
-鸡蛋里挑骨头|jī dàn lǐ tiāo gǔ tou|tìm xương trong trứng — bới lông tìm vết|Cố tình bắt lỗi.||
-画蛇添足|huà shé tiān zú|vẽ rắn thêm chân|Làm thừa hỏng việc.||
-守株待兔|shǒu zhū dài tù|ôm cây đợi thỏ|Ngồi chờ may mắn.||
-亡羊补牢|wáng yáng bǔ láo|mất cừu mới sửa chuồng|Ở TQ mang nghĩa tích cực: sửa sai vẫn chưa muộn (vế sau: 犹未为晚).||
-狐假虎威|hú jiǎ hǔ wēi|cáo mượn oai hùm|Dựa thế người khác để ra oai.||
-塞翁失马|sài wēng shī mǎ|tái ông mất ngựa|Họa phúc khó lường (焉知非福).||
-掩耳盗铃|yǎn ěr dào líng|bịt tai trộm chuông|Tự lừa mình.||
-刻舟求剑|kè zhōu qiú jiàn|khắc thuyền tìm gươm|Cứng nhắc, không theo thời thế.||
-拔苗助长|bá miáo zhù zhǎng|nhổ mạ giúp lúa lớn|Nóng vội hỏng việc.||
-叶公好龙|yè gōng hào lóng|Diệp Công thích rồng|Nói thích nhưng gặp thật thì sợ.||
-朝三暮四|zhāo sān mù sì|sáng ba chiều bốn|Thay đổi thất thường. 朝 đọc zhāo.||
-纸上谈兵|zhǐ shàng tán bīng|bàn binh trên giấy|Triệu Quát chỉ giỏi lý thuyết, thua trận Trường Bình.||
-过河拆桥|guò hé chāi qiáo|qua cầu rút ván|Vô ơn.||
-卸磨杀驴|xiè mò shā lǘ|tháo cối giết lừa|Xong việc thì vứt bỏ người đã giúp mình.||
-落井下石|luò jǐng xià shí|ném đá xuống giếng|Thừa lúc người gặp nạn mà hại thêm.||
-雪中送炭|xuě zhōng sòng tàn|đưa than ngày tuyết|Giúp lúc khó khăn — được nhớ lâu hơn 锦上添花.||
-锦上添花|jǐn shàng tiān huā|dệt hoa trên gấm|Tốt lại thêm tốt.||
-杯弓蛇影|bēi gōng shé yǐng|thấy bóng cung trong chén ngỡ là rắn|Đa nghi, tự dọa mình.||
-癞蛤蟆想吃天鹅肉|lài há ma xiǎng chī tiān é ròu|cóc ghẻ đòi ăn thịt thiên nga|Mơ điều không tương xứng.||
-三个臭皮匠，顶个诸葛亮|sān gè chòu pí jiàng, dǐng gè zhū gě liàng|ba ông thợ da bằng một Gia Cát Lượng|Ba cây chụm lại nên hòn núi cao.||
-天下没有免费的午餐|tiān xià méi yǒu miǎn fèi de wǔ cān|trên đời không có bữa trưa miễn phí|Cảnh giác với ưu đãi "quá ngon".||
-车到山前必有路|chē dào shān qián bì yǒu lù|xe đến chân núi ắt có đường|Rồi sẽ có cách.||
-冰冻三尺，非一日之寒|bīng dòng sān chǐ, fēi yī rì zhī hán|băng dày ba thước không phải do lạnh một ngày|Mọi chuyện đều có nguyên nhân tích tụ.||
-一山不容二虎|yī shān bù róng èr hǔ|một núi không thể có hai hổ|Hai người mạnh khó cùng tồn tại.||
-杀鸡焉用牛刀|shā jī yān yòng niú dāo|giết gà cần gì dao mổ trâu|Việc nhỏ không cần người giỏi/công cụ lớn.||
-不到黄河心不死|bù dào huáng hé xīn bù sǐ|chưa đến Hoàng Hà chưa chết tâm|Chưa thấy quan tài chưa đổ lệ.||
-摸着石头过河|mō zhe shí tou guò hé|dò đá qua sông|Làm từng bước, vừa làm vừa rút kinh nghiệm — gắn với cải cách thời Đặng Tiểu Bình.||
-不管黑猫白猫，捉到老鼠就是好猫|bù guǎn hēi māo bái māo, zhuō dào lǎo shǔ jiù shì hǎo māo|mèo trắng mèo đen, bắt được chuột là mèo tốt|Đặng Tiểu Bình: hiệu quả quan trọng hơn hình thức.||
-远水救不了近火|yuǎn shuǐ jiù bù liǎo jìn huǒ|nước xa không cứu được lửa gần|Giúp xa thì không kịp.||
-近水楼台先得月|jìn shuǐ lóu tái xiān dé yuè|lầu gần nước được trăng trước|Gần thì có lợi thế — lý do phải có mặt thường xuyên bên khách hàng.||
-人靠衣装，佛靠金装|rén kào yī zhuāng, fó kào jīn zhuāng|người đẹp vì lụa, Phật đẹp vì vàng|Hình thức quan trọng.||
-外甥打灯笼——照舅（旧）|wài sheng dǎ dēng long —— zhào jiù|cháu cầm đèn soi cậu → như cũ|Chơi chữ: 舅 (cậu) đồng âm 旧 (cũ). Ý: vẫn như cũ.||
-竹篮打水——一场空|zhú lán dǎ shuǐ —— yī chǎng kōng|giỏ tre múc nước → công cốc|Mất công vô ích.||
-哑巴吃黄连——有苦说不出|yǎ ba chī huáng lián —— yǒu kǔ shuō bù chū|người câm ăn hoàng liên → khổ mà không nói được|Ngậm bồ hòn làm ngọt.||
-狗拿耗子——多管闲事|gǒu ná hào zi —— duō guǎn xián shì|chó bắt chuột → lo chuyện bao đồng|Việc của mèo mà chó làm.||
-黄鼠狼给鸡拜年——没安好心|huáng shǔ láng gěi jī bài nián —— méi ān hǎo xīn|chồn đến chúc Tết gà → không có ý tốt|Tử tế bất thường thì cảnh giác.||
-泥菩萨过江——自身难保|ní pú sà guò jiāng —— zì shēn nán bǎo|Bồ Tát đất qua sông → thân mình còn khó giữ|Không giúp ai được vì chính mình đang nguy.||
-猪八戒照镜子——里外不是人|zhū bā jiè zhào jìng zi —— lǐ wài bù shì rén|Trư Bát Giới soi gương → trong ngoài đều không ra người|Bị cả hai phía trách.||
-孔夫子搬家——净是书（输）|kǒng fū zǐ bān jiā —— jìng shì shū|Khổng Tử dọn nhà → toàn sách (toàn thua)|Chơi chữ: 书 (sách) đồng âm 输 (thua).||
-小葱拌豆腐——一清二白|xiǎo cōng bàn dòu fu —— yī qīng èr bái|hành trộn đậu phụ → xanh ra xanh, trắng ra trắng|Trong sạch, rõ ràng.||
-芝麻开花——节节高|zhī ma kāi huā —— jié jié gāo|vừng nở hoa → lên từng nấc|Câu chúc: ngày càng phát.||
-骑驴看唱本——走着瞧|qí lǘ kàn chàng běn —— zǒu zhe qiáo|cưỡi lừa đọc kịch bản → cứ chờ đấy mà xem|Câu thách thức.||
-丈二和尚——摸不着头脑|zhàng èr hé shang —— mō bù zháo tóu nǎo|hòa thượng cao hai trượng → không sờ tới đầu|Không hiểu đầu đuôi.||
-擀面杖吹火——一窍不通|gǎn miàn zhàng chuī huǒ —— yī qiào bù tōng|lấy chày cán bột thổi lửa → không thông lỗ nào|Mù tịt.||
-肉包子打狗——有去无回|ròu bāo zi dǎ gǒu —— yǒu qù wú huí|ném bánh bao thịt vào chó → một đi không trở lại|Cho vay mất luôn.||
-秀才遇到兵——有理说不清|xiù cai yù dào bīng —— yǒu lǐ shuō bù qīng|tú tài gặp lính → có lý cũng không nói rõ được|Gặp kẻ không nói lý.||
-老鼠过街——人人喊打|lǎo shǔ guò jiē —— rén rén hǎn dǎ|chuột chạy qua đường → ai cũng đòi đánh|Bị mọi người ghét.||
-八仙过海——各显神通|bā xiān guò hǎi —— gè xiǎn shén tōng|Bát Tiên qua biển → mỗi người một phép|Mỗi người một tài.||
-司马昭之心——路人皆知|sī mǎ zhāo zhī xīn —— lù rén jiē zhī|lòng Tư Mã Chiêu → người qua đường đều biết|Ý đồ lộ liễu.||
-千里送鹅毛——礼轻情意重|qiān lǐ sòng é máo —— lǐ qīng qíng yì zhòng|nghìn dặm tặng lông ngỗng → quà nhẹ tình nặng|Câu nói khi tặng quà nhỏ.||
-打破砂锅——问到底|dǎ pò shā guō —— wèn dào dǐ|đập vỡ nồi đất → hỏi đến cùng|Chơi chữ: 璺 (vết nứt) đồng âm 问 (hỏi).||
-王婆卖瓜——自卖自夸|wáng pó mài guā —— zì mài zì kuā|bà Vương bán dưa → tự bán tự khen|Mèo khen mèo dài đuôi.||
-姜太公钓鱼——愿者上钩|jiāng tài gōng diào yú —— yuàn zhě shàng gōu|Khương Thái Công câu cá → ai muốn thì cắn câu|Không ép, ai tự nguyện thì đến.||
-和尚打伞——无法无天|hé shang dǎ sǎn —— wú fǎ wú tiān|hòa thượng che ô → không tóc không trời|Chơi chữ: 无发 (không tóc) đồng âm 无法 (vô pháp). Ý: coi trời bằng vung.||
-猫哭耗子——假慈悲|māo kū hào zi —— jiǎ cí bēi|mèo khóc chuột → từ bi giả|Thương hại giả tạo.||
-鸭子死了——嘴硬|yā zi sǐ le —— zuǐ yìng|vịt chết rồi → mỏ vẫn cứng|Sai rõ mà vẫn cãi.||
-门缝里看人——把人看扁了|mén fèng lǐ kàn rén —— bǎ rén kàn biǎn le|nhìn người qua khe cửa → thấy người ta dẹt|Coi thường người khác.||
-茶壶里煮饺子——有口倒不出|chá hú lǐ zhǔ jiǎo zi —— yǒu kǒu dào bù chū|luộc sủi cảo trong ấm trà → có miệng mà đổ không ra|Có tài/ý nhưng không diễn đạt được.||
-脱裤子放屁——多此一举|tuō kù zi fàng pì —— duō cǐ yī jǔ|cởi quần để xì hơi → thừa thãi|Làm việc thừa (khẩu ngữ thô).||
-老虎屁股——摸不得|lǎo hǔ pì gu —— mō bù dé|mông cọp → không sờ được|Người không cho ai đụng tới, không nghe góp ý.||
+穿小鞋|chuān xiǎo xié|đi giày chật — bị trù dập|Bị cấp trên gây khó dễ ngầm.|他得罪了主管，从此老被穿小鞋。|Anh ấy đắc tội trưởng phòng, từ đó cứ bị đi giày chật, bị trù dập.|Công sở
+吹牛|chuī niú|thổi trâu — nói khoác|吹牛皮 cũng vậy.|别听他吹牛，他根本没去过那儿。|Đừng nghe hắn nói khoác, hắn có từng đến đó đâu.|Bạn bè
+背黑锅|bēi hēi guō|đeo nồi đen — gánh tội thay|Bị đổ lỗi oan.|明明是别人的错，却让我背黑锅。|Rõ ràng là lỗi của người khác mà bắt tôi đeo nồi đen.|Công sở
+敲竹杠|qiāo zhú gàng|gõ đòn tre — chặt chém|Lợi dụng tình thế để đòi giá cắt cổ.|景区的小摊趁游客不懂行情，敲竹杠敲得很狠。|Quầy hàng ở khu du lịch lợi dụng khách không rành giá, chặt chém rất tàn.|Du lịch
+碰钉子|pèng dīng zi|đụng phải đinh — bị từ chối thẳng|Bị cự tuyệt khi nhờ vả.|小王上门推销，结果碰了钉子。|Tiểu Vương đến tận nơi chào hàng, kết quả bị từ chối thẳng thừng.|Bán hàng
+泼冷水|pō lěng shuǐ|dội nước lạnh|Làm người khác cụt hứng.|我正兴奋呢，你别给我泼冷水。|Tớ đang hào hứng đây, cậu đừng dội nước lạnh.|Bạn bè
+二百五|èr bǎi wǔ|đồ ngốc, ngớ ngẩn|Khẩu ngữ chê, khá nặng.|你这个二百五，怎么把文件发错人了！|Đồ ngớ ngẩn, sao lại gửi nhầm tài liệu cho người khác!|Bạn bè
+半瓶醋|bàn píng cù|nửa chai giấm — biết nửa vời|Thùng rỗng kêu to.|他只是半瓶醋，别让他在客户面前乱讲。|Anh ta chỉ biết nửa vời, đừng để anh ta nói bậy trước mặt khách.|Họp chuyên môn
+落汤鸡|luò tāng jī|gà rơi nồi canh — ướt như chuột lột|Bị mưa ướt sũng.|突然下大雨，我们都淋成了落汤鸡。|Mưa to bất chợt, bọn mình ướt như chuột lột.|Bạn bè
+夜猫子|yè māo zi|cú đêm|Người hay thức khuya.|他是个夜猫子，凌晨三点还在回消息。|Anh ấy là cú đêm, ba giờ sáng vẫn còn trả tin nhắn.|Bạn bè
+铁公鸡|tiě gōng jī|gà trống sắt — keo kiệt|Vế sau ngầm hiểu: 一毛不拔 (không nhổ một sợi lông).|他请客从来不掏钱，真是只铁公鸡。|Hắn mời khách mà chưa bao giờ móc tiền, đúng là gà trống sắt, keo kiệt.|Bạn bè
+母老虎|mǔ lǎo hǔ|cọp cái|Người phụ nữ dữ dằn (thường nói vợ).|他在家里很怕老婆，朋友都说她是母老虎。|Ở nhà anh ấy rất sợ vợ, bạn bè đều bảo cô ấy là cọp cái.|Gia đình
+热锅上的蚂蚁|rè guō shang de mǎ yǐ|kiến bò chảo nóng|Cuống cuồng lo lắng.|大客户突然要求改合同，他急得像热锅上的蚂蚁。|Khách lớn đột ngột đòi sửa hợp đồng, anh ấy cuống như kiến bò chảo nóng.|Công sở
+如鱼得水|rú yú dé shuǐ|như cá gặp nước|Gặp môi trường hợp với mình.|他换到新岗位后如鱼得水。|Chuyển sang vị trí mới anh ấy như cá gặp nước.|Công sở
+如虎添翼|rú hǔ tiān yì|như hổ thêm cánh|Đã mạnh lại thêm mạnh.|有了新投资，公司如虎添翼。|Có vốn đầu tư mới, công ty như hổ thêm cánh.|Kinh doanh
+骑虎难下|qí hǔ nán xià|cưỡi hổ khó xuống|Đã lỡ làm, không dừng được.|项目投了这么多钱，现在是骑虎难下。|Dự án đã đổ vào nhiều tiền thế này, giờ đúng là cưỡi hổ khó xuống.|Họp nội bộ
+打草惊蛇|dǎ cǎo jīng shé|đánh cỏ động rắn|Rút dây động rừng.|没有证据别急着问他，免得打草惊蛇。|Chưa có bằng chứng thì đừng vội hỏi hắn, kẻo đánh cỏ động rắn.|Điều tra
+狗急跳墙|gǒu jí tiào qiáng|chó cùng rứt giậu|Bị dồn đến đường cùng thì làm liều — đừng dồn đối thủ vào chân tường.|别把对手逼得太狠，小心他狗急跳墙。|Đừng dồn đối thủ quá chặt, coi chừng hắn chó cùng rứt giậu.|Đàm phán
+鸡蛋里挑骨头|jī dàn lǐ tiāo gǔ tou|tìm xương trong trứng — bới lông tìm vết|Cố tình bắt lỗi.|这方案已经够好了，别再鸡蛋里挑骨头。|Phương án này đã đủ tốt rồi, đừng bới lông tìm vết nữa.|Công sở
+画蛇添足|huà shé tiān zú|vẽ rắn thêm chân|Làm thừa hỏng việc.|报告已经很清楚了，再加这一段就是画蛇添足。|Báo cáo đã rất rõ, thêm đoạn này nữa là vẽ rắn thêm chân.|Công sở
+守株待兔|shǒu zhū dài tù|ôm cây đợi thỏ|Ngồi chờ may mắn.|光等客户上门，就是守株待兔。|Chỉ ngồi đợi khách tìm đến thì là ôm cây đợi thỏ.|Lời khuyên
+亡羊补牢|wáng yáng bǔ láo|mất cừu mới sửa chuồng|Ở TQ mang nghĩa tích cực: sửa sai vẫn chưa muộn (vế sau: 犹未为晚).|出了事故才加强安检，亡羊补牢，犹未为晚。|Xảy ra sự cố mới siết kiểm tra an ninh, mất cừu mới sửa chuồng, vẫn chưa muộn.|Họp nội bộ
+狐假虎威|hú jiǎ hǔ wēi|cáo mượn oai hùm|Dựa thế người khác để ra oai.|他拿着老板的名号到处吓人，真是狐假虎威。|Hắn cầm danh nghĩa sếp đi dọa người khắp nơi, đúng là cáo mượn oai hùm.|Công sở
+塞翁失马|sài wēng shī mǎ|tái ông mất ngựa|Họa phúc khó lường (焉知非福).|没拿到这单未必是坏事，塞翁失马，焉知非福。|Không chốt được đơn này chưa chắc là xấu, tái ông mất ngựa, biết đâu là phúc.|Động viên
+掩耳盗铃|yǎn ěr dào líng|bịt tai trộm chuông|Tự lừa mình.|问题摆在那里，装作看不见就是掩耳盗铃。|Vấn đề bày ra đó, giả vờ không thấy là bịt tai trộm chuông.|Họp nội bộ
+刻舟求剑|kè zhōu qiú jiàn|khắc thuyền tìm gươm|Cứng nhắc, không theo thời thế.|市场早变了，还照老办法做就是刻舟求剑。|Thị trường đã đổi từ lâu, vẫn làm theo cách cũ là khắc thuyền tìm gươm.|Họp chiến lược
+拔苗助长|bá miáo zhù zhǎng|nhổ mạ giúp lúa lớn|Nóng vội hỏng việc.|孩子才三岁就逼他学五门课，这是拔苗助长。|Con mới ba tuổi đã ép học năm môn, đó là nhổ mạ giúp lúa lớn.|Gia đình
+叶公好龙|yè gōng hào lóng|Diệp Công thích rồng|Nói thích nhưng gặp thật thì sợ.|他说想创业，真让他辞职又不敢，叶公好龙。|Anh ta nói muốn khởi nghiệp nhưng bảo nghỉ việc thật thì không dám, đúng là Diệp Công thích rồng.|Bạn bè
+朝三暮四|zhāo sān mù sì|sáng ba chiều bốn|Thay đổi thất thường. 朝 đọc zhāo.|他对工作朝三暮四，一年换了五家公司。|Anh ta thay đổi thất thường với công việc, một năm nhảy năm công ty.|Bạn bè
+纸上谈兵|zhǐ shàng tán bīng|bàn binh trên giấy|Triệu Quát chỉ giỏi lý thuyết, thua trận Trường Bình.|没有实地调研就写方案，只是纸上谈兵。|Chưa khảo sát thực địa mà đã viết phương án thì chỉ là bàn binh trên giấy.|Họp chiến lược
+过河拆桥|guò hé chāi qiáo|qua cầu rút ván|Vô ơn.|他用完我们的资源就翻脸，真是过河拆桥。|Dùng hết nguồn lực của ta là hắn trở mặt, đúng là qua cầu rút ván.|Công sở
+卸磨杀驴|xiè mò shā lǘ|tháo cối giết lừa|Xong việc thì vứt bỏ người đã giúp mình.|老员工刚帮公司渡过难关就被裁，这是卸磨杀驴。|Nhân viên lâu năm vừa giúp công ty vượt khó đã bị cắt, đó là tháo cối giết lừa.|Công sở
+落井下石|luò jǐng xià shí|ném đá xuống giếng|Thừa lúc người gặp nạn mà hại thêm.|他在我最困难时不帮忙，还落井下石。|Lúc tôi khó khăn nhất hắn không giúp, còn ném đá xuống giếng.|Cạnh tranh
+雪中送炭|xuě zhōng sòng tàn|đưa than ngày tuyết|Giúp lúc khó khăn — được nhớ lâu hơn 锦上添花.|你在我最难的时候借钱给我，这是雪中送炭。|Lúc tôi khó nhất anh cho tôi vay tiền, đó là đưa than ngày tuyết.|Tình nghĩa
+锦上添花|jǐn shàng tiān huā|dệt hoa trên gấm|Tốt lại thêm tốt.|大家都夸，您再送一份礼物就是锦上添花了。|Ai cũng khen rồi, ngài tặng thêm một món quà nữa thì là dệt hoa trên gấm.|Bàn tiệc
+杯弓蛇影|bēi gōng shé yǐng|thấy bóng cung trong chén ngỡ là rắn|Đa nghi, tự dọa mình.|你别自己吓自己，这是杯弓蛇影。|Cậu đừng tự dọa mình, đó là thấy bóng cung trong chén ngỡ là rắn.|Bạn bè
+癞蛤蟆想吃天鹅肉|lài há ma xiǎng chī tiān é ròu|cóc ghẻ đòi ăn thịt thiên nga|Mơ điều không tương xứng.|他想追公司的女神，大家笑他癞蛤蟆想吃天鹅肉。|Anh ta muốn theo đuổi nữ thần công ty, mọi người cười anh cóc ghẻ đòi ăn thịt thiên nga.|Bạn bè
+三个臭皮匠，顶个诸葛亮|sān gè chòu pí jiàng, dǐng gè zhū gě liàng|ba ông thợ da bằng một Gia Cát Lượng|Ba cây chụm lại nên hòn núi cao.|三个臭皮匠，顶个诸葛亮，大家一起想办法吧。|Ba ông thợ da bằng một Gia Cát Lượng, mọi người cùng nghĩ cách nhé.|Họp nhóm
+天下没有免费的午餐|tiān xià méi yǒu miǎn fèi de wǔ cān|trên đời không có bữa trưa miễn phí|Cảnh giác với ưu đãi "quá ngon".|送这么多赠品？天下没有免费的午餐。|Tặng nhiều quà kèm thế? Trên đời không có bữa trưa miễn phí.|Nhận diện chiêu
+车到山前必有路|chē dào shān qián bì yǒu lù|xe đến chân núi ắt có đường|Rồi sẽ có cách.|别担心，车到山前必有路。|Đừng lo, xe đến chân núi ắt có đường.|Động viên
+冰冻三尺，非一日之寒|bīng dòng sān chǐ, fēi yī rì zhī hán|băng dày ba thước không phải do lạnh một ngày|Mọi chuyện đều có nguyên nhân tích tụ.|客户流失不是一天的事，冰冻三尺，非一日之寒。|Khách bỏ đi không phải chuyện một ngày, băng dày ba thước không phải do lạnh một ngày.|Họp nội bộ
+一山不容二虎|yī shān bù róng èr hǔ|một núi không thể có hai hổ|Hai người mạnh khó cùng tồn tại.|两个老大同时在公司，一山不容二虎。|Hai ông lớn cùng ở một công ty, một núi không thể có hai hổ.|Công sở
+杀鸡焉用牛刀|shā jī yān yòng niú dāo|giết gà cần gì dao mổ trâu|Việc nhỏ không cần người giỏi/công cụ lớn.|修个小问题不用请总工，杀鸡焉用牛刀。|Sửa lỗi nhỏ không cần mời kỹ sư trưởng, giết gà cần gì dao mổ trâu.|Công sở
+不到黄河心不死|bù dào huáng hé xīn bù sǐ|chưa đến Hoàng Hà chưa chết tâm|Chưa thấy quan tài chưa đổ lệ.|劝了他多少次，他还是不到黄河心不死。|Khuyên bao nhiêu lần, anh ta vẫn chưa đến Hoàng Hà chưa chết tâm.|Bạn bè
+摸着石头过河|mō zhe shí tou guò hé|dò đá qua sông|Làm từng bước, vừa làm vừa rút kinh nghiệm — gắn với cải cách thời Đặng Tiểu Bình.|新市场我们先摸着石头过河，小规模试点。|Thị trường mới ta cứ dò đá qua sông, thử nghiệm quy mô nhỏ trước.|Họp chiến lược
+不管黑猫白猫，捉到老鼠就是好猫|bù guǎn hēi māo bái māo, zhuō dào lǎo shǔ jiù shì hǎo māo|mèo trắng mèo đen, bắt được chuột là mèo tốt|Đặng Tiểu Bình: hiệu quả quan trọng hơn hình thức.|不管黑猫白猫，捉到老鼠就是好猫，能赚钱的方法就是好方法。|Mèo trắng mèo đen, bắt được chuột là mèo tốt, cách nào kiếm ra tiền là cách hay.|Họp nội bộ
+远水救不了近火|yuǎn shuǐ jiù bù liǎo jìn huǒ|nước xa không cứu được lửa gần|Giúp xa thì không kịp.|总部的支援太慢了，远水救不了近火。|Hỗ trợ từ trụ sở chính quá chậm, nước xa không cứu được lửa gần.|Công sở
+近水楼台先得月|jìn shuǐ lóu tái xiān dé yuè|lầu gần nước được trăng trước|Gần thì có lợi thế — lý do phải có mặt thường xuyên bên khách hàng.|我们在客户楼下办公，近水楼台先得月。|Chúng ta làm việc ngay dưới tòa nhà khách, lầu gần nước được trăng trước.|Bán hàng
+人靠衣装，佛靠金装|rén kào yī zhuāng, fó kào jīn zhuāng|người đẹp vì lụa, Phật đẹp vì vàng|Hình thức quan trọng.|见客户要穿正式点，人靠衣装，佛靠金装。|Gặp khách nên ăn mặc trang trọng, người đẹp vì lụa, Phật đẹp vì vàng.|Gặp lần đầu
+外甥打灯笼——照舅（旧）|wài sheng dǎ dēng long —— zhào jiù|cháu cầm đèn soi cậu → như cũ|Chơi chữ: 舅 (cậu) đồng âm 旧 (cũ). Ý: vẫn như cũ.|方案改了半天，他这是外甥打灯笼——照舅（旧）。|Sửa phương án cả buổi, thế này đúng là cháu cầm đèn soi cậu, vẫn như cũ.|Bạn bè
+竹篮打水——一场空|zhú lán dǎ shuǐ —— yī chǎng kōng|giỏ tre múc nước → công cốc|Mất công vô ích.|忙了一年，结果是竹篮打水——一场空。|Bận rộn cả năm, kết quả là giỏ tre múc nước, công cốc.|Kinh doanh
+哑巴吃黄连——有苦说不出|yǎ ba chī huáng lián —— yǒu kǔ shuō bù chū|người câm ăn hoàng liên → khổ mà không nói được|Ngậm bồ hòn làm ngọt.|被老板冤枉了，他只能哑巴吃黄连——有苦说不出。|Bị sếp oan, anh ấy chỉ biết ngậm bồ hòn làm ngọt, khổ mà không nói được.|Công sở
+狗拿耗子——多管闲事|gǒu ná hào zi —— duō guǎn xián shì|chó bắt chuột → lo chuyện bao đồng|Việc của mèo mà chó làm.|这事跟你无关，别狗拿耗子——多管闲事。|Chuyện này không liên quan đến cậu, đừng chó bắt chuột, lo chuyện bao đồng.|Bạn bè
+黄鼠狼给鸡拜年——没安好心|huáng shǔ láng gěi jī bài nián —— méi ān hǎo xīn|chồn đến chúc Tết gà → không có ý tốt|Tử tế bất thường thì cảnh giác.|他突然送你大礼，黄鼠狼给鸡拜年——没安好心。|Anh ta bỗng tặng cậu món quà lớn, chồn đến chúc Tết gà, chẳng có ý tốt gì.|Nhận diện chiêu
+泥菩萨过江——自身难保|ní pú sà guò jiāng —— zì shēn nán bǎo|Bồ Tát đất qua sông → thân mình còn khó giữ|Không giúp ai được vì chính mình đang nguy.|他自己都要被裁了，泥菩萨过江——自身难保，哪还顾得上你。|Chính anh ta cũng sắp bị cắt, Bồ Tát đất qua sông thân còn khó giữ, sao lo được cho cậu.|Công sở
+猪八戒照镜子——里外不是人|zhū bā jiè zhào jìng zi —— lǐ wài bù shì rén|Trư Bát Giới soi gương → trong ngoài đều không ra người|Bị cả hai phía trách.|夹在老板和客户中间，他猪八戒照镜子——里外不是人。|Kẹt giữa sếp và khách, anh ấy như Trư Bát Giới soi gương, trong ngoài đều không ra người.|Công sở
+孔夫子搬家——净是书（输）|kǒng fū zǐ bān jiā —— jìng shì shū|Khổng Tử dọn nhà → toàn sách (toàn thua)|Chơi chữ: 书 (sách) đồng âm 输 (thua).|昨晚打牌我是孔夫子搬家——净是书（输）。|Tối qua chơi bài tôi như Khổng Tử dọn nhà, toàn sách (toàn thua).|Bạn bè
+小葱拌豆腐——一清二白|xiǎo cōng bàn dòu fu —— yī qīng èr bái|hành trộn đậu phụ → xanh ra xanh, trắng ra trắng|Trong sạch, rõ ràng.|我们的账目小葱拌豆腐——一清二白，随便查。|Sổ sách của chúng tôi như hành trộn đậu phụ, trong sạch rõ ràng, cứ việc kiểm tra.|Họp nội bộ
+芝麻开花——节节高|zhī ma kāi huā —— jié jié gāo|vừng nở hoa → lên từng nấc|Câu chúc: ngày càng phát.|祝您的生意芝麻开花——节节高！|Chúc việc làm ăn của ngài như vừng nở hoa, lên từng nấc!|Ngày Tết
+骑驴看唱本——走着瞧|qí lǘ kàn chàng běn —— zǒu zhe qiáo|cưỡi lừa đọc kịch bản → cứ chờ đấy mà xem|Câu thách thức.|你别得意，骑驴看唱本——走着瞧！|Đừng đắc ý, cưỡi lừa đọc kịch bản, cứ chờ đấy mà xem!|Cãi vã
+丈二和尚——摸不着头脑|zhàng èr hé shang —— mō bù zháo tóu nǎo|hòa thượng cao hai trượng → không sờ tới đầu|Không hiểu đầu đuôi.|他讲了半天，我还是丈二和尚——摸不着头脑。|Ông ấy nói cả buổi, tôi vẫn như hòa thượng cao hai trượng, chẳng hiểu đầu đuôi.|Họp nội bộ
+擀面杖吹火——一窍不通|gǎn miàn zhàng chuī huǒ —— yī qiào bù tōng|lấy chày cán bột thổi lửa → không thông lỗ nào|Mù tịt.|说到电脑，我是擀面杖吹火——一窍不通。|Nói đến máy tính thì tôi lấy chày cán bột thổi lửa, mù tịt.|Bạn bè
+肉包子打狗——有去无回|ròu bāo zi dǎ gǒu —— yǒu qù wú huí|ném bánh bao thịt vào chó → một đi không trở lại|Cho vay mất luôn.|借给他的钱就是肉包子打狗——有去无回。|Tiền cho anh ta vay là ném bánh bao thịt vào chó, một đi không trở lại.|Bạn bè
+秀才遇到兵——有理说不清|xiù cai yù dào bīng —— yǒu lǐ shuō bù qīng|tú tài gặp lính → có lý cũng không nói rõ được|Gặp kẻ không nói lý.|跟这种蛮不讲理的人吵，真是秀才遇到兵——有理说不清。|Cãi với kẻ ngang ngược thế này đúng là tú tài gặp lính, có lý cũng không nói rõ được.|Cãi vã
+老鼠过街——人人喊打|lǎo shǔ guò jiē —— rén rén hǎn dǎ|chuột chạy qua đường → ai cũng đòi đánh|Bị mọi người ghét.|造假的商家就是老鼠过街——人人喊打。|Mấy nhà buôn làm hàng giả đúng là chuột chạy qua đường, ai cũng đòi đánh.|Bình luận
+八仙过海——各显神通|bā xiān guò hǎi —— gè xiǎn shén tōng|Bát Tiên qua biển → mỗi người một phép|Mỗi người một tài.|这次比赛大家八仙过海——各显神通。|Cuộc thi lần này mọi người như Bát Tiên qua biển, mỗi người một phép.|Họp nhóm
+司马昭之心——路人皆知|sī mǎ zhāo zhī xīn —— lù rén jiē zhī|lòng Tư Mã Chiêu → người qua đường đều biết|Ý đồ lộ liễu.|他想抢总监的位置，司马昭之心——路人皆知。|Anh ta muốn giành ghế giám đốc, lòng Tư Mã Chiêu người qua đường đều biết.|Công sở
+千里送鹅毛——礼轻情意重|qiān lǐ sòng é máo —— lǐ qīng qíng yì zhòng|nghìn dặm tặng lông ngỗng → quà nhẹ tình nặng|Câu nói khi tặng quà nhỏ.|一点土特产，千里送鹅毛——礼轻情意重，请笑纳。|Chút đặc sản mọn, nghìn dặm tặng lông ngỗng quà nhẹ tình nặng, xin ngài nhận cho.|Tặng quà
+打破砂锅——问到底|dǎ pò shā guō —— wèn dào dǐ|đập vỡ nồi đất → hỏi đến cùng|Chơi chữ: 璺 (vết nứt) đồng âm 问 (hỏi).|这件事我要打破砂锅——问到底，一定查清楚。|Việc này tôi phải đập vỡ nồi đất hỏi đến cùng, nhất định điều tra rõ.|Công sở
+王婆卖瓜——自卖自夸|wáng pó mài guā —— zì mài zì kuā|bà Vương bán dưa → tự bán tự khen|Mèo khen mèo dài đuôi.|我这是王婆卖瓜——自卖自夸，您还是自己试试。|Tôi thế này là bà Vương bán dưa tự bán tự khen, ngài cứ tự dùng thử xem.|Bán hàng
+姜太公钓鱼——愿者上钩|jiāng tài gōng diào yú —— yuàn zhě shàng gōu|Khương Thái Công câu cá → ai muốn thì cắn câu|Không ép, ai tự nguyện thì đến.|价格就这样，姜太公钓鱼——愿者上钩。|Giá là thế này, Khương Thái Công câu cá, ai muốn thì cắn câu.|Bán hàng
+和尚打伞——无法无天|hé shang dǎ sǎn —— wú fǎ wú tiān|hòa thượng che ô → không tóc không trời|Chơi chữ: 无发 (không tóc) đồng âm 无法 (vô pháp). Ý: coi trời bằng vung.|他连老板的话都不听，真是和尚打伞——无法无天。|Đến lời sếp hắn cũng không nghe, đúng là hòa thượng che ô, coi trời bằng vung.|Công sở
+猫哭耗子——假慈悲|māo kū hào zi —— jiǎ cí bēi|mèo khóc chuột → từ bi giả|Thương hại giả tạo.|他现在来安慰你，不过是猫哭耗子——假慈悲。|Giờ hắn đến an ủi cậu chỉ là mèo khóc chuột, thương hại giả tạo.|Bình luận
+鸭子死了——嘴硬|yā zi sǐ le —— zuǐ yìng|vịt chết rồi → mỏ vẫn cứng|Sai rõ mà vẫn cãi.|证据都摆出来了，他还不认，真是鸭子死了——嘴硬。|Bằng chứng bày ra rồi mà vẫn không nhận, đúng là vịt chết rồi mỏ vẫn cứng.|Cãi vã
+门缝里看人——把人看扁了|mén fèng lǐ kàn rén —— bǎ rén kàn biǎn le|nhìn người qua khe cửa → thấy người ta dẹt|Coi thường người khác.|你这是门缝里看人——把人看扁了，小王可比你想的能干。|Cậu thế này là nhìn người qua khe cửa thấy người ta dẹt, Tiểu Vương giỏi hơn cậu nghĩ nhiều.|Công sở
+茶壶里煮饺子——有口倒不出|chá hú lǐ zhǔ jiǎo zi —— yǒu kǒu dào bù chū|luộc sủi cảo trong ấm trà → có miệng mà đổ không ra|Có tài/ý nhưng không diễn đạt được.|他懂很多，可茶壶里煮饺子——有口倒不出，讲不清楚。|Anh ấy biết nhiều nhưng như luộc sủi cảo trong ấm trà, có miệng đổ không ra, nói không rõ.|Họp chuyên môn
+脱裤子放屁——多此一举|tuō kù zi fàng pì —— duō cǐ yī jǔ|cởi quần để xì hơi → thừa thãi|Làm việc thừa (khẩu ngữ thô).|文件已经盖章了还要再签一遍，真是脱裤子放屁——多此一举。|Văn bản đã đóng dấu rồi còn phải ký lại, đúng là cởi quần để xì hơi, thừa thãi.|Công sở
+老虎屁股——摸不得|lǎo hǔ pì gu —— mō bù dé|mông cọp → không sờ được|Người không cho ai đụng tới, không nghe góp ý.|他最听不得批评，简直是老虎屁股——摸不得。|Anh ta không chịu nổi phê bình, đúng là mông cọp, không sờ được.|Công sở

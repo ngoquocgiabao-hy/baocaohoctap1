@@ -1,83 +1,83 @@
 @tamly|Tâm lý · Thao túng · Đọc vị (nhận diện & phòng thủ)|Từ vựng để đọc người và gọi đúng tên chiêu trò khi bị dùng lên mình: kế sách cổ, hiệu ứng tâm lý, thao túng hiện đại (PUA, gaslighting). Mỗi thẻ ghi cách nhận diện hoặc cách đỡ.
 察言观色|chá yán guān sè|sát ngôn quan sắc — nghe lời, xem sắc mặt|Kỹ năng nền của ngành dịch vụ và đàm phán.|做服务行业要学会察言观色。|Làm ngành dịch vụ phải biết quan sát nét mặt lời nói.
-见机行事|jiàn jī xíng shì|tùy cơ hành sự|Không theo kịch bản cứng, đọc tình huống mà làm.||
-随机应变|suí jī yìng biàn|tùy cơ ứng biến|Gần nghĩa 见机行事, nhấn vào phản ứng nhanh.||
+见机行事|jiàn jī xíng shì|tùy cơ hành sự|Không theo kịch bản cứng, đọc tình huống mà làm.|对方态度不明，我们先见机行事，别照本宣科。|Thái độ đối phương chưa rõ, ta cứ tùy cơ hành sự, đừng làm theo kịch bản cứng.|Đàm phán
+随机应变|suí jī yìng biàn|tùy cơ ứng biến|Gần nghĩa 见机行事, nhấn vào phản ứng nhanh.|客户突然改了行程，小王随机应变，马上调整了方案。|Khách đột ngột đổi lịch trình, Tiểu Vương tùy cơ ứng biến, lập tức điều chỉnh phương án.|Tiếp khách
 话里有话|huà lǐ yǒu huà|trong lời có ý khác|Khi nghe câu này về mình: người ta đã nhận ra ẩn ý.|他这句话里有话。|Câu này của anh ta có ẩn ý.
-弦外之音|xián wài zhī yīn|ý ngoài lời|Văn viết của 话里有话.||
-言外之意|yán wài zhī yì|ý tại ngôn ngoại|Phần nghĩa người nói không nói thẳng.||
-听话听音|tīng huà tīng yīn|nghe lời phải nghe ý|Lời khuyên giao tiếp: đừng chỉ nghe mặt chữ.||
-旁敲侧击|páng qiāo cè jī|nói bóng nói gió|Dò hỏi gián tiếp. Phòng thủ: trả lời đúng câu hỏi, không tự khai thêm.||
-投石问路|tóu shí wèn lù|ném đá dò đường|Đưa ra đề nghị thử để xem phản ứng — hay gặp khi đối tác "hỏi thử giá".||
-试探|shì tàn|thăm dò|试探对方的底线 — dò giới hạn của đối phương.||
-揣摩|chuǎi mó|suy đoán, nghiền ngẫm (ý người)|揣摩领导的心思 — đoán ý sếp.||
-心照不宣|xīn zhào bù xuān|ngầm hiểu không nói ra|Hai bên đều biết, giữ thể diện bằng cách không nói thẳng.||
+弦外之音|xián wài zhī yīn|ý ngoài lời|Văn viết của 话里有话.|他说“再看看”，其实是弦外之音：价格太高了。|Anh ta nói “xem thêm đã”, thật ra ý ngoài lời là giá cao quá.|Họp đối tác
+言外之意|yán wài zhī yì|ý tại ngôn ngoại|Phần nghĩa người nói không nói thẳng.|领导这句话的言外之意，是让你自己主动请辞。|Ý tại ngôn ngoại trong câu này của sếp là bảo cậu tự xin nghỉ.|Họp nội bộ
+听话听音|tīng huà tīng yīn|nghe lời phải nghe ý|Lời khuyên giao tiếp: đừng chỉ nghe mặt chữ.|做生意要听话听音，别只听字面意思。|Làm ăn phải nghe lời phải nghe ý, đừng chỉ nghe mặt chữ.|Lời khuyên
+旁敲侧击|páng qiāo cè jī|nói bóng nói gió|Dò hỏi gián tiếp. Phòng thủ: trả lời đúng câu hỏi, không tự khai thêm.|他旁敲侧击地问我们的底价，我只回答了他问的问题。|Anh ta nói bóng nói gió để dò giá sàn của ta, tôi chỉ trả lời đúng điều anh ta hỏi.|Nhận diện chiêu
+投石问路|tóu shí wèn lù|ném đá dò đường|Đưa ra đề nghị thử để xem phản ứng — hay gặp khi đối tác "hỏi thử giá".|对方先报了个低价，明显是投石问路。|Đối phương báo trước một mức giá thấp, rõ ràng là ném đá dò đường.|Đàm phán giá
+试探|shì tàn|thăm dò|试探对方的底线 — dò giới hạn của đối phương.|他们这是在试探我们的底线，不用急着回应。|Họ đang thăm dò giới hạn của ta, không cần vội đáp lại.|Đàm phán
+揣摩|chuǎi mó|suy đoán, nghiền ngẫm (ý người)|揣摩领导的心思 — đoán ý sếp.|小王总爱揣摩领导的心思，比做事还积极。|Tiểu Vương lúc nào cũng thích đoán ý sếp, còn hăng hơn cả làm việc.|Công sở
+心照不宣|xīn zhào bù xuān|ngầm hiểu không nói ra|Hai bên đều biết, giữ thể diện bằng cách không nói thẳng.|这顿饭为什么请，大家心照不宣。|Vì sao có bữa cơm này, mọi người đều ngầm hiểu không cần nói ra.|Bàn tiệc
 打太极|dǎ tài jí|đánh thái cực — đẩy đưa né tránh|Đối tác "đánh thái cực" khi bị hỏi chuyện tiền: hỏi lại câu đóng, có mốc thời gian.|问他什么时候付款，他就跟我打太极。|Hỏi khi nào trả tiền là anh ta đẩy đưa né tránh.
-打哈哈|dǎ hā ha|cười trừ cho qua|Dùng câu đùa để né vấn đề.||
-顾左右而言他|gù zuǒ yòu ér yán tā|lảng sang chuyện khác|Mạnh Tử. Dấu hiệu người đang né câu hỏi chính.||
-绕弯子|rào wān zi|nói vòng vo|"别绕弯子了，直说吧" = đừng vòng vo, nói thẳng đi.||
+打哈哈|dǎ hā ha|cười trừ cho qua|Dùng câu đùa để né vấn đề.|我问他钱什么时候还，他只会打哈哈。|Tôi hỏi khi nào trả tiền, anh ta chỉ cười trừ cho qua.|Nhận diện chiêu
+顾左右而言他|gù zuǒ yòu ér yán tā|lảng sang chuyện khác|Mạnh Tử. Dấu hiệu người đang né câu hỏi chính.|一问到合同，他就顾左右而言他。|Hễ hỏi đến hợp đồng là ông ta lảng sang chuyện khác.|Nhận diện chiêu
+绕弯子|rào wān zi|nói vòng vo|"别绕弯子了，直说吧" = đừng vòng vo, nói thẳng đi.|别绕弯子了，直说吧，你想借多少？|Đừng vòng vo nữa, nói thẳng đi, cậu muốn vay bao nhiêu?|Bạn bè
 PUA|PUA|thao túng tinh thần|Từ "pick-up artist"; ở TQ chỉ mọi kiểu hạ thấp – kiểm soát tinh thần (người yêu, sếp). Dấu hiệu: luôn khiến bạn thấy mình kém, phải phụ thuộc.|他一直在PUA你，别信他。|Anh ta đang thao túng tinh thần em đấy, đừng tin.
-煤气灯效应|méi qì dēng xiào yìng|hiệu ứng gaslighting|Khiến nạn nhân nghi ngờ trí nhớ, nhận thức của chính mình. Đỡ: ghi lại sự việc bằng văn bản.||
+煤气灯效应|méi qì dēng xiào yìng|hiệu ứng gaslighting|Khiến nạn nhân nghi ngờ trí nhớ, nhận thức của chính mình. Đỡ: ghi lại sự việc bằng văn bản.|他总说“你记错了”，这就是典型的煤气灯效应，要把事情记下来。|Anh ta cứ bảo “em nhớ nhầm rồi”, đó là hiệu ứng gaslighting điển hình, cần ghi lại sự việc.|Nhận diện chiêu
 情绪勒索|qíng xù lè suǒ|tống tiền cảm xúc|"Anh mà không đồng ý thì…" — dùng tội lỗi, sợ hãi để ép.|这是典型的情绪勒索。|Đây là kiểu tống tiền cảm xúc điển hình.
 道德绑架|dào dé bǎng jià|bắt cóc đạo đức|Lấy chuẩn đạo đức ép người khác làm theo ý mình: "anh giàu thì phải giúp".|别对我道德绑架。|Đừng mang đạo đức ra ép tôi.
 画大饼|huà dà bǐng|vẽ bánh to — hứa hão|Sếp hứa thăng chức, chia cổ phần mà không có mốc. Đỡ: hỏi "khi nào, bao nhiêu, ghi vào đâu".|老板又在给我们画大饼了。|Sếp lại đang hứa hão với chúng ta.
-洗脑|xǐ nǎo|tẩy não|Cũng dùng nhẹ: bài hát "洗脑" = bắt tai, nghe mãi.||
-冷暴力|lěng bào lì|bạo lực lạnh|Im lặng, phớt lờ kéo dài để trừng phạt.||
-欲擒故纵|yù qín gù zòng|muốn bắt thì cố thả|Kế thứ 16 trong 36 kế. Trong sale: lùi lại để khách tự tiến.||
-以退为进|yǐ tuì wéi jìn|lùi để tiến|Nhượng nhỏ để đạt lớn.||
+洗脑|xǐ nǎo|tẩy não|Cũng dùng nhẹ: bài hát "洗脑" = bắt tai, nghe mãi.|这首广告歌太洗脑了，我听一遍就停不下来。|Bài quảng cáo này bắt tai quá, nghe một lần là không dứt ra được.|Trên mạng
+冷暴力|lěng bào lì|bạo lực lạnh|Im lặng, phớt lờ kéo dài để trừng phạt.|他吵架后一周不跟她说话，这就是冷暴力。|Cãi nhau xong anh ấy cả tuần không nói chuyện với cô ấy, đó chính là bạo lực lạnh.|Gia đình
+欲擒故纵|yù qín gù zòng|muốn bắt thì cố thả|Kế thứ 16 trong 36 kế. Trong sale: lùi lại để khách tự tiến.|他故意说不急着签，其实是欲擒故纵。|Anh ta cố nói không vội ký, thật ra là muốn bắt thì cố thả.|Đàm phán
+以退为进|yǐ tuì wéi jìn|lùi để tiến|Nhượng nhỏ để đạt lớn.|我们先让一步，以退为进，换取长期合作。|Ta nhượng một bước trước, lùi để tiến, đổi lấy hợp tác lâu dài.|Đàm phán
 激将法|jī jiàng fǎ|phép khích tướng|"Chắc anh không làm nổi đâu" — khích để người ta nhận việc. Đỡ: nhận ra mình đang bị khích.|他用激将法让我接下了这个任务。|Anh ta dùng phép khích tướng để tôi nhận việc này.
-苦肉计|kǔ ròu jì|khổ nhục kế|Tự làm mình khổ để lấy lòng tin (Hoàng Cái trong Tam Quốc).||
-美人计|měi rén jì|mỹ nhân kế|Dùng sắc đẹp để mê hoặc đối phương.||
-反间计|fǎn jiàn jì|phản gián kế|Dùng gián điệp của địch để đánh lừa địch.||
-空城计|kōng chéng jì|không thành kế|Gia Cát Lượng mở cổng thành trống — giả mạnh khi đang yếu. Trong đàm phán: tỏ ra không cần deal.||
-调虎离山|diào hǔ lí shān|điệu hổ ly sơn|Dụ người chủ chốt rời vị trí để ra tay.||
-借刀杀人|jiè dāo shā rén|mượn dao giết người|Mượn tay người khác hại đối thủ.||
-挑拨离间|tiǎo bō lí jiàn|châm ngòi ly gián|Gây chia rẽ giữa hai bên. Đỡ: hỏi thẳng người được nhắc tới.||
-煽风点火|shān fēng diǎn huǒ|quạt gió châm lửa|Kích động cho chuyện to thêm.||
-软硬兼施|ruǎn yìng jiān shī|vừa mềm vừa cứng|Lúc dỗ dành, lúc đe dọa.||
-恩威并施|ēn wēi bìng shī|ân uy cùng dùng|Thuật quản lý: thưởng và phạt đi đôi.||
-胡萝卜加大棒|hú luó bo jiā dà bàng|củ cà rốt và cây gậy|Chính sách vừa dụ vừa răn.||
-打一巴掌给个甜枣|dǎ yī bā zhang gěi gè tián zǎo|tát một cái rồi cho quả táo ngọt|Mắng xong lại vỗ về — vòng lặp thao túng hay gặp ở sếp hoặc người yêu.||
+苦肉计|kǔ ròu jì|khổ nhục kế|Tự làm mình khổ để lấy lòng tin (Hoàng Cái trong Tam Quốc).|黄盖挨打是苦肉计，目的是骗取曹操信任。|Hoàng Cái chịu đòn là khổ nhục kế, mục đích là lừa lấy lòng tin của Tào Tháo.|Phim cổ trang
+美人计|měi rén jì|mỹ nhân kế|Dùng sắc đẹp để mê hoặc đối phương.|对方安排美女作陪，明显是想用美人计套信息。|Đối phương sắp xếp người đẹp tiếp rượu, rõ ràng muốn dùng mỹ nhân kế để moi tin.|Nhận diện chiêu
+反间计|fǎn jiàn jì|phản gián kế|Dùng gián điệp của địch để đánh lừa địch.|周瑜用反间计，让曹操杀了自己的水军都督。|Chu Du dùng phản gián kế khiến Tào Tháo giết đô đốc thủy quân của chính mình.|Phim cổ trang
+空城计|kōng chéng jì|không thành kế|Gia Cát Lượng mở cổng thành trống — giả mạnh khi đang yếu. Trong đàm phán: tỏ ra không cần deal.|他其实没有别的买家，只是在唱空城计。|Thật ra anh ta chẳng có người mua nào khác, chỉ đang diễn không thành kế.|Đàm phán
+调虎离山|diào hǔ lí shān|điệu hổ ly sơn|Dụ người chủ chốt rời vị trí để ra tay.|他们先把你派去出差，再趁机动你的客户，这是调虎离山。|Họ cử cậu đi công tác trước rồi nhân cơ hội đụng vào khách của cậu, đó là điệu hổ ly sơn.|Nhận diện chiêu
+借刀杀人|jiè dāo shā rén|mượn dao giết người|Mượn tay người khác hại đối thủ.|他挑唆你去得罪老板，是想借刀杀人。|Anh ta xúi cậu đắc tội sếp là muốn mượn dao giết người.|Công sở
+挑拨离间|tiǎo bō lí jiàn|châm ngòi ly gián|Gây chia rẽ giữa hai bên. Đỡ: hỏi thẳng người được nhắc tới.|有人在我们俩之间挑拨离间，咱们当面说清楚吧。|Có người châm ngòi ly gián giữa hai ta, mình nói rõ trực tiếp đi.|Nhận diện chiêu
+煽风点火|shān fēng diǎn huǒ|quạt gió châm lửa|Kích động cho chuyện to thêm.|别在评论区煽风点火，事情已经够乱了。|Đừng quạt gió châm lửa ở phần bình luận nữa, chuyện đã đủ rối rồi.|Trên mạng
+软硬兼施|ruǎn yìng jiān shī|vừa mềm vừa cứng|Lúc dỗ dành, lúc đe dọa.|对方一边请吃饭，一边暗示会断供，这是软硬兼施。|Bên kia vừa mời ăn cơm vừa ngầm nhắc sẽ cắt hàng, đó là vừa mềm vừa cứng.|Nhận diện chiêu
+恩威并施|ēn wēi bìng shī|ân uy cùng dùng|Thuật quản lý: thưởng và phạt đi đôi.|好的管理者要恩威并施，赏罚分明。|Người quản lý giỏi phải ân uy cùng dùng, thưởng phạt rõ ràng.|Quản lý
+胡萝卜加大棒|hú luó bo jiā dà bàng|củ cà rốt và cây gậy|Chính sách vừa dụ vừa răn.|老板一边画饼一边威胁，典型的胡萝卜加大棒。|Sếp vừa vẽ bánh vừa đe dọa, đúng kiểu củ cà rốt và cây gậy.|Nhận diện chiêu
+打一巴掌给个甜枣|dǎ yī bā zhang gěi gè tián zǎo|tát một cái rồi cho quả táo ngọt|Mắng xong lại vỗ về — vòng lặp thao túng hay gặp ở sếp hoặc người yêu.|他骂完你又送你礼物，这是打一巴掌给个甜枣，别被套住。|Anh ta mắng xong lại tặng quà, đó là tát một cái rồi cho quả táo ngọt, đừng để bị cuốn vào.|Nhận diện chiêu
 唱红脸，唱白脸|chàng hóng liǎn, chàng bái liǎn|một người đóng vai thiện, một người đóng vai ác|Good cop – bad cop khi đàm phán. Đỡ: chỉ nói chuyện với người có quyền quyết.|谈判时他们一个唱红脸，一个唱白脸。|Khi đàm phán họ một người đóng vai thiện, một người đóng vai ác.
-先礼后兵|xiān lǐ hòu bīng|tiên lễ hậu binh|Lịch sự trước, cứng rắn sau.||
+先礼后兵|xiān lǐ hòu bīng|tiên lễ hậu binh|Lịch sự trước, cứng rắn sau.|我们先礼后兵，先发函沟通，不行再走法律程序。|Ta tiên lễ hậu binh, gửi thư trao đổi trước, không được thì đi đường pháp lý.|Đàm phán
 下马威|xià mǎ wēi|đòn phủ đầu, dằn mặt|Ra oai ngay buổi đầu.|新领导一上任就给大家来了个下马威。|Sếp mới vừa nhậm chức đã dằn mặt mọi người.
-杀鸡儆猴|shā jī jǐng hóu|giết gà dọa khỉ|Phạt một người để răn cả nhóm.||
-敲山震虎|qiāo shān zhèn hǔ|gõ núi dọa hổ|Cảnh cáo gián tiếp đối tượng chính.||
-引蛇出洞|yǐn shé chū dòng|dụ rắn ra khỏi hang|Tạo cơ hội giả để đối phương lộ mặt.||
-放长线钓大鱼|fàng cháng xiàn diào dà yú|thả dây dài câu cá lớn|Đầu tư quan hệ lâu dài cho mục tiêu lớn — giống nhịp Lưu Bang.||
+杀鸡儆猴|shā jī jǐng hóu|giết gà dọa khỉ|Phạt một người để răn cả nhóm.|公司开除了一个迟到的人，就是要杀鸡儆猴。|Công ty đuổi một người đi muộn chính là để giết gà dọa khỉ.|Công sở
+敲山震虎|qiāo shān zhèn hǔ|gõ núi dọa hổ|Cảnh cáo gián tiếp đối tượng chính.|他当众批评小王，其实是敲山震虎，说给我听的。|Ông ấy phê bình Tiểu Vương trước mọi người, thật ra là gõ núi dọa hổ, nói cho tôi nghe.|Nhận diện chiêu
+引蛇出洞|yǐn shé chū dòng|dụ rắn ra khỏi hang|Tạo cơ hội giả để đối phương lộ mặt.|他故意放出假消息，想引蛇出洞，看谁会泄密。|Anh ta cố tung tin giả để dụ rắn ra khỏi hang, xem ai sẽ làm lộ bí mật.|Nhận diện chiêu
+放长线钓大鱼|fàng cháng xiàn diào dà yú|thả dây dài câu cá lớn|Đầu tư quan hệ lâu dài cho mục tiêu lớn — giống nhịp Lưu Bang.|他们先送了好几次小礼，是想放长线钓大鱼。|Họ tặng mấy lần quà nhỏ trước là để thả dây dài câu cá lớn.|Chiến lược
 套路|tào lù|chiêu trò, bài bản|"套路深" = nhiều mánh. "全是套路" = toàn chiêu trò.|城市套路深，我要回农村。|Thành phố lắm chiêu trò, tôi về quê thôi.
-话术|huà shù|kịch bản lời nói, kỹ thuật nói|销售话术 — kịch bản sale. Trung tính đến hơi chê.||
+话术|huà shù|kịch bản lời nói, kỹ thuật nói|销售话术 — kịch bản sale. Trung tính đến hơi chê.|这套销售话术很熟练，但听多了让人反感。|Bộ kịch bản sale này rất thuần thục nhưng nghe nhiều thì phát ngán.|Bán hàng
 忽悠|hū you|phỉnh phờ, lừa bằng lời|Khẩu ngữ phương Bắc.|你别忽悠我。|Anh đừng có phỉnh tôi.
-套话|tào huà|moi lời; lời sáo rỗng|(1) Dò để moi thông tin; (2) 客套话 — câu khách sáo.||
-下套|xià tào|gài bẫy|Đỡ: đọc kỹ hợp đồng, đừng ký khi bị hối thúc.||
-吊胃口|diào wèi kǒu|nhử, treo khẩu vị|Cho biết một nửa để người ta thèm phần còn lại.||
-锚定效应|máo dìng xiào yìng|hiệu ứng mỏ neo|Con số đưa ra đầu tiên kéo cả cuộc mặc cả về phía nó. Vì vậy ai ra giá trước thường được lợi.||
-从众心理|cóng zhòng xīn lǐ|tâm lý đám đông|"Ai cũng mua" khiến mình muốn mua.||
-登门槛效应|dēng mén kǎn xiào yìng|hiệu ứng bước chân vào cửa|Xin việc nhỏ trước, được rồi mới xin việc lớn.||
-留面子效应|liú miàn zi xiào yìng|hiệu ứng "chừa thể diện" (door-in-the-face)|Đưa yêu cầu lớn để bị từ chối, sau đó yêu cầu nhỏ (cái thật sự muốn) dễ được nhận.||
-互惠原理|hù huì yuán lǐ|nguyên tắc có đi có lại|Cho trước — người nhận thấy mắc nợ. Nền của 人情.||
-稀缺效应|xī quē xiào yìng|hiệu ứng khan hiếm|Ít thì quý. Khan hiếm giả là thao túng.||
-权威效应|quán wēi xiào yìng|hiệu ứng uy quyền|Người ta tin người có danh hiệu, đồng phục.||
-光环效应|guāng huán xiào yìng|hiệu ứng hào quang|Một điểm tốt khiến người ta đánh giá cao mọi thứ khác.||
-首因效应|shǒu yīn xiào yìng|hiệu ứng ấn tượng đầu|Ấn tượng đầu tiên chi phối đánh giá về sau.||
-近因效应|jìn yīn xiào yìng|hiệu ứng gần nhất|Điều xảy ra gần nhất được nhớ rõ nhất — kết thúc buổi gặp phải đẹp.||
-沉没成本|chén mò chéng běn|chi phí chìm|"Đã bỏ nhiều rồi nên phải theo tiếp" — cái bẫy khiến người ta không dám dừng.||
-心理暗示|xīn lǐ àn shì|ám thị tâm lý|Gợi ý ngầm tác động hành vi.||
-共情|gòng qíng|đồng cảm (empathy)|Hiểu cảm xúc người khác từ phía họ.||
+套话|tào huà|moi lời; lời sáo rỗng|(1) Dò để moi thông tin; (2) 客套话 — câu khách sáo.|他假装闲聊，其实是在套话，想知道我们的报价。|Anh ta giả vờ tán gẫu nhưng thật ra đang moi lời, muốn biết báo giá của ta.|Nhận diện chiêu
+下套|xià tào|gài bẫy|Đỡ: đọc kỹ hợp đồng, đừng ký khi bị hối thúc.|这份合同条款有点怪，小心他们给你下套。|Điều khoản hợp đồng này hơi lạ, coi chừng họ gài bẫy cậu.|Nhận diện chiêu
+吊胃口|diào wèi kǒu|nhử, treo khẩu vị|Cho biết một nửa để người ta thèm phần còn lại.|直播间只说一半优惠，故意吊胃口，让你等到最后。|Livestream chỉ nói một nửa ưu đãi, cố tình nhử để bạn chờ đến cuối.|Bán hàng
+锚定效应|máo dìng xiào yìng|hiệu ứng mỏ neo|Con số đưa ra đầu tiên kéo cả cuộc mặc cả về phía nó. Vì vậy ai ra giá trước thường được lợi.|他先报了个很高的价，这是在利用锚定效应。|Anh ta báo trước một mức giá rất cao, đó là đang tận dụng hiệu ứng mỏ neo.|Đàm phán giá
+从众心理|cóng zhòng xīn lǐ|tâm lý đám đông|"Ai cũng mua" khiến mình muốn mua.|店员说“这款卖得最好”，是在利用从众心理。|Nhân viên nói “mẫu này bán chạy nhất”, là đang dùng tâm lý đám đông.|Bán hàng
+登门槛效应|dēng mén kǎn xiào yìng|hiệu ứng bước chân vào cửa|Xin việc nhỏ trước, được rồi mới xin việc lớn.|先让你试用一天，再推销年卡，这是登门槛效应。|Cho bạn dùng thử một ngày rồi mới chào thẻ năm, đó là hiệu ứng bước chân vào cửa.|Nhận diện chiêu
+留面子效应|liú miàn zi xiào yìng|hiệu ứng "chừa thể diện" (door-in-the-face)|Đưa yêu cầu lớn để bị từ chối, sau đó yêu cầu nhỏ (cái thật sự muốn) dễ được nhận.|他先要你借五万，被拒后改借五千，这是留面子效应。|Anh ta xin vay năm mươi nghìn, bị từ chối thì đổi sang năm nghìn, đó là hiệu ứng chừa thể diện.|Nhận diện chiêu
+互惠原理|hù huì yuán lǐ|nguyên tắc có đi có lại|Cho trước — người nhận thấy mắc nợ. Nền của 人情.|免费送你样品，是想用互惠原理让你不好意思拒绝。|Tặng mẫu miễn phí là muốn dùng nguyên tắc có đi có lại để bạn ngại từ chối.|Nhận diện chiêu
+稀缺效应|xī quē xiào yìng|hiệu ứng khan hiếm|Ít thì quý. Khan hiếm giả là thao túng.|“仅剩三件”是在制造稀缺效应，催你马上下单。|“Chỉ còn ba món” là đang tạo hiệu ứng khan hiếm, giục bạn đặt ngay.|Bán hàng
+权威效应|quán wēi xiào yìng|hiệu ứng uy quyền|Người ta tin người có danh hiệu, đồng phục.|广告请医生穿白大褂代言，就是利用权威效应。|Quảng cáo mời bác sĩ mặc áo blouse trắng làm đại diện là đang dùng hiệu ứng uy quyền.|Nhận diện chiêu
+光环效应|guāng huán xiào yìng|hiệu ứng hào quang|Một điểm tốt khiến người ta đánh giá cao mọi thứ khác.|他学历漂亮，大家就觉得他什么都行，这是光环效应。|Anh ấy bằng cấp đẹp nên ai cũng nghĩ cái gì cũng giỏi, đó là hiệu ứng hào quang.|Họp nhân sự
+首因效应|shǒu yīn xiào yìng|hiệu ứng ấn tượng đầu|Ấn tượng đầu tiên chi phối đánh giá về sau.|第一次见面要穿得得体，首因效应很重要。|Lần đầu gặp phải ăn mặc chỉnh tề, hiệu ứng ấn tượng đầu rất quan trọng.|Gặp lần đầu
+近因效应|jìn yīn xiào yìng|hiệu ứng gần nhất|Điều xảy ra gần nhất được nhớ rõ nhất — kết thúc buổi gặp phải đẹp.|会议结尾要说得漂亮，因为近因效应，大家记得最清楚的是最后一段。|Phần kết buổi họp phải nói cho hay, vì theo hiệu ứng gần nhất, mọi người nhớ rõ nhất đoạn cuối.|Họp đối tác
+沉没成本|chén mò chéng běn|chi phí chìm|"Đã bỏ nhiều rồi nên phải theo tiếp" — cái bẫy khiến người ta không dám dừng.|别因为沉没成本继续亏下去，该止损就止损。|Đừng vì chi phí chìm mà tiếp tục lỗ, nên cắt lỗ thì cắt.|Đầu tư
+心理暗示|xīn lǐ àn shì|ám thị tâm lý|Gợi ý ngầm tác động hành vi.|教练不断给运动员心理暗示：“你一定能赢。”|Huấn luyện viên liên tục ám thị tâm lý cho vận động viên: “Em nhất định sẽ thắng.”|Thể thao
+共情|gòng qíng|đồng cảm (empathy)|Hiểu cảm xúc người khác từ phía họ.|接到投诉先要共情，再谈解决办法。|Nhận khiếu nại thì phải đồng cảm trước, rồi mới bàn cách giải quyết.|Dịch vụ khách
 换位思考|huàn wèi sī kǎo|đặt mình vào vị trí người khác|Kỹ năng đàm phán cơ bản.|我们换位思考一下。|Chúng ta thử đặt mình vào vị trí của nhau.
-边界感|biān jiè gǎn|ý thức ranh giới|"没有边界感" = không biết giữ khoảng cách.||
+边界感|biān jiè gǎn|ý thức ranh giới|"没有边界感" = không biết giữ khoảng cách.|他总是随便翻别人东西，完全没有边界感。|Anh ta cứ tùy tiện lục đồ người khác, hoàn toàn không có ý thức ranh giới.|Bạn bè
 情绪价值|qíng xù jià zhí|giá trị cảm xúc|Cảm giác dễ chịu mình mang lại cho người khác — từ hot trong tình cảm và dịch vụ.|他很会提供情绪价值。|Anh ấy rất biết làm người khác thấy dễ chịu.
-不卑不亢|bù bēi bù kàng|không tự ti, không kiêu ngạo|Thái độ chuẩn khi đối diện người quyền lực hơn mình.||
-防人之心不可无|fáng rén zhī xīn bù kě wú|lòng phòng người không thể không có|Vế đầu: 害人之心不可有 (lòng hại người không được có).||
-逢人只说三分话|féng rén zhǐ shuō sān fēn huà|gặp người chỉ nói ba phần|Vế sau: 未可全抛一片心.||
-祸从口出|huò cóng kǒu chū|họa từ miệng mà ra|Vế đầu: 病从口入.||
-知人知面不知心|zhī rén zhī miàn bù zhī xīn|biết người biết mặt không biết lòng|Câu tục ngữ cảnh giác.||
-笑里藏刀|xiào lǐ cáng dāo|trong cười giấu dao|Kế thứ 10 của 36 kế.||
-口蜜腹剑|kǒu mì fù jiàn|miệng nam mô bụng bồ dao găm|Nói ngọt mà lòng hiểm.||
-两面三刀|liǎng miàn sān dāo|hai mặt, lật lọng|Trước mặt một kiểu, sau lưng một kiểu.||
-阳奉阴违|yáng fèng yīn wéi|bề ngoài tuân theo, sau lưng làm trái|Hay gặp với cấp dưới không phục.||
-口是心非|kǒu shì xīn fēi|miệng nói một đằng, lòng nghĩ một nẻo|Có khi dùng đùa: 你真是口是心非.||
-指桑骂槐|zhǐ sāng mà huái|chỉ cây dâu mắng cây hòe|Chửi xéo, mắng người này để nói người kia.||
-阴阳怪气|yīn yáng guài qì|giọng mỉa mai, xéo xắt|"别阴阳怪气的" — nói thẳng đi.||
-读心术|dú xīn shù|thuật đọc tâm|Thường dùng đùa.||
-微表情|wēi biǎo qíng|vi biểu cảm|Nét mặt thoáng qua lộ cảm xúc thật.||
-肢体语言|zhī tǐ yǔ yán|ngôn ngữ cơ thể|Khoanh tay, nghiêng người, hướng bàn chân…||
+不卑不亢|bù bēi bù kàng|không tự ti, không kiêu ngạo|Thái độ chuẩn khi đối diện người quyền lực hơn mình.|面对大客户，小王不卑不亢，态度很得体。|Đứng trước khách lớn, Tiểu Vương không tự ti cũng không kiêu ngạo, thái độ rất chuẩn mực.|Họp đối tác
+防人之心不可无|fáng rén zhī xīn bù kě wú|lòng phòng người không thể không có|Vế đầu: 害人之心不可有 (lòng hại người không được có).|俗话说，防人之心不可无，签约前一定要核实对方背景。|Người ta nói lòng phòng người không thể không có, trước khi ký nhất định phải kiểm tra lý lịch đối phương.|Lời khuyên
+逢人只说三分话|féng rén zhǐ shuō sān fēn huà|gặp người chỉ nói ba phần|Vế sau: 未可全抛一片心.|老前辈教我：逢人只说三分话，不可全抛一片心。|Bậc đàn anh dạy tôi: gặp người chỉ nói ba phần, đừng đem hết ruột gan ra.|Lời khuyên
+祸从口出|huò cóng kǒu chū|họa từ miệng mà ra|Vế đầu: 病从口入.|在饭局上少说话，祸从口出。|Trong bàn tiệc nên nói ít, họa từ miệng mà ra.|Công sở
+知人知面不知心|zhī rén zhī miàn bù zhī xīn|biết người biết mặt không biết lòng|Câu tục ngữ cảnh giác.|知人知面不知心，合作前先看他的实际行动。|Biết người biết mặt không biết lòng, trước khi hợp tác hãy xem hành động thực tế của họ.|Lời khuyên
+笑里藏刀|xiào lǐ cáng dāo|trong cười giấu dao|Kế thứ 10 của 36 kế.|他笑着跟你握手，背后却在抢你的客户，真是笑里藏刀。|Anh ta cười bắt tay cậu mà sau lưng lại giành khách của cậu, đúng là trong cười giấu dao.|Nhận diện chiêu
+口蜜腹剑|kǒu mì fù jiàn|miệng nam mô bụng bồ dao găm|Nói ngọt mà lòng hiểm.|这个人口蜜腹剑，嘴上说帮你，心里算计你。|Người này miệng nam mô bụng bồ dao găm, ngoài miệng nói giúp, trong lòng tính toán hại.|Nhận diện chiêu
+两面三刀|liǎng miàn sān dāo|hai mặt, lật lọng|Trước mặt một kiểu, sau lưng một kiểu.|他在老板面前一套，在同事面前一套，两面三刀。|Trước mặt sếp một kiểu, trước mặt đồng nghiệp một kiểu, đúng là hai mặt lật lọng.|Công sở
+阳奉阴违|yáng fèng yīn wéi|bề ngoài tuân theo, sau lưng làm trái|Hay gặp với cấp dưới không phục.|下属表面答应，背地里却阳奉阴违。|Cấp dưới ngoài mặt đồng ý, sau lưng lại làm trái.|Công sở
+口是心非|kǒu shì xīn fēi|miệng nói một đằng, lòng nghĩ một nẻo|Có khi dùng đùa: 你真是口是心非.|你嘴上说不想去，其实心里想去，真是口是心非。|Miệng cậu nói không muốn đi nhưng lòng lại muốn, đúng là miệng một đằng lòng một nẻo.|Bạn bè
+指桑骂槐|zhǐ sāng mà huái|chỉ cây dâu mắng cây hòe|Chửi xéo, mắng người này để nói người kia.|她明着骂小王，其实是指桑骂槐，说给我听。|Cô ta mắng Tiểu Vương ra mặt, thật ra là chỉ cây dâu mắng cây hòe, nói cho tôi nghe.|Công sở
+阴阳怪气|yīn yáng guài qì|giọng mỉa mai, xéo xắt|"别阴阳怪气的" — nói thẳng đi.|别阴阳怪气的，有意见就直说。|Đừng có mỉa mai xéo xắt nữa, có ý kiến thì nói thẳng.|Bạn bè
+读心术|dú xīn shù|thuật đọc tâm|Thường dùng đùa.|你是不是会读心术？我刚想点奶茶你就问了。|Cậu biết thuật đọc tâm hả? Tớ vừa định gọi trà sữa là cậu hỏi ngay.|Bạn bè
+微表情|wēi biǎo qíng|vi biểu cảm|Nét mặt thoáng qua lộ cảm xúc thật.|他听到价格时的微表情，暴露了他的真实想法。|Vi biểu cảm của anh ta lúc nghe giá đã để lộ suy nghĩ thật.|Đàm phán
+肢体语言|zhī tǐ yǔ yán|ngôn ngữ cơ thể|Khoanh tay, nghiêng người, hướng bàn chân…|他一直抱着手臂往后靠，肢体语言说明他在抗拒。|Anh ta cứ khoanh tay ngả người ra sau, ngôn ngữ cơ thể cho thấy đang chống đối.|Đàm phán

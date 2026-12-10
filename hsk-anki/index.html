@@ -122,6 +122,14 @@ label{font-size:14px;font-weight:600;display:block;margin:0 0 6px}
 .vi li{margin:4px 0}
 .vi ul{padding-left:20px;margin:0}
 .en{color:var(--mute);font-size:15px;margin-top:8px}
+.exb{margin-top:16px;background:var(--panel);border-radius:12px;padding:12px 14px 14px}
+.exb .ctx{font-size:13px;font-weight:600;color:var(--seal);margin-bottom:4px}
+.exb .exz{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.exb .exz span{font-family:var(--hz);font-size:clamp(19px,2.6vw,23px);line-height:1.5}
+.exb .exz b{color:var(--seal);font-weight:700}
+.exb .expy{font-size:15px;line-height:1.45;color:var(--mute);margin-top:2px}
+.exb .exv{font-size:16px;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.exb .say{width:36px;height:36px;flex:none;margin:0}
 .extra{margin-top:14px;font-size:15px;display:grid;gap:8px}
 .extra .note{background:var(--panel);border-radius:10px;padding:10px 14px}
 .extra .ex{border-left:3px solid var(--seal);padding:2px 0 2px 12px}
@@ -223,11 +231,12 @@ svg text{font:13px var(--ui);fill:var(--mute)}
 <div class="tip" id="tip"></div>
 <script type="application/json" id="d-hsk"></script>
 <script type="application/json" id="d-top"></script>
+<script type="application/json" id="d-vd"></script>
 <script>
 {
 /* ================= DỮ LIỆU ================= */
 let HSK = [], TOP = [], READY = false;
-const SIZES = {"h":1859303,"t":103608};
+const SIZES = {"h":1859303,"t":182614};
 const $ = (s, r = document) => r.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const app = $('#app');
@@ -244,14 +253,21 @@ function initData() {
   });
   for (const d of TOP) {
     topNotes[d.id] = d.notes.map((r, i) => {
-      const n = {id:'t:' + d.id + ':' + r[0], w:r[0], py:r[1], hv:r[2], vi:r[3], note:r[4], exz:r[5], exv:r[6], deck:'cd-' + d.id, ord:i, src:'topic'};
+      const n = {id:'t:' + d.id + ':' + r[0], w:r[0], py:r[1], hv:r[2], vi:r[3], note:r[4], exz:r[5], exv:r[6], ctx:r[7] || '', deck:'cd-' + d.id, ord:i, src:'topic'};
       NOTES.set(n.id, n); return n;
     });
   }
 }
 
+let VD = null, VD_PENDING = true;
+function applyVD() {
+  if (!VD) return;
+  for (const n of hskNotes) { const e = VD.h[n.w]; if (e) { n.ctx = e[0]; n.exz = e[1]; n.expy = e[2]; n.exv = e[3]; } }
+  for (const d of TOP) for (const n of topNotes[d.id]) { const e = VD.t[d.id + '|' + n.w]; if (e && n.exz) n.expy = e; }
+}
+
 /* ================= TRẠNG THÁI ================= */
-const DEF_SET = {std:'2025', rollover:4, font:'serif', pyFront:false, tone:true, en:true, hvFront:false, auto:'back', rate:0.85, voice:'', learnAhead:20, collapsed:{}};
+const DEF_SET = {std:'2025', rollover:4, font:'serif', pyFront:false, tone:true, en:true, expy:true, hvFront:false, auto:'back', rate:0.85, voice:'', learnAhead:20, collapsed:{}};
 const DEF_OPT = {newDay:20, revDay:200, lsteps:'1 10', rsteps:'10', grad:1, easy:4, ease:250, easyB:130, hardF:120, mod:100, maxIvl:36500, lapse:0, leech:8, leechAct:'tag', order:'freq', mix:'mix', tpl:'r', bury:true};
 function freshSet(o) { return {...DEF_SET, ...(o || {}), collapsed:{...DEF_SET.collapsed, ...((o && o.collapsed) || {})}}; }
 let S = {v:1, dev:'', cards:{}, marks:{}, edits:{}, unotes:{}, udecks:{}, set:{...freshSet(), u:0}, dopts:{u:0}, hist:{}, extra:{}, bury:{}, lastBackup:0};
@@ -855,6 +871,16 @@ function cardFront(n, tpl) {
   }
   return meta + '<div class="' + wordClass(v.w) + '" lang="zh-CN">' + esc(v.w) + '</div>' + (S.set.pyFront ? '<div class="py' + (S.set.tone ? '' : ' notone') + '">' + pyHTML(v.py) + '</div>' : '') + (S.set.hvFront && v.hv ? '<div class="hvx">' + esc(v.hv) + '</div>' : '');
 }
+function exampleHTML(v) {
+  if (!v.exz) return VD_PENDING && v.src !== 'user' ? '<div class="exb small muted">Đang tải câu ví dụ…</div>' : '';
+  const core = String(v.w).replace(/（[^）]*）/g, '').split('——')[0];
+  const i = core ? v.exz.indexOf(core) : -1;
+  const zh = i < 0 ? esc(v.exz) : esc(v.exz.slice(0, i)) + '<b>' + esc(core) + '</b>' + esc(v.exz.slice(i + core.length));
+  return '<div class="exb"><div class="ctx">' + (v.ctx ? 'Tình huống · ' + esc(v.ctx) : 'Ví dụ') + '</div>'
+    + '<div class="exz" lang="zh-CN"><span>' + zh + '</span><button class="say" data-say="' + esc(v.exz) + '" aria-label="Đọc câu ví dụ">' + SPK + '</button></div>'
+    + (S.set.expy && v.expy ? '<div class="expy">' + esc(v.expy) + '</div>' : '')
+    + (v.exv ? '<div class="exv">' + esc(v.exv) + '</div>' : '') + '</div>';
+}
 function cardBack(n) {
   const v = view(n);
   const meta = '<div class="meta"><span>' + esc(levelText(v)) + '</span><span>' + esc(posText(v.pos)) + '</span></div>';
@@ -864,12 +890,11 @@ function cardBack(n) {
   if (isMarked(n.id)) chips.push('★ Đã đánh dấu');
   const extra = [];
   if (v.note) extra.push('<div class="note">' + esc(v.note) + '</div>');
-  if (v.exz) extra.push('<div class="ex"><div class="hz" lang="zh-CN">' + esc(v.exz) + ' <button class="say" data-say="' + esc(v.exz) + '" aria-label="Đọc ví dụ" style="width:34px;height:34px">' + SPK + '</button></div>' + (v.exv ? '<div class="muted">' + esc(v.exv) + '</div>' : '') + '</div>');
   return meta + '<div class="' + wordClass(v.w) + (S.set.tone ? '' : ' notone') + '" lang="zh-CN">' + (S.set.tone ? hzHTML(v.w, v.py) : esc(v.w)) + '</div>'
     + '<div class="py' + (S.set.tone ? '' : ' notone') + '">' + pyHTML(v.py) + '<button class="say" data-say="' + esc(v.w) + '" aria-label="Phát âm">' + SPK + '</button></div>'
     + (v.hv ? '<div class="hvx">' + esc(v.hv) + '</div>' : '') + '<hr class="sep">'
     + '<div class="vi">' + viHTML(v.vi || v.en) + '</div>' + (S.set.en && v.en && v.vi ? '<div class="en">' + esc(v.en) + '</div>' : '')
-    + (extra.length ? '<div class="extra">' + extra.join('') + '</div>' : '')
+    + exampleHTML(v) + (extra.length ? '<div class="extra">' + extra.join('') + '</div>' : '')
     + (chips.length ? '<div class="chips">' + chips.map(c => '<span class="chip">' + esc(c) + '</span>').join('') + '</div>' : '');
 }
 function showCard(cid, top) {
@@ -950,15 +975,17 @@ function editNote(nid, done) {
   const fld = (k, label, ta) => '<div class="field"><label for="e-' + k + '">' + label + '</label>' + (ta ? '<textarea id="e-' + k + '">' + esc(v[k] || '') + '</textarea>' : '<input id="e-' + k + '" value="' + esc(v[k] || '') + '">') + '</div>';
   const deckSel = user ? '<div class="field"><label for="e-deck">Bộ</label><select id="e-deck">' + userDeckOptions(n.deck || 'my-0') + '</select></div>' : '';
   const m = modal('<h2>Sửa thẻ</h2>' + (user ? fld('w', 'Hán tự') : '<p class="hz" style="font-size:32px;margin:0 0 8px" lang="zh-CN">' + esc(n.w) + '</p>')
-    + fld('py', 'Pinyin') + fld('hv', 'Âm Hán Việt') + fld('vi', 'Nghĩa tiếng Việt', true) + fld('en', 'Nghĩa tiếng Anh') + fld('note', 'Ghi chú', true) + fld('exz', 'Câu ví dụ (tiếng Trung)') + fld('exv', 'Dịch câu ví dụ') + deckSel
+    + fld('py', 'Pinyin') + fld('hv', 'Âm Hán Việt') + fld('vi', 'Nghĩa tiếng Việt', true) + fld('en', 'Nghĩa tiếng Anh') + fld('note', 'Ghi chú', true) + fld('ctx', 'Tình huống của câu ví dụ') + fld('exz', 'Câu ví dụ (tiếng Trung)') + '<div class="field"><label for="e-expy">Pinyin câu ví dụ</label><div class="row" style="flex-wrap:nowrap"><input id="e-expy" value="' + esc(v.expy || '') + '"><button type="button" class="btn sm" id="e-gpy">Gợi ý</button></div></div>' + fld('exv', 'Dịch câu ví dụ') + deckSel
     + '<div class="acts">' + (user ? '<button class="btn seal" id="e-del">Xóa thẻ</button>' : (S.edits[nid] ? '<button class="btn" id="e-rev">Khôi phục bản gốc</button>' : '')) + '<button class="btn" data-close>Hủy</button><button class="btn pri" id="e-ok">Lưu</button></div>', true);
   m.querySelector('#e-ok').onclick = () => {
-    const vals = {}; for (const k of ['w', 'py', 'hv', 'vi', 'en', 'note', 'exz', 'exv']) { const el = m.querySelector('#e-' + k); if (el) vals[k] = el.value.trim(); }
+    const vals = {}; for (const k of ['w', 'py', 'hv', 'vi', 'en', 'note', 'ctx', 'exz', 'expy', 'exv']) { const el = m.querySelector('#e-' + k); if (el) vals[k] = el.value.trim(); }
+    if (vals.exz !== (v.exz || '') && vals.expy === (v.expy || '')) vals.expy = vals.exz ? guessSentencePy(vals.exz) : '';
     if (user) { if (!vals.w) { toast('Cần có Hán tự.'); return; } const dk = m.querySelector('#e-deck').value; S.unotes[nid] = {...S.unotes[nid], ...vals, deck:dk, u:Date.now()}; dirty(nbucketOf(nid)); buildDecks(); }
     else { const diff = {}; for (const k in vals) if ((vals[k] || '') !== (n[k] || '')) diff[k] = vals[k]; if (Object.keys(diff).length) S.edits[nid] = {...diff, u:Date.now()}; else S.edits[nid] = {u:Date.now()}; dirty('meta'); }
     HAY.delete(nid); save(); closeModal(); toast('Đã lưu.'); done && done();
   };
   const del = m.querySelector('#e-del'); if (del) del.onclick = () => ask('Xóa thẻ này?', 'Thẻ và tiến độ học của nó sẽ bị xóa.', 'Xóa', () => { S.unotes[nid] = {...S.unotes[nid], del:1, u:Date.now()}; dirty(nbucketOf(nid)); NOTES.delete(nid); buildDecks(); save(); if (SESSION) { SESSION.cur = null; SESSION.shown = false; } toast('Đã xóa.'); done && done(); }, true);
+  m.querySelector('#e-gpy').onclick = () => { const z = m.querySelector('#e-exz').value.trim(); if (z) m.querySelector('#e-expy').value = guessSentencePy(z); };
   const rev = m.querySelector('#e-rev'); if (rev) rev.onclick = () => { S.edits[nid] = {u:Date.now()}; HAY.delete(nid); dirty('meta'); save(); closeModal(); toast('Đã khôi phục.'); done && done(); };
 }
 function userDeckOptions(sel) { return leaves('my').map(id => '<option value="' + id + '"' + (id === sel ? ' selected' : '') + '>' + esc(DECKS.get(id).name) + '</option>').join(''); }
@@ -976,6 +1003,45 @@ function buildCharMaps() {
   best(cp, CHARPY); best(ch, CHARHV);
 }
 function guess(w, map) { buildCharMaps(); const out = []; for (const c of w) { if (!isHan(c)) { if (c.trim()) out.push(c); continue; } const v = map.get(c); out.push(v ? v[0] : '?'); } return out.join(' '); }
+let PYDICT = null;
+const PART1 = {'得':'de', '地':'de', '着':'zhe', '了':'le', '的':'de', '吧':'ba', '吗':'ma', '呢':'ne', '啊':'a', '么':'me', '们':'men'};
+function guessSentencePy(s) {
+  const join = py => py.split(/\s+/).filter(Boolean).map((x, i) => i && /^[aoeāáǎàōóǒòēéěè]/i.test(x) ? "'" + x : x).join('');
+  if (!PYDICT) {
+    PYDICT = new Map(); buildCharMaps();
+    for (const n of NOTES.values()) if (!PYDICT.has(n.w) && /^\p{Script=Han}+$/u.test(n.w) && n.py) {
+      const p = (VD && VD.p && VD.p[n.w]) || n.py.split(' / ')[0];
+      PYDICT.set(n.w, [...n.w].length === 4 ? p : join(p.replace(/\s*[（(][^）)]*[）)]/g, '')));
+    }
+    if (VD && VD.x) for (const w in VD.x) if (!PYDICT.has(w)) PYDICT.set(w, VD.x[w]);
+  }
+  const one = c => PART1[c] || (VD && VD.c && VD.c[c]) || (CHARPY.get(c) || ['?'])[0];
+  const out = []; const ch = [...s]; let i = 0;
+  while (i < ch.length) {
+    const c = ch[i];
+    if (/[A-Za-z0-9]/.test(c)) { let j = i; while (j < ch.length && /[A-Za-z0-9.%+\-]/.test(ch[j])) j++; out.push({w:ch.slice(i, j).join('')}); i = j; continue; }
+    if (!isHan(c)) { out.push({p:c}); i++; continue; }
+    if ((ch[i + 1] === '不' || ch[i + 1] === '没') && ch[i + 2] === c) { const y = one(c); out.push({w:y + ' ' + (ch[i + 1] === '不' ? 'bu' : 'mei') + ' ' + y}); i += 3; continue; }
+    let L = Math.min(6, ch.length - i);
+    for (; L > 1; L--) if (PYDICT.has(ch.slice(i, i + L).join(''))) break;
+    const w = ch.slice(i, i + L).join('');
+    if (w === '们' && out.length && out[out.length - 1].w) { out[out.length - 1].w += 'men'; i++; continue; }
+    out.push({w:L > 1 ? PYDICT.get(w) : (PART1[w] || PYDICT.get(w) || one(w))}); i += L;
+  }
+  let r = '', cap = true, glue = true;
+  for (const t of out) {
+    if (t.w !== undefined) { let x = t.w; if (cap && x) { x = x[0].toUpperCase() + x.slice(1); cap = false; } r += (glue ? '' : ' ') + x; glue = false; continue; }
+    const c = t.p;
+    if ('“‘「'.includes(c)) { cap = cap || r.endsWith(':'); r += (glue ? '' : ' ') + '"'; glue = true; }
+    else if ('”’」'.includes(c)) r += '"';
+    else if ('。！？'.includes(c)) { r += {'。':'.', '！':'!', '？':'?'}[c]; cap = true; }
+    else if (c === '—') { if (!r.endsWith('—')) { r += ' —'; glue = false; } }
+    else if ('（《'.includes(c)) { r += (glue ? '' : ' ') + ({'（':'(', '《':'«'})[c]; glue = true; }
+    else if (/\s/.test(c)) continue;
+    else { const m = {'，':',', '、':',', '：':':', '；':';', '）':')', '》':'»', '…':'…', '～':'~', '·':'·', ',':',', '.':'.', '!':'!', '?':'?', ':':':', ';':';'}[c]; r += m !== undefined ? m : (glue ? '' : ' ') + c; if (m === undefined) glue = false; }
+  }
+  return r.trim();
+}
 const byWord = () => { const m = new Map(); for (const n of NOTES.values()) { if (!m.has(n.w)) m.set(n.w, []); m.get(n.w).push(n); } return m; };
 function renderAdd() {
   app.innerHTML = '<h1>Thêm từ, cụm từ mới</h1><p class="sub">Thêm từ bạn gặp trong công việc, phim, sách. Pinyin và âm Hán Việt có thể tự gợi ý từ dữ liệu HSK — nhớ kiểm tra chữ đa âm.</p>'
@@ -985,10 +1051,13 @@ function renderAdd() {
     + '<div class="field"><label for="a-hv">Âm Hán Việt</label><div class="row" style="flex-wrap:nowrap"><input id="a-hv" placeholder="xuất phiến"><button type="button" class="btn sm" id="a-ghv">Gợi ý</button></div></div>'
     + '<div class="field"><label for="a-vi">Nghĩa tiếng Việt *</label><textarea id="a-vi" required style="min-height:70px"></textarea></div>'
     + '<div class="field"><label for="a-note">Ghi chú (sắc thái, nghĩa ngầm)</label><textarea id="a-note" style="min-height:70px"></textarea></div>'
-    + '<div class="field"><label for="a-exz">Câu ví dụ</label><input id="a-exz" lang="zh-CN"></div><div class="field"><label for="a-exv">Dịch câu ví dụ</label><input id="a-exv"></div>'
+    + '<div class="field"><label for="a-ctx">Tình huống</label><input id="a-ctx" placeholder="Ví dụ: Tiếp khách, Đàm phán, Ở nhà hàng"></div>'
+    + '<div class="field"><label for="a-exz">Câu ví dụ</label><input id="a-exz" lang="zh-CN"></div>'
+    + '<div class="field"><label for="a-expy">Pinyin câu ví dụ</label><div class="row" style="flex-wrap:nowrap"><input id="a-expy"><button type="button" class="btn sm" id="a-gex">Gợi ý</button></div></div>'
+    + '<div class="field"><label for="a-exv">Dịch câu ví dụ</label><input id="a-exv"></div>'
     + '<div class="field"><label for="a-deck">Vào bộ</label><div class="row" style="flex-wrap:nowrap"><select id="a-deck">' + userDeckOptions(S.set.lastDeck || 'my-0') + '</select><button type="button" class="btn sm" id="a-nd">＋ Bộ mới</button></div></div>'
     + '<button class="btn pri" type="submit">Thêm thẻ</button></form>'
-    + '<div class="panel"><h2>Nhập nhiều dòng</h2><p class="small muted" style="margin-top:0">Mỗi dòng một thẻ: <b>Hán tự | pinyin | nghĩa | ghi chú</b> (dấu | hoặc Tab). Chỉ Hán tự và nghĩa là bắt buộc; pinyin trống sẽ được gợi ý.</p>'
+    + '<div class="panel"><h2>Nhập nhiều dòng</h2><p class="small muted" style="margin-top:0">Mỗi dòng một thẻ: <b>Hán tự | pinyin | nghĩa | ghi chú | câu ví dụ | dịch ví dụ</b> (dấu | hoặc Tab). Chỉ Hán tự và nghĩa là bắt buộc; pinyin của từ và của câu ví dụ được gợi ý tự động.</p>'
     + '<div class="field"><label for="b-txt">Danh sách</label><textarea id="b-txt" style="min-height:200px" lang="zh-CN" placeholder="打卡 | dǎ kǎ | check-in điểm nổi tiếng\n出片 | | lên ảnh đẹp | dùng khi quảng bá khách sạn"></textarea></div>'
     + '<div class="field"><label for="b-deck">Vào bộ</label><select id="b-deck">' + userDeckOptions(S.set.lastDeck || 'my-0') + '</select></div><button class="btn" id="b-go">Nhập</button><p class="small muted" id="b-res"></p></div></div>';
   const W = $('#a-w'), F = $('#a-found');
@@ -999,15 +1068,17 @@ function renderAdd() {
   };
   $('#a-gpy').onclick = () => { if (W.value.trim()) $('#a-py').value = guess(W.value.trim(), CHARPY || (buildCharMaps(), CHARPY)); };
   $('#a-ghv').onclick = () => { if (W.value.trim()) $('#a-hv').value = guess(W.value.trim(), CHARHV || (buildCharMaps(), CHARHV)); };
+  $('#a-gex').onclick = () => { const z = $('#a-exz').value.trim(); if (z) $('#a-expy').value = guessSentencePy(z); };
   $('#a-nd').onclick = () => newDeckDialog(id => { for (const s of ['#a-deck', '#b-deck']) $(s).innerHTML = userDeckOptions(id); });
   $('#addf').onsubmit = e => {
     e.preventDefault();
     const w = W.value.trim(), vi = $('#a-vi').value.trim(); if (!w || !vi) { toast('Cần Hán tự và nghĩa tiếng Việt.'); return; }
     const deck = $('#a-deck').value; S.set.lastDeck = deck;
     const py = $('#a-py').value.trim() || guess(w, (buildCharMaps(), CHARPY)), hv = $('#a-hv').value.trim() || guess(w, CHARHV);
-    addUserNote({w, py, hv, vi, note:$('#a-note').value.trim(), exz:$('#a-exz').value.trim(), exv:$('#a-exv').value.trim(), deck});
+    const exz = $('#a-exz').value.trim();
+    addUserNote({w, py, hv, vi, note:$('#a-note').value.trim(), ctx:$('#a-ctx').value.trim(), exz, expy:$('#a-expy').value.trim() || (exz ? guessSentencePy(exz) : ''), exv:$('#a-exv').value.trim(), deck});
     toast('Đã thêm "' + w + '" vào ' + DECKS.get(deck).name + '.');
-    for (const id of ['#a-w', '#a-py', '#a-hv', '#a-vi', '#a-note', '#a-exz', '#a-exv']) $(id).value = ''; F.innerHTML = ''; W.focus();
+    for (const id of ['#a-w', '#a-py', '#a-hv', '#a-vi', '#a-note', '#a-ctx', '#a-exz', '#a-expy', '#a-exv']) $(id).value = ''; F.innerHTML = ''; W.focus();
   };
   $('#b-go').onclick = () => {
     const deck = $('#b-deck').value; const lines = $('#b-txt').value.split(/\r?\n/); let ok = 0, skip = 0;
@@ -1015,7 +1086,7 @@ function renderAdd() {
     for (const ln of lines) {
       const f = ln.split(/\t|\|/).map(x => x.trim()); if (!f[0]) continue;
       if (!f[2] || exist.has(f[0])) { skip++; continue; }
-      addUserNote({w:f[0], py:f[1] || guess(f[0], (buildCharMaps(), CHARPY)), hv:guess(f[0], CHARHV), vi:f[2], note:f[3] || '', exz:'', exv:'', deck}, true); exist.add(f[0]); ok++;
+      addUserNote({w:f[0], py:f[1] || guess(f[0], (buildCharMaps(), CHARPY)), hv:guess(f[0], CHARHV), vi:f[2], note:f[3] || '', exz:f[4] || '', expy:f[4] ? guessSentencePy(f[4]) : '', exv:f[5] || '', ctx:'', deck}, true); exist.add(f[0]); ok++;
     }
     buildDecks(); save();
     $('#b-res').textContent = 'Đã nhập ' + ok + ' thẻ' + (skip ? ', bỏ qua ' + skip + ' dòng (thiếu nghĩa hoặc đã có trong bộ).' : '.');
@@ -1032,7 +1103,7 @@ function addUserNote(v, batch) {
 /* ================= MÀN DUYỆT ================= */
 const BR = {q:'', deck:'', st:'', page:0};
 const HAY = new Map();
-function hayOf(n) { let h = HAY.get(n.id); if (h === undefined) { const v = view(n); h = v.w + ' ' + (v.trad || '') + ' ' + norm(v.py) + ' ' + norm(v.py).replace(/\s+/g, '') + ' ' + norm(v.hv) + ' ' + norm(v.vi) + ' ' + norm(v.en) + ' ' + norm(v.note); HAY.set(n.id, h); } return h; }
+function hayOf(n) { let h = HAY.get(n.id); if (h === undefined) { const v = view(n); h = v.w + ' ' + (v.trad || '') + ' ' + norm(v.py) + ' ' + norm(v.py).replace(/\s+/g, '') + ' ' + norm(v.hv) + ' ' + norm(v.vi) + ' ' + norm(v.en) + ' ' + norm(v.note) + ' ' + (v.exz || '') + ' ' + norm(v.exv); HAY.set(n.id, h); } return h; }
 const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').toLowerCase();
 function renderBrowse() {
   const deckOpts = [['', 'Tất cả bộ']]; const walk = (id, dep) => { deckOpts.push([id, ' '.repeat(dep * 3) + DECKS.get(id).name]); DECKS.get(id).children.forEach(c => walk(c, dep + 1)); }; ROOTS.forEach(r => walk(r, 0));
@@ -1143,7 +1214,7 @@ function renderOptions() {
     + '<div class="two"><section><h2>Chuẩn HSK</h2><div class="field"><label for="s-std">Phân cấp từ vựng</label>' + sel('s-std', st.std, [['2025', 'Đề cương thi HSK 3.0 bản 2025 (mới nhất)'], ['2021', 'Tiêu chuẩn GF 0025-2021 (11.092 từ)']]) + '</div><p class="small muted">Đổi chuẩn chỉ sắp xếp lại các bộ; tiến độ của từng từ giữ nguyên.</p>'
     + '<h2 style="margin-top:22px">Hiển thị</h2><div class="opts"><div class="field"><label for="s-font">Kiểu chữ Hán</label>' + sel('s-font', st.font, [['serif', 'Tống (có chân)'], ['sans', 'Hắc (không chân)'], ['kai', 'Khải (chữ viết tay)'], ['brush', 'Bút lông']]) + '</div></div>'
     + '<label class="check"><input type="checkbox" id="s-tone"' + (st.tone ? ' checked' : '') + '> Tô màu theo thanh điệu (1 đỏ · 2 xanh lá · 3 xanh lam · 4 tím · nhẹ xám)</label>'
-    + '<label class="check"><input type="checkbox" id="s-pyf"' + (st.pyFront ? ' checked' : '') + '> Hiện pinyin ở mặt trước</label><label class="check"><input type="checkbox" id="s-hvf"' + (st.hvFront ? ' checked' : '') + '> Hiện âm Hán Việt ở mặt trước</label><label class="check"><input type="checkbox" id="s-en"' + (st.en ? ' checked' : '') + '> Hiện thêm nghĩa tiếng Anh</label>'
+    + '<label class="check"><input type="checkbox" id="s-pyf"' + (st.pyFront ? ' checked' : '') + '> Hiện pinyin ở mặt trước</label><label class="check"><input type="checkbox" id="s-hvf"' + (st.hvFront ? ' checked' : '') + '> Hiện âm Hán Việt ở mặt trước</label><label class="check"><input type="checkbox" id="s-en"' + (st.en ? ' checked' : '') + '> Hiện thêm nghĩa tiếng Anh</label><label class="check"><input type="checkbox" id="s-expy"' + (st.expy ? ' checked' : '') + '> Hiện pinyin dưới câu ví dụ</label>'
     + '<h2 style="margin-top:22px">Phát âm</h2><div class="opts"><div class="field"><label for="s-auto">Tự đọc</label>' + sel('s-auto', st.auto, [['off', 'Tắt'], ['front', 'Khi hiện mặt trước'], ['back', 'Khi hiện đáp án']]) + '</div><div class="field"><label for="s-rate">Tốc độ đọc</label>' + sel('s-rate', st.rate, [['0.6', 'Chậm'], ['0.85', 'Vừa'], ['1', 'Bình thường']]) + '</div></div><div class="field"><label for="s-voice">Giọng đọc</label>' + sel('s-voice', st.voice, vs) + '</div>' + (voices.length ? '' : '<p class="small muted">Thiết bị chưa có giọng tiếng Trung. Trên điện thoại, cài giọng "Tiếng Trung (Trung Quốc)" trong phần Chuyển văn bản thành giọng nói.</p>') + '<button class="btn sm" id="s-test">Nghe thử 你好，很高兴认识你</button>'
     + '<h2 style="margin-top:22px">Ngày học</h2><div class="field"><label for="s-roll">Giờ bắt đầu ngày mới</label>' + sel('s-roll', st.rollover, [0, 1, 2, 3, 4, 5, 6].map(h => [h, h + ':00'])) + '</div></section>'
     + '<section><h2>Lịch ôn mặc định</h2><p class="small muted" style="margin-top:0">Thuật toán SM-2 như Anki: bấm Lại / Khó / Được / Dễ, khoảng ôn giãn dần theo độ dễ của từng thẻ.</p><div class="opts">'
@@ -1152,7 +1223,7 @@ function renderOptions() {
     + '<h2 style="margin-top:22px">Sao lưu & đồng bộ</h2><p class="small muted" style="margin-top:0">' + (SY.db && !SY.off ? 'Tiến độ đang được đồng bộ vào tài khoản Claude của bạn, mở trên máy khác sẽ thấy cùng tiến độ.' : 'Tiến độ lưu trong trình duyệt này. Xuất bản sao lưu thường xuyên để không mất khi xóa dữ liệu trình duyệt.') + (storageOK ? '' : ' <b class="cl">Trình duyệt đang chặn lưu trữ — hãy xuất sao lưu trước khi đóng trang.</b>') + '</p><p class="small">' + (lb < 0 ? 'Chưa sao lưu lần nào.' : 'Sao lưu gần nhất: ' + (lb ? lb + ' ngày trước' : 'hôm nay') + '.') + '</p>'
     + '<div class="row"><button class="btn sm" id="bk-out">Xuất sao lưu (.json)</button><button class="btn sm" id="bk-copy">Sao chép sao lưu</button><label class="btn sm" style="margin:0;font-weight:600">Nhập sao lưu<input type="file" id="bk-in" accept=".json,application/json" hidden></label></div>'
     + '<div class="field" style="margin-top:12px"><label for="bk-paste">Hoặc dán nội dung sao lưu</label><textarea id="bk-paste" style="min-height:70px" placeholder="{&quot;v&quot;:1,…}"></textarea></div><button class="btn sm" id="bk-pgo">Khôi phục từ nội dung đã dán</button>'
-    + '<h2 style="margin-top:22px">Xuất sang Anki</h2><p class="small muted" style="margin-top:0">Tệp TSV (Hán tự, pinyin, Hán Việt, nghĩa Việt, nghĩa Anh, ghi chú, nhãn) để nhập vào Anki trên máy tính.</p><div class="row" style="flex-wrap:nowrap"><select id="tsv-d">' + ROOTS.flatMap(r => [r].concat(DECKS.get(r).children)).map(id => '<option value="' + id + '">' + esc(deckPath(id)) + '</option>').join('') + '</select><button class="btn sm" id="tsv-go">Xuất</button></div>'
+    + '<h2 style="margin-top:22px">Xuất sang Anki</h2><p class="small muted" style="margin-top:0">Tệp TSV (Hán tự, pinyin, Hán Việt, nghĩa Việt, nghĩa Anh, ghi chú, câu ví dụ kèm pinyin và bản dịch, nhãn) để nhập vào Anki trên máy tính.</p><div class="row" style="flex-wrap:nowrap"><select id="tsv-d">' + ROOTS.flatMap(r => [r].concat(DECKS.get(r).children)).map(id => '<option value="' + id + '">' + esc(deckPath(id)) + '</option>').join('') + '</select><button class="btn sm" id="tsv-go">Xuất</button></div>'
     + '<h2 style="margin-top:22px">Xóa tiến độ</h2><button class="btn sm seal" id="wipe">Xóa toàn bộ tiến độ học…</button>'
     + '<h2 style="margin-top:22px">Nguồn dữ liệu</h2><p class="small muted">Danh sách từ HSK 3.0 (2021 và 2025): complete-hsk-vocabulary (MIT). Nghĩa tiếng Việt: CVDICT của Phong Phan, dịch từ CC-CEDICT (CC BY-SA 4.0) — dịch máy có rà soát nên vẫn có thể sót lỗi, sửa trực tiếp bằng nút Sửa. Âm Hán Việt: hanviet-pinyin-wordlist (MIT). Bộ chuyên đề soạn riêng cho ứng dụng này.</p></section></div>';
   const setv = (k, v) => { S.set[k] = v; S.set.u = Date.now(); dirty('meta'); save(); };
@@ -1162,6 +1233,7 @@ function renderOptions() {
   $('#s-pyf').onchange = e => setv('pyFront', e.target.checked);
   $('#s-hvf').onchange = e => setv('hvFront', e.target.checked);
   $('#s-en').onchange = e => setv('en', e.target.checked);
+  $('#s-expy').onchange = e => setv('expy', e.target.checked);
   $('#s-auto').onchange = e => setv('auto', e.target.value);
   $('#s-rate').onchange = e => setv('rate', +e.target.value);
   $('#s-voice').onchange = e => setv('voice', e.target.value);
@@ -1205,9 +1277,9 @@ function restore(txt) {
   });
 }
 function tsvOf(id) {
-  const ls = new Set(leaves(id)); const out = ['#separator:tab', '#html:false', '#columns:Hán tự\tPinyin\tHán Việt\tNghĩa Việt\tNghĩa Anh\tGhi chú\tTags'];
+  const ls = new Set(leaves(id)); const out = ['#separator:tab', '#html:false', '#columns:Hán tự\tPinyin\tHán Việt\tNghĩa Việt\tNghĩa Anh\tGhi chú\tTình huống\tCâu ví dụ\tPinyin câu ví dụ\tDịch câu ví dụ\tTags'];
   const clean = s => String(s || '').replace(/[\t\r\n]+/g, ' ');
-  for (const [nid, dk] of noteDeck) { if (!ls.has(dk)) continue; const v = view(NOTES.get(nid)); const note = [v.note, v.exz && (v.exz + (v.exv ? ' — ' + v.exv : ''))].filter(Boolean).join(' · '); out.push([v.w, v.py, v.hv, v.vi, v.en, note, deckPath(dk).replace(/\s+/g, '_').replace(/_›_/g, '::')].map(clean).join('\t')); }
+  for (const [nid, dk] of noteDeck) { if (!ls.has(dk)) continue; const v = view(NOTES.get(nid)); out.push([v.w, v.py, v.hv, v.vi, v.en, v.note, v.ctx, v.exz, v.expy, v.exv, deckPath(dk).replace(/\s+/g, '_').replace(/_›_/g, '::')].map(clean).join('\t')); }
   return out.join('\n');
 }
 
@@ -1217,14 +1289,14 @@ function showProgress() {
   const tot = SIZES.h + SIZES.t, got = GOT.h + GOT.t, mb = x => (x / 1048576).toFixed(1).replace('.', ',');
   app.innerHTML = '<div class="done"><div class="seal">汉</div><h2>Đang tải ' + (HSK.length ? '' : '11.330 từ HSK và ') + 'các bộ chuyên đề…</h2><p class="muted num">' + mb(got) + (tot ? ' / ' + mb(tot) : '') + ' MB</p>' + (tot ? '<div class="pbar" style="max-width:320px;margin:10px auto"><i style="width:' + Math.min(100, got / tot * 100).toFixed(1) + '%;background:var(--seal)"></i></div>' : '') + '</div>';
 }
-async function loadJSON(elId, url, key) {
+async function loadJSON(elId, url, key, quiet) {
   const el = document.getElementById(elId), t = el ? el.textContent.trim() : '';
   if (t && !t.startsWith('/*')) return JSON.parse(t);
   const r = await fetch(url);
   if (!r.ok) throw new Error(url + ' ' + r.status);
   if (!r.body || !r.body.getReader) return r.json();
   const rd = r.body.getReader(), parts = [];
-  for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); GOT[key] += value.length; showProgress(); }
+  for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); GOT[key] = (GOT[key] || 0) + value.length; if (!quiet) showProgress(); }
   const buf = new Uint8Array(GOT[key]); let o = 0; for (const p of parts) { buf.set(p, o); o += p.length; }
   return JSON.parse(new TextDecoder().decode(buf));
 }
@@ -1236,6 +1308,10 @@ async function loadJSON(elId, url, key) {
   render();
   if (!storageOK) toast('Trình duyệt đang chặn lưu trữ — tiến độ chỉ giữ trong phiên này. Hãy xuất sao lưu.');
   initSync();
+  try { VD = await loadJSON('d-vd', 'vd.json', 'v', true); applyVD(); HAY.clear(); PYDICT = null; } catch (e) { VD = null; }
+  VD_PENDING = false;
+  if (route() === 'hoc' && SESSION && SESSION.shown) renderStudy();
+  else if (route() === 'duyet' && $('#scrim')) closeModal();
 })();
 }
 </script>

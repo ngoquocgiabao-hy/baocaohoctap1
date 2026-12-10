@@ -1,86 +1,86 @@
 @banlinh|Bản lĩnh · Thể diện · Mưu lược Hán Sở|Ba lớp: thể diện và quan hệ (面子, 人情); giữ bình tĩnh dưới áp lực; điển tích Lưu Bang – Hạng Vũ – Hàn Tín – Trương Lương và binh pháp. Dùng để hiểu cách người Trung nghĩ về thắng thua, nhẫn nhịn và thời thế.
 面子|miàn zi|thể diện|Khái niệm trung tâm khi làm việc với người Trung: quyết định ngang với giá cả. Không bao giờ để đối tác mất mặt trước người khác.|这是面子问题。|Đây là chuyện thể diện.
-爱面子|ài miàn zi|sĩ diện, trọng thể diện|"他很爱面子" — nhớ khen trước đám đông, góp ý riêng.||
+爱面子|ài miàn zi|sĩ diện, trọng thể diện|"他很爱面子" — nhớ khen trước đám đông, góp ý riêng.|李总很爱面子，要夸就当着大家的面夸，提意见则私下说。|Giám đốc Lý rất sĩ diện, khen thì khen trước mặt mọi người, góp ý thì nói riêng.|Công sở
 给面子|gěi miàn zi|nể mặt, cho thể diện|"给我个面子" = nể tôi một lần. Cho thể diện là cách tích lũy ân tình.|这次请您给我个面子。|Lần này xin anh nể mặt tôi.
-留面子|liú miàn zi|chừa thể diện cho|Từ chối nhưng để người ta còn đường lui.||
-丢脸|diū liǎn|mất mặt|丢面子 cũng vậy. 丢人 nặng hơn: xấu hổ.||
+留面子|liú miàn zi|chừa thể diện cho|Từ chối nhưng để người ta còn đường lui.|拒绝他的时候要留面子，给他留条退路。|Khi từ chối anh ấy phải chừa thể diện, để anh ấy còn đường lui.|Từ chối khéo
+丢脸|diū liǎn|mất mặt|丢面子 cũng vậy. 丢人 nặng hơn: xấu hổ.|在客户面前说错话，真丢脸。|Nói sai trước mặt khách, thật mất mặt.|Bạn bè
 撕破脸|sī pò liǎn|xé toạc mặt, trở mặt công khai|Bước không quay lại được — tránh với đối tác còn cần lâu dài.|两家公司已经撕破脸了。|Hai công ty đã trở mặt với nhau rồi.
-翻脸|fān liǎn|trở mặt|翻脸不认人 — trở mặt không nhận người quen.||
+翻脸|fān liǎn|trở mặt|翻脸不认人 — trở mặt không nhận người quen.|谈崩之后，他立刻翻脸不认人。|Đàm phán đổ vỡ xong, hắn lập tức trở mặt không nhận người quen.|Hợp tác
 给台阶下|gěi tái jiē xià|cho bậc thang để xuống|Cho đối phương lối thoát giữ thể diện khi họ phải lùi. Kỹ năng đàm phán quan trọng nhất với người Trung.|给他个台阶下吧。|Cho anh ta một lối thoát đi.
-下不来台|xià bù lái tái|không xuống đài được, bẽ mặt|Bị đẩy vào thế không thể lùi mà không mất mặt.||
-人情世故|rén qíng shì gù|phép đối nhân xử thế|"懂人情世故" — biết cư xử, biết lễ nghĩa ngầm.||
+下不来台|xià bù lái tái|không xuống đài được, bẽ mặt|Bị đẩy vào thế không thể lùi mà không mất mặt.|当众揭他的短，让他下不来台，以后就很难合作了。|Vạch lỗi ông ấy trước đám đông khiến ông bẽ mặt, sau này khó mà hợp tác.|Họp nội bộ
+人情世故|rén qíng shì gù|phép đối nhân xử thế|"懂人情世故" — biết cư xử, biết lễ nghĩa ngầm.|刚入职的年轻人还不太懂人情世故。|Người trẻ mới vào làm còn chưa hiểu phép đối nhân xử thế.|Công sở
 欠人情|qiàn rén qíng|nợ ân tình|Nhận giúp đỡ là nợ — sẽ phải trả. Cân nhắc trước khi nhận.|我不想欠他人情。|Tôi không muốn nợ ân tình anh ta.
-拉关系|lā guān xi|kéo quan hệ, chạy quan hệ|Xây quan hệ để được việc.||
-走后门|zǒu hòu mén|đi cửa sau|Dùng quan hệ để lách quy trình.||
-靠山|kào shān|chỗ dựa, ô dù|"他有靠山" — có người chống lưng.||
-圈子|quān zi|giới, vòng quan hệ|"进入这个圈子" — vào được giới này.||
+拉关系|lā guān xi|kéo quan hệ, chạy quan hệ|Xây quan hệ để được việc.|他整天忙着拉关系，正事反而没人做。|Anh ta cả ngày bận kéo quan hệ, việc chính lại chẳng ai làm.|Công sở
+走后门|zǒu hòu mén|đi cửa sau|Dùng quan hệ để lách quy trình.|她能进这家公司，听说是走后门。|Cô ấy vào được công ty này, nghe nói là đi cửa sau.|Xin việc
+靠山|kào shān|chỗ dựa, ô dù|"他有靠山" — có người chống lưng.|他敢这么嚣张，是因为背后有靠山。|Anh ta dám ngang ngược thế vì sau lưng có ô dù.|Công sở
+圈子|quān zi|giới, vòng quan hệ|"进入这个圈子" — vào được giới này.|想做这一行，得先进入这个圈子。|Muốn làm nghề này thì trước hết phải vào được vòng quan hệ này.|Giao lưu
 沉得住气|chén de zhù qì|giữ được bình tĩnh|Không vội phản ứng khi bị ép.|越是关键时刻，越要沉得住气。|Càng lúc then chốt càng phải giữ bình tĩnh.
-稳住|wěn zhù|giữ vững, trấn tĩnh|"稳住，我们能赢" — câu cửa miệng trong game và thể thao.||
-处变不惊|chǔ biàn bù jīng|gặp biến không hoảng|Bình thản trước biến cố.||
-临危不乱|lín wēi bù luàn|lâm nguy không loạn|Gặp nguy vẫn tỉnh táo.||
-泰山崩于前而色不变|tài shān bēng yú qián ér sè bù biàn|Thái Sơn đổ trước mặt mà sắc mặt không đổi|Tô Tuân, "Tâm thuật". Chuẩn mực của người cầm quân.||
-宠辱不惊|chǒng rǔ bù jīng|vinh nhục không màng|Được khen hay bị nhục đều không dao động.||
-每临大事有静气|měi lín dà shì yǒu jìng qì|mỗi khi gặp việc lớn có tĩnh khí|Câu đối của Ông Đồng Hòa; nhắc điều hòa hơi thở trước buổi gặp quan trọng.||
-喜怒不形于色|xǐ nù bù xíng yú sè|vui giận không lộ ra mặt|Lưu Bị được tả như vậy. Mặt "poker" khi đàm phán.||
-忍辱负重|rěn rǔ fù zhòng|nhẫn nhục gánh vác|Chịu nhục để làm việc lớn.||
-卧薪尝胆|wò xīn cháng dǎn|nằm gai nếm mật|Việt vương Câu Tiễn chịu khổ để báo thù nước Ngô.||
-韬光养晦|tāo guāng yǎng huì|giấu mình chờ thời|Phương châm ngoại giao thời Đặng Tiểu Bình: không phô trương khi còn yếu.||
-能屈能伸|néng qū néng shēn|co được duỗi được|大丈夫能屈能伸 — Hàn Tín là ví dụ kinh điển.||
-小不忍则乱大谋|xiǎo bù rěn zé luàn dà móu|việc nhỏ không nhịn thì hỏng mưu lớn|Luận Ngữ, Vệ Linh Công.||
-退一步海阔天空|tuì yī bù hǎi kuò tiān kōng|lùi một bước biển rộng trời cao|Vế đầu: 忍一时风平浪静.||
-君子报仇，十年不晚|jūn zǐ bào chóu, shí nián bù wǎn|quân tử báo thù mười năm chưa muộn|Ý: kiên nhẫn chờ thời, không phản ứng nóng.||
-留得青山在，不怕没柴烧|liú de qīng shān zài, bù pà méi chái shāo|còn núi xanh lo gì không củi đốt|Giữ được gốc thì còn cơ hội — khi phải rút lui.||
-胜败乃兵家常事|shèng bài nǎi bīng jiā cháng shì|thắng bại là chuyện thường của nhà binh|Câu an ủi sau thất bại.||
-知己知彼，百战不殆|zhī jǐ zhī bǐ, bǎi zhàn bù dài|biết người biết ta, trăm trận không nguy|Tôn Tử, Mưu công. 殆 là "nguy", không phải "thắng".||
-以静制动|yǐ jìng zhì dòng|lấy tĩnh chế động|Để đối phương ra đòn trước rồi mới phản ứng.||
-以柔克刚|yǐ róu kè gāng|lấy nhu thắng cương|Nguyên lý của Thái Cực và grappling.||
-后发制人|hòu fā zhì rén|ra đòn sau mà khống chế được người|Phản đòn: để đối thủ lộ sơ hở rồi mới đánh.||
-静观其变|jìng guān qí biàn|lặng xem biến chuyển|Chưa đủ thông tin thì đứng xem.||
-隔岸观火|gé àn guān huǒ|đứng bờ bên kia xem cháy|Kế thứ 9: để đối thủ tự tiêu hao.||
-坐山观虎斗|zuò shān guān hǔ dòu|ngồi núi xem hổ đấu|Đứng ngoài chờ hai bên đánh nhau.||
-鹬蚌相争，渔翁得利|yù bàng xiāng zhēng, yú wēng dé lì|trai cò đánh nhau, ngư ông đắc lợi|Khi hai đối thủ tranh nhau, người thứ ba hưởng lợi.||
-破釜沉舟|pò fǔ chén zhōu|đập nồi dìm thuyền|Hạng Vũ ở trận Cự Lộc: tự cắt đường lui để quyết chiến.||
-背水一战|bèi shuǐ yī zhàn|bối thủy nhất chiến — quay lưng ra sông mà đánh|Hàn Tín ở trận Tỉnh Hình.||
-置之死地而后生|zhì zhī sǐ dì ér hòu shēng|đặt vào đất chết rồi mới sống|Tôn Tử, Cửu địa.||
-东山再起|dōng shān zài qǐ|Đông Sơn tái khởi|Thất bại rồi trở lại (Tạ An).||
-卷土重来|juǎn tǔ chóng lái|cuốn đất trở lại|Đỗ Mục viết về Hạng Vũ: giá như qua sông thì có thể làm lại.||
-越挫越勇|yuè cuò yuè yǒng|càng vấp càng mạnh|Tinh thần của võ sĩ.||
-识时务者为俊杰|shí shí wù zhě wéi jùn jié|biết thời thế mới là tuấn kiệt|Có khi dùng để khuyên người khác "biết điều" — chú ý ngữ cảnh ép buộc.||
-审时度势|shěn shí duó shì|xét thời, lường thế|度 đọc duó (đo lường).||
-运筹帷幄|yùn chóu wéi wò|vận trù trong màn trướng|Lưu Bang khen Trương Lương: 运筹帷幄之中，决胜千里之外.||
-当局者迷，旁观者清|dāng jú zhě mí, páng guān zhě qīng|người trong cuộc thì mê, người ngoài cuộc thì tỉnh|Nền của kỹ thuật phân ly (self-distancing): tự kể tình huống ở ngôi thứ ba để thành "người ngoài cuộc".||
-不以物喜，不以己悲|bù yǐ wù xǐ, bù yǐ jǐ bēi|không vì vật mà vui, không vì mình mà buồn|Phạm Trọng Yêm, Nhạc Dương lâu ký.||
-约法三章|yuē fǎ sān zhāng|ước pháp tam chương|Lưu Bang vào Hàm Dương chỉ đặt 3 điều luật — thu phục lòng dân. Nay: thỏa thuận vài quy tắc rõ trước khi làm.||
-明修栈道，暗度陈仓|míng xiū zhàn dào, àn dù chén cāng|giả sửa sạn đạo, ngầm vượt Trần Thương|Kế của Hàn Tín cho Lưu Bang: làm một việc cho đối phương thấy, thật ra đi đường khác.||
+稳住|wěn zhù|giữ vững, trấn tĩnh|"稳住，我们能赢" — câu cửa miệng trong game và thể thao.|“稳住，我们能赢！”队长在耳机里说。|“Giữ vững, chúng ta thắng được!” đội trưởng nói qua tai nghe.|Thể thao
+处变不惊|chǔ biàn bù jīng|gặp biến không hoảng|Bình thản trước biến cố.|遇到突发状况，他处变不惊，有条不紊地处理。|Gặp tình huống đột xuất, anh ấy gặp biến không hoảng, xử lý đâu ra đấy.|Khủng hoảng
+临危不乱|lín wēi bù luàn|lâm nguy không loạn|Gặp nguy vẫn tỉnh táo.|火警响起，经理临危不乱，指挥客人撤离。|Chuông báo cháy vang lên, quản lý lâm nguy không loạn, chỉ huy khách sơ tán.|Khủng hoảng
+泰山崩于前而色不变|tài shān bēng yú qián ér sè bù biàn|Thái Sơn đổ trước mặt mà sắc mặt không đổi|Tô Tuân, "Tâm thuật". Chuẩn mực của người cầm quân.|古人说，将帅要做到泰山崩于前而色不变。|Người xưa nói, bậc tướng soái phải làm được Thái Sơn đổ trước mặt mà sắc mặt không đổi.|Đọc sách
+宠辱不惊|chǒng rǔ bù jīng|vinh nhục không màng|Được khen hay bị nhục đều không dao động.|无论被表扬还是被批评，都要宠辱不惊。|Dù được khen hay bị chê, đều phải vinh nhục không màng.|Lời khuyên
+每临大事有静气|měi lín dà shì yǒu jìng qì|mỗi khi gặp việc lớn có tĩnh khí|Câu đối của Ông Đồng Hòa; nhắc điều hòa hơi thở trước buổi gặp quan trọng.|大会前我深呼吸，告诉自己：每临大事有静气。|Trước cuộc họp lớn tôi hít thở sâu, tự nhủ: gặp việc lớn phải có tĩnh khí.|Trước buổi gặp
+喜怒不形于色|xǐ nù bù xíng yú sè|vui giận không lộ ra mặt|Lưu Bị được tả như vậy. Mặt "poker" khi đàm phán.|谈判桌上要喜怒不形于色，别让对方看出你的底牌。|Trên bàn đàm phán phải vui giận không lộ ra mặt, đừng để đối phương đoán được bài ngửa.|Đàm phán
+忍辱负重|rěn rǔ fù zhòng|nhẫn nhục gánh vác|Chịu nhục để làm việc lớn.|为了保住这个项目，他忍辱负重，一直没有反驳。|Để giữ được dự án này, anh ấy nhẫn nhục gánh vác, suốt không phản bác.|Công sở
+卧薪尝胆|wò xīn cháng dǎn|nằm gai nếm mật|Việt vương Câu Tiễn chịu khổ để báo thù nước Ngô.|公司失败后卧薪尝胆三年，终于东山再起。|Công ty thất bại rồi nằm gai nếm mật ba năm, cuối cùng cũng vực dậy.|Kinh doanh
+韬光养晦|tāo guāng yǎng huì|giấu mình chờ thời|Phương châm ngoại giao thời Đặng Tiểu Bình: không phô trương khi còn yếu.|公司还弱小时要韬光养晦，别急着出头。|Khi công ty còn yếu phải giấu mình chờ thời, đừng vội ra mặt.|Chiến lược
+能屈能伸|néng qū néng shēn|co được duỗi được|大丈夫能屈能伸 — Hàn Tín là ví dụ kinh điển.|大丈夫能屈能伸，今天低头是为了明天抬头。|Đại trượng phu co được duỗi được, hôm nay cúi đầu là để mai ngẩng đầu.|Lời khuyên
+小不忍则乱大谋|xiǎo bù rěn zé luàn dà móu|việc nhỏ không nhịn thì hỏng mưu lớn|Luận Ngữ, Vệ Linh Công.|他提醒自己小不忍则乱大谋，咽下了这口气。|Anh ấy tự nhắc việc nhỏ không nhịn thì hỏng mưu lớn, rồi nuốt cơn giận xuống.|Lời khuyên
+退一步海阔天空|tuì yī bù hǎi kuò tiān kōng|lùi một bước biển rộng trời cao|Vế đầu: 忍一时风平浪静.|吵起来没意思，退一步海阔天空。|Cãi nhau chẳng ích gì, lùi một bước biển rộng trời cao.|Bạn bè
+君子报仇，十年不晚|jūn zǐ bào chóu, shí nián bù wǎn|quân tử báo thù mười năm chưa muộn|Ý: kiên nhẫn chờ thời, không phản ứng nóng.|他没有当场翻脸，心想君子报仇，十年不晚。|Ông ta không trở mặt ngay tại chỗ, bụng nghĩ quân tử báo thù mười năm chưa muộn.|Chiến lược
+留得青山在，不怕没柴烧|liú de qīng shān zài, bù pà méi chái shāo|còn núi xanh lo gì không củi đốt|Giữ được gốc thì còn cơ hội — khi phải rút lui.|项目砍掉就砍掉吧，留得青山在，不怕没柴烧。|Dự án cắt thì cắt thôi, còn núi xanh lo gì không củi đốt.|Kinh doanh
+胜败乃兵家常事|shèng bài nǎi bīng jiā cháng shì|thắng bại là chuyện thường của nhà binh|Câu an ủi sau thất bại.|别难过，胜败乃兵家常事，下次再来。|Đừng buồn, thắng bại là chuyện thường của nhà binh, lần sau làm lại.|Động viên
+知己知彼，百战不殆|zhī jǐ zhī bǐ, bǎi zhàn bù dài|biết người biết ta, trăm trận không nguy|Tôn Tử, Mưu công. 殆 là "nguy", không phải "thắng".|谈判前要做功课，知己知彼，百战不殆。|Trước đàm phán phải chuẩn bị bài, biết người biết ta, trăm trận không nguy.|Chiến lược
+以静制动|yǐ jìng zhì dòng|lấy tĩnh chế động|Để đối phương ra đòn trước rồi mới phản ứng.|对方急着出招，我们不动声色，以静制动。|Đối phương vội ra đòn, ta bình thản không lộ, lấy tĩnh chế động.|Đàm phán
+以柔克刚|yǐ róu kè gāng|lấy nhu thắng cương|Nguyên lý của Thái Cực và grappling.|他在比赛中以柔克刚，借对手的力量把人摔倒。|Trong trận đấu anh ấy lấy nhu thắng cương, mượn lực đối thủ để quật ngã.|Tập luyện
+后发制人|hòu fā zhì rén|ra đòn sau mà khống chế được người|Phản đòn: để đối thủ lộ sơ hở rồi mới đánh.|他先守不攻，等对手露出破绽再后发制人。|Anh ấy chỉ thủ không công, đợi đối thủ lộ sơ hở rồi mới ra đòn sau khống chế.|Thi đấu
+静观其变|jìng guān qí biàn|lặng xem biến chuyển|Chưa đủ thông tin thì đứng xem.|消息还不确定，我们先静观其变，不要轻举妄动。|Tin tức chưa chắc chắn, ta cứ lặng xem biến chuyển, đừng hành động nông nổi.|Họp nội bộ
+隔岸观火|gé àn guān huǒ|đứng bờ bên kia xem cháy|Kế thứ 9: để đối thủ tự tiêu hao.|两家对手打价格战，我们隔岸观火，让他们自己消耗。|Hai đối thủ đánh nhau về giá, ta đứng bờ bên kia xem cháy, để họ tự tiêu hao.|Chiến lược
+坐山观虎斗|zuò shān guān hǔ dòu|ngồi núi xem hổ đấu|Đứng ngoài chờ hai bên đánh nhau.|我们不急着表态，坐山观虎斗，看谁先撑不住。|Ta không vội tỏ thái độ, ngồi núi xem hổ đấu, xem ai chịu không nổi trước.|Chiến lược
+鹬蚌相争，渔翁得利|yù bàng xiāng zhēng, yú wēng dé lì|trai cò đánh nhau, ngư ông đắc lợi|Khi hai đối thủ tranh nhau, người thứ ba hưởng lợi.|两家公司争得两败俱伤，结果鹬蚌相争，渔翁得利，客户被第三家抢走。|Hai công ty tranh nhau hai bên cùng tổn thất, kết quả trai cò đánh nhau ngư ông đắc lợi, khách bị nhà thứ ba giành mất.|Kinh doanh
+破釜沉舟|pò fǔ chén zhōu|đập nồi dìm thuyền|Hạng Vũ ở trận Cự Lộc: tự cắt đường lui để quyết chiến.|他卖掉房子投入创业，真是破釜沉舟。|Anh ấy bán nhà đổ vào khởi nghiệp, đúng là đập nồi dìm thuyền.|Khởi nghiệp
+背水一战|bèi shuǐ yī zhàn|bối thủy nhất chiến — quay lưng ra sông mà đánh|Hàn Tín ở trận Tỉnh Hình.|这个季度是背水一战，再亏就撑不下去了。|Quý này là trận quay lưng ra sông, lỗ nữa là không trụ nổi.|Chiến lược
+置之死地而后生|zhì zhī sǐ dì ér hòu shēng|đặt vào đất chết rồi mới sống|Tôn Tử, Cửu địa.|被逼到绝境后，他反而置之死地而后生，找到了新出路。|Bị dồn đến đường cùng, anh ấy lại đặt vào đất chết mà sống, tìm ra lối đi mới.|Khởi nghiệp
+东山再起|dōng shān zài qǐ|Đông Sơn tái khởi|Thất bại rồi trở lại (Tạ An).|他破产后东山再起，现在又开了三家分店。|Phá sản xong anh ấy tái khởi, giờ lại mở thêm ba chi nhánh.|Kinh doanh
+卷土重来|juǎn tǔ chóng lái|cuốn đất trở lại|Đỗ Mục viết về Hạng Vũ: giá như qua sông thì có thể làm lại.|他们这次输了，但明年一定会卷土重来。|Lần này họ thua nhưng năm sau nhất định sẽ cuốn đất trở lại.|Thi đấu
+越挫越勇|yuè cuò yuè yǒng|càng vấp càng mạnh|Tinh thần của võ sĩ.|每次被击倒，他都越挫越勇。|Mỗi lần bị hạ gục anh ấy càng vấp càng mạnh.|Thể thao
+识时务者为俊杰|shí shí wù zhě wéi jùn jié|biết thời thế mới là tuấn kiệt|Có khi dùng để khuyên người khác "biết điều" — chú ý ngữ cảnh ép buộc.|他对我说“识时务者为俊杰”，其实是在逼我签字。|Ông ta nói với tôi “biết thời thế mới là tuấn kiệt”, thật ra là đang ép tôi ký.|Nhận diện chiêu
+审时度势|shěn shí duó shì|xét thời, lường thế|度 đọc duó (đo lường).|做决定前要审时度势，别凭感觉冲动行事。|Trước khi quyết định phải xét thời lường thế, đừng hành động bốc đồng theo cảm giác.|Họp chiến lược
+运筹帷幄|yùn chóu wéi wò|vận trù trong màn trướng|Lưu Bang khen Trương Lương: 运筹帷幄之中，决胜千里之外.|李总在办公室运筹帷幄，团队在前线冲锋。|Giám đốc Lý vận trù trong văn phòng, đội ngũ xông pha ngoài tiền tuyến.|Họp chiến lược
+当局者迷，旁观者清|dāng jú zhě mí, páng guān zhě qīng|người trong cuộc thì mê, người ngoài cuộc thì tỉnh|Nền của kỹ thuật phân ly (self-distancing): tự kể tình huống ở ngôi thứ ba để thành "người ngoài cuộc".|当局者迷，旁观者清，你把情况当成别人的事说一遍。|Người trong cuộc thì mê, người ngoài cuộc thì tỉnh, cậu thử kể tình huống như chuyện của người khác xem.|Lời khuyên
+不以物喜，不以己悲|bù yǐ wù xǐ, bù yǐ jǐ bēi|không vì vật mà vui, không vì mình mà buồn|Phạm Trọng Yêm, Nhạc Dương lâu ký.|做生意要不以物喜，不以己悲，心态才稳。|Làm ăn phải không vì vật mà vui, không vì mình mà buồn, tâm thế mới vững.|Lời khuyên
+约法三章|yuē fǎ sān zhāng|ước pháp tam chương|Lưu Bang vào Hàm Dương chỉ đặt 3 điều luật — thu phục lòng dân. Nay: thỏa thuận vài quy tắc rõ trước khi làm.|开工前我们先约法三章：不迟到、不甩锅、不隐瞒。|Trước khi bắt tay làm, ta ước pháp tam chương: không đi muộn, không đổ lỗi, không giấu giếm.|Họp nhóm
+明修栈道，暗度陈仓|míng xiū zhàn dào, àn dù chén cāng|giả sửa sạn đạo, ngầm vượt Trần Thương|Kế của Hàn Tín cho Lưu Bang: làm một việc cho đối phương thấy, thật ra đi đường khác.|他们表面上谈合作，实际是明修栈道，暗度陈仓，想挖我们的技术。|Họ ngoài mặt bàn hợp tác nhưng thật ra là giả sửa sạn đạo ngầm vượt Trần Thương, muốn đào công nghệ của ta.|Chiến lược
 鸿门宴|hóng mén yàn|tiệc Hồng Môn|Bữa tiệc giăng bẫy. Lưu Bang thoát nhờ Trương Lương, Phàn Khoái.|这顿饭是鸿门宴。|Bữa cơm này là tiệc Hồng Môn.
-项庄舞剑，意在沛公|xiàng zhuāng wǔ jiàn, yì zài pèi gōng|Hạng Trang múa kiếm, ý ở Bái Công|Hành động bề ngoài là một chuyện, mục tiêu thật là người khác.||
-四面楚歌|sì miàn chǔ gē|bốn bề tiếng Sở|Hạng Vũ ở Cai Hạ, bị vây kín, đơn độc.||
-多多益善|duō duō yì shàn|càng nhiều càng tốt|Hàn Tín trả lời Lưu Bang về số quân mình cầm được.||
-成也萧何，败也萧何|chéng yě xiāo hé, bài yě xiāo hé|thành cũng vì Tiêu Hà, bại cũng vì Tiêu Hà|Hàn Tín được Tiêu Hà tiến cử, cũng bị Tiêu Hà lừa vào cung mà chết.||
-萧规曹随|xiāo guī cáo suí|Tiêu Hà đặt luật, Tào Tham theo|Người kế nhiệm giữ nguyên cách làm tốt của người trước.||
-兔死狗烹|tù sǐ gǒu pēng|thỏ chết thì chó săn bị nấu|狡兔死，走狗烹 — Hàn Tín than khi bị bắt. Bài học về pha củng cố quyền lực.||
-鸟尽弓藏|niǎo jìn gōng cáng|chim hết thì cất cung|Đi đôi với 兔死狗烹: hết việc thì người có công bị bỏ.||
-胯下之辱|kuà xià zhī rǔ|nỗi nhục luồn háng|Hàn Tín trẻ chịu luồn háng kẻ côn đồ, không vì cái nhỏ mà hỏng việc lớn.||
-一饭千金|yī fàn qiān jīn|một bữa cơm báo đáp nghìn vàng|Hàn Tín trả ơn bà giặt lụa từng cho mình ăn.||
-国士无双|guó shì wú shuāng|quốc sĩ vô song|Tiêu Hà nói về Hàn Tín khi khuyên Lưu Bang trọng dụng.||
-楚河汉界|chǔ hé hàn jiè|sông Sở biên Hán|Ranh giới giữa bàn cờ tướng; nghĩa bóng: lằn ranh hai phe.||
-衣锦还乡|yì jǐn huán xiāng|áo gấm về làng|Thành đạt rồi về quê. 衣 đọc yì (động từ: mặc).||
-得人心者得天下|dé rén xīn zhě dé tiān xià|được lòng người thì được thiên hạ|Bài học Lưu Bang thắng Hạng Vũ.||
-用人不疑，疑人不用|yòng rén bù yí, yí rén bù yòng|đã dùng thì không nghi, đã nghi thì không dùng|Nguyên tắc dùng người.||
-士为知己者死|shì wèi zhī jǐ zhě sǐ|kẻ sĩ chết vì người tri kỷ|为 đọc wèi (vì).||
-千军易得，一将难求|qiān jūn yì dé, yī jiàng nán qiú|nghìn quân dễ có, một tướng khó tìm|Người tài quý hơn số đông.||
-枪打出头鸟|qiāng dǎ chū tóu niǎo|chim ló đầu thì ăn đạn|Lý do người Trung ít khi phát biểu nổi bật trước tập thể.||
-人怕出名猪怕壮|rén pà chū míng zhū pà zhuàng|người sợ nổi danh, lợn sợ béo|Nổi tiếng thì rước họa.||
-吃一堑，长一智|chī yī qiàn, zhǎng yī zhì|ngã một lần khôn thêm một chút|长 đọc zhǎng.||
-失败是成功之母|shī bài shì chéng gōng zhī mǔ|thất bại là mẹ thành công|Câu quen thuộc khi động viên.||
-宝剑锋从磨砺出|bǎo jiàn fēng cóng mó lì chū|gươm báu sắc nhờ mài giũa|Vế sau: 梅花香自苦寒来 (hoa mai thơm nhờ giá rét).||
-咬紧牙关|yǎo jǐn yá guān|cắn chặt răng|Cố chịu qua giai đoạn khó.||
+项庄舞剑，意在沛公|xiàng zhuāng wǔ jiàn, yì zài pèi gōng|Hạng Trang múa kiếm, ý ở Bái Công|Hành động bề ngoài là một chuyện, mục tiêu thật là người khác.|他请你吃饭是项庄舞剑，意在沛公，真正想见的是你老板。|Anh ta mời cậu ăn cơm là Hạng Trang múa kiếm ý ở Bái Công, người thật sự muốn gặp là sếp của cậu.|Nhận diện chiêu
+四面楚歌|sì miàn chǔ gē|bốn bề tiếng Sở|Hạng Vũ ở Cai Hạ, bị vây kín, đơn độc.|公司被债主、对手和媒体同时围攻，陷入四面楚歌。|Công ty bị chủ nợ, đối thủ và truyền thông cùng vây ép, rơi vào cảnh bốn bề tiếng Sở.|Kinh doanh
+多多益善|duō duō yì shàn|càng nhiều càng tốt|Hàn Tín trả lời Lưu Bang về số quân mình cầm được.|对人才我们是多多益善，来多少要多少。|Với nhân tài chúng tôi càng nhiều càng tốt, có bao nhiêu nhận bấy nhiêu.|Tuyển dụng
+成也萧何，败也萧何|chéng yě xiāo hé, bài yě xiāo hé|thành cũng vì Tiêu Hà, bại cũng vì Tiêu Hà|Hàn Tín được Tiêu Hà tiến cử, cũng bị Tiêu Hà lừa vào cung mà chết.|他靠老板上位，也因老板倒台，真是成也萧何，败也萧何。|Anh ta lên nhờ sếp, cũng ngã vì sếp đổ, đúng là thành cũng Tiêu Hà bại cũng Tiêu Hà.|Công sở
+萧规曹随|xiāo guī cáo suí|Tiêu Hà đặt luật, Tào Tham theo|Người kế nhiệm giữ nguyên cách làm tốt của người trước.|新经理上任后萧规曹随，沿用了前任的好制度。|Quản lý mới nhậm chức vẫn theo Tiêu Hà đặt luật Tào Tham theo, giữ nguyên chế độ tốt của người trước.|Công sở
+兔死狗烹|tù sǐ gǒu pēng|thỏ chết thì chó săn bị nấu|狡兔死，走狗烹 — Hàn Tín than khi bị bắt. Bài học về pha củng cố quyền lực.|项目一结束就裁掉功臣，这是兔死狗烹。|Dự án vừa xong đã sa thải người có công, đó là thỏ chết chó săn bị nấu.|Công sở
+鸟尽弓藏|niǎo jìn gōng cáng|chim hết thì cất cung|Đi đôi với 兔死狗烹: hết việc thì người có công bị bỏ.|他担心公司上市后会鸟尽弓藏，创始团队被边缘化。|Anh ấy lo công ty lên sàn xong sẽ chim hết cất cung, đội sáng lập bị gạt ra rìa.|Công sở
+胯下之辱|kuà xià zhī rǔ|nỗi nhục luồn háng|Hàn Tín trẻ chịu luồn háng kẻ côn đồ, không vì cái nhỏ mà hỏng việc lớn.|韩信当年忍了胯下之辱，才有后来的成就。|Hàn Tín năm xưa chịu nỗi nhục luồn háng, mới có thành tựu về sau.|Lời khuyên
+一饭千金|yī fàn qiān jīn|một bữa cơm báo đáp nghìn vàng|Hàn Tín trả ơn bà giặt lụa từng cho mình ăn.|他一饭千金，发达后还不忘报答当年帮过他的人。|Anh ấy một bữa cơm báo nghìn vàng, phát đạt rồi vẫn không quên đền đáp người từng giúp mình.|Tình nghĩa
+国士无双|guó shì wú shuāng|quốc sĩ vô song|Tiêu Hà nói về Hàn Tín khi khuyên Lưu Bang trọng dụng.|萧何向刘邦推荐韩信，说他是国士无双。|Tiêu Hà tiến cử Hàn Tín với Lưu Bang, nói ông là quốc sĩ vô song.|Tuyển dụng
+楚河汉界|chǔ hé hàn jiè|sông Sở biên Hán|Ranh giới giữa bàn cờ tướng; nghĩa bóng: lằn ranh hai phe.|下棋时楚河汉界分明，他们两家公司在业务上也泾渭分明。|Khi chơi cờ sông Sở biên Hán rạch ròi, hai công ty ấy cũng phân rõ lằn ranh trong kinh doanh.|Bạn bè
+衣锦还乡|yì jǐn huán xiāng|áo gấm về làng|Thành đạt rồi về quê. 衣 đọc yì (động từ: mặc).|他在外发了财，过年衣锦还乡。|Anh ấy làm ăn phát tài ở xa, Tết này áo gấm về làng.|Gia đình
+得人心者得天下|dé rén xīn zhě dé tiān xià|được lòng người thì được thiên hạ|Bài học Lưu Bang thắng Hạng Vũ.|刘邦为什么赢？得人心者得天下。|Vì sao Lưu Bang thắng? Được lòng người thì được thiên hạ.|Chiến lược
+用人不疑，疑人不用|yòng rén bù yí, yí rén bù yòng|đã dùng thì không nghi, đã nghi thì không dùng|Nguyên tắc dùng người.|老板的原则是用人不疑，疑人不用。|Nguyên tắc của sếp là đã dùng thì không nghi, đã nghi thì không dùng.|Quản lý
+士为知己者死|shì wèi zhī jǐ zhě sǐ|kẻ sĩ chết vì người tri kỷ|为 đọc wèi (vì).|他说：“士为知己者死，您信任我，我一定不负所托。”|Anh ấy nói: “Kẻ sĩ chết vì người tri kỷ, ngài tin tưởng tôi, tôi nhất định không phụ.”|Tình nghĩa
+千军易得，一将难求|qiān jūn yì dé, yī jiàng nán qiú|nghìn quân dễ có, một tướng khó tìm|Người tài quý hơn số đông.|千军易得，一将难求，我们要想办法留住核心骨干。|Nghìn quân dễ có một tướng khó tìm, ta phải tìm cách giữ chân nhân sự cốt cán.|Tuyển dụng
+枪打出头鸟|qiāng dǎ chū tóu niǎo|chim ló đầu thì ăn đạn|Lý do người Trung ít khi phát biểu nổi bật trước tập thể.|开会时没人先发言，大家都怕枪打出头鸟。|Họp mà không ai phát biểu trước, ai cũng sợ chim ló đầu thì ăn đạn.|Họp nội bộ
+人怕出名猪怕壮|rén pà chū míng zhū pà zhuàng|người sợ nổi danh, lợn sợ béo|Nổi tiếng thì rước họa.|刚红起来就要低调，人怕出名猪怕壮。|Vừa nổi lên thì phải khiêm tốn, người sợ nổi danh lợn sợ béo.|Lời khuyên
+吃一堑，长一智|chī yī qiàn, zhǎng yī zhì|ngã một lần khôn thêm một chút|长 đọc zhǎng.|这次被骗了，就当吃一堑，长一智。|Lần này bị lừa, coi như ngã một lần khôn thêm một chút.|Động viên
+失败是成功之母|shī bài shì chéng gōng zhī mǔ|thất bại là mẹ thành công|Câu quen thuộc khi động viên.|别灰心，失败是成功之母。|Đừng nản lòng, thất bại là mẹ thành công.|Động viên
+宝剑锋从磨砺出|bǎo jiàn fēng cóng mó lì chū|gươm báu sắc nhờ mài giũa|Vế sau: 梅花香自苦寒来 (hoa mai thơm nhờ giá rét).|宝剑锋从磨砺出，多历练几次你就成长了。|Gươm báu sắc nhờ mài giũa, trải qua thêm vài lần là em trưởng thành.|Động viên
+咬紧牙关|yǎo jǐn yá guān|cắn chặt răng|Cố chịu qua giai đoạn khó.|再咬紧牙关撑一个月，旺季就到了。|Cắn chặt răng cố thêm một tháng nữa, mùa cao điểm sẽ đến.|Động viên
 硬着头皮|yìng zhe tóu pí|đành liều, cứng đầu mà làm|Làm dù rất ngại.|我只好硬着头皮上台了。|Tôi đành liều bước lên sân khấu.
-抗压能力|kàng yā néng lì|khả năng chịu áp lực|Từ hay gặp trong phỏng vấn tuyển dụng.||
-心态|xīn tài|tâm thế, tâm lý|心态崩了 (lóng) = vỡ tâm lý; 调整心态 = điều chỉnh tâm lý.||
-气场|qì chǎng|khí trường, thần thái áp đảo|"气场强大" — bước vào là cả phòng chú ý.||
-格局|gé jú|tầm vóc, khí độ|"格局要大" — đừng tính toán nhỏ nhặt.||
-城府|chéng fǔ|độ thâm sâu|"城府很深" — người khó đoán.||
-大智若愚|dà zhì ruò yú|đại trí nhược ngu|Người khôn thật tỏ ra như vụng.||
-难得糊涂|nán dé hú tu|khó mà được hồ đồ|Trịnh Bản Kiều: biết mà giả như không biết là cảnh giới cao.||
-谋事在人，成事在天|móu shì zài rén, chéng shì zài tiān|mưu sự tại nhân, thành sự tại thiên|Làm hết sức rồi chấp nhận kết quả.||
+抗压能力|kàng yā néng lì|khả năng chịu áp lực|Từ hay gặp trong phỏng vấn tuyển dụng.|面试官问我：“你的抗压能力怎么样？”|Người phỏng vấn hỏi tôi: “Khả năng chịu áp lực của bạn thế nào?”|Phỏng vấn
+心态|xīn tài|tâm thế, tâm lý|心态崩了 (lóng) = vỡ tâm lý; 调整心态 = điều chỉnh tâm lý.|比赛输了没关系，调整好心态再来。|Thua trận không sao, điều chỉnh lại tâm lý rồi đấu tiếp.|Bạn bè
+气场|qì chǎng|khí trường, thần thái áp đảo|"气场强大" — bước vào là cả phòng chú ý.|李总一走进会议室，气场强大，大家都安静了。|Giám đốc Lý vừa bước vào phòng họp, khí trường áp đảo, mọi người đều im lặng.|Họp đối tác
+格局|gé jú|tầm vóc, khí độ|"格局要大" — đừng tính toán nhỏ nhặt.|做大事要有格局，别为几块钱斤斤计较。|Làm việc lớn phải có tầm vóc, đừng so đo vì mấy đồng bạc.|Lời khuyên
+城府|chéng fǔ|độ thâm sâu|"城府很深" — người khó đoán.|这个人城府很深，你很难看出他在想什么。|Người này rất thâm sâu, cậu khó mà đoán được ông ta nghĩ gì.|Đánh giá người
+大智若愚|dà zhì ruò yú|đại trí nhược ngu|Người khôn thật tỏ ra như vụng.|他看起来憨厚，其实是大智若愚。|Trông anh ấy thật thà nhưng thực ra là đại trí nhược ngu.|Lời khuyên
+难得糊涂|nán dé hú tu|khó mà được hồ đồ|Trịnh Bản Kiều: biết mà giả như không biết là cảnh giới cao.|有些事不必较真，难得糊涂。|Có chuyện không cần bắt bẻ, khó mà được hồ đồ.|Lời khuyên
+谋事在人，成事在天|móu shì zài rén, chéng shì zài tiān|mưu sự tại nhân, thành sự tại thiên|Làm hết sức rồi chấp nhận kết quả.|我们已经尽力了，谋事在人，成事在天。|Chúng ta đã cố hết sức, mưu sự tại nhân, thành sự tại thiên.|Động viên
