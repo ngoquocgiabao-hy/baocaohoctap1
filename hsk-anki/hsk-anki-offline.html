@@ -547,7 +547,7 @@ function leafCards(leaf) {
   return out;
 }
 function buriedFor(cid, td) {
-  const b = S.bury; if (!b || b.day !== td) return false;
+  const b = S.bury; if (!cid || !b || b.day !== td || !b.n) return false;
   const nid = cid.slice(0, cid.lastIndexOf('|')); const x = b.n[nid];
   return !!x && x !== cid;
 }
@@ -587,7 +587,8 @@ function computeCounts() {
   return res;
 }
 let SESSION = null;
-function seeded(seed) { let s = hash(String(seed)) || 1; return () => (s = Math.imul(s, 16807) % 2147483647 >>> 0) / 2147483647; }
+// mulberry32: luôn trả về [0, 1)
+function seeded(seed) { let a = hash(String(seed)) >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 function buildSession(id) {
   const td = today(), now = Date.now(), o = opts(id), counts = computeCounts();
   const capN = new Map(), capR = new Map(), newQ = [], revQ = [];
@@ -597,6 +598,7 @@ function buildSession(id) {
     const lo = opts(did), cards = leafCards(did), seen = new Set();
     const order = lo.order === 'random' ? shuffle(cards.slice(), seeded(did + td)) : cards;
     for (const cid of order) {
+      if (!cid) continue;
       if (room(capN, path) <= 0) break;
       const c = S.cards[cid];
       if ((c && (c.t || c.su)) || buriedFor(cid, td)) continue;
@@ -620,7 +622,7 @@ function buildSession(id) {
   revQ.sort((a, b) => S.cards[a].d - S.cards[b].d);
   return {id, newQ, revQ, n:0, mix:o.mix, last:null, start:now, cur:null, shown:false, t0:now, timer:0};
 }
-function shuffle(a, rnd) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function shuffle(a, rnd) { for (let i = a.length - 1; i > 0; i--) { const j = Math.min(i, Math.floor(rnd() * (i + 1))); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function learningIn(id) {
   const set = new Set(leaves(id)), out = [];
   for (const cid in S.cards) { const c = S.cards[cid]; if ((c.t === 1 || c.t === 3) && !c.su) { const n = noteOf(cid), dk = n && noteDeck.get(n.id); if (dk && set.has(dk) && tplsOf(dk).includes(cid.slice(-1))) out.push([cid, c.d]); } }
@@ -634,7 +636,7 @@ function eligible(cid, kind, td) {
 }
 function nextCard() {
   const s = SESSION, now = Date.now(), td = today();
-  s.newQ = s.newQ.filter(c => eligible(c, 'n', td)); s.revQ = s.revQ.filter(c => eligible(c, 'r', td));
+  s.newQ = s.newQ.filter(c => c && eligible(c, 'n', td)); s.revQ = s.revQ.filter(c => c && eligible(c, 'r', td));
   const L = learningIn(s.id);
   const pickL = lim => { for (const [cid, d] of L) { if (d > lim) break; if (cid !== s.last || L.filter(x => x[1] <= lim).length === 1 && !s.newQ.length && !s.revQ.length) return cid; } return null; };
   let c = pickL(now); if (c) return c;
@@ -890,7 +892,12 @@ function render() {
   for (const a of document.querySelectorAll('#nav a')) { if (a.dataset.v === r || (r === 'hoc' && a.dataset.v === 'bo-the')) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
   if (r !== 'hoc' && SESSION) { SESSION = null; }
   if (LASTR !== r) { if (LASTR === 'noi' || LASTR === 'hoc') noiStop(); LASTR = r; }
-  ({'bo-the':renderDecks, hoc:renderStudy, noi:renderNoi, them:renderAdd, duyet:renderBrowse, 'thong-ke':renderStats, 'tuy-chon':renderOptions})[r]();
+  try { ({'bo-the':renderDecks, hoc:renderStudy, noi:renderNoi, them:renderAdd, duyet:renderBrowse, 'thong-ke':renderStats, 'tuy-chon':renderOptions})[r](); }
+  catch (e) { console.error(e); renderError(e, r); }
+}
+function renderError(e, r) {
+  SESSION = null;
+  app.innerHTML = '<div class="done"><div class="seal">误</div><h2>Màn này gặp lỗi</h2><p class="muted">Tiến độ của bạn vẫn được giữ. Bấm Về danh sách rồi thử lại. Nếu lặp lại, chụp màn hình dòng dưới gửi cho người làm app.</p><p class="small muted" style="font-family:ui-monospace,monospace;word-break:break-word">' + esc(r + ': ' + (e && e.message || e)) + '</p><div class="row" style="justify-content:center;margin-top:16px"><a class="btn pri" href="#bo-the">Về danh sách</a></div></div>';
 }
 addEventListener('hashchange', onNav);
 addEventListener('popstate', onNav);
@@ -992,7 +999,8 @@ function deckOptions(id) {
 
 /* ================= MÀN HỌC ================= */
 function startStudy(id) { try { SESSION = buildSession(id); } catch (e) { console.error(e); SESSION = null; toast('Không mở được bộ này (' + e.message + '). Tải lại trang rồi thử lại.'); return; } go('hoc'); }
-function renderStudy() {
+function renderStudy() { try { renderStudyInner(); } catch (e) { console.error(e); renderError(e, 'hoc'); } }
+function renderStudyInner() {
   if (!SESSION) { go('bo-the'); return; }
   const s = SESSION; clearTimeout(s.timer);
   if (!s.cur) { s.cur = nextCard(); s.shown = false; }
