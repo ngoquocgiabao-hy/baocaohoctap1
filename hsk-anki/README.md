@@ -77,6 +77,11 @@ Micro dùng bộ nghe giọng nói của trình duyệt (Chrome trên máy tính
 
 Gói kịch bản riêng (`mc.json`) không nằm trong kho này. `build_html.py --mc mc.json` thêm bộ thẻ lời dẫn và nội dung màn Luyện nói vào `index.html`, và tạo `hsk-mc-offline.html`.
 
+Gói riêng có thể kèm thêm:
+
+- `packs`: các nhóm bộ thẻ riêng (ví dụ một tiết mục văn nghệ), mỗi nhóm `{id, name, desc, tpl, decks}`; bộ câu có thể ghi câu gợi `[người nói, câu]` ở cột thứ 7, hiện trên mặt Việt → Trung.
+- `skit`: kịch bản nhiều vai `{title, roles, parts, lines}`. Khi có, Luyện nói thêm phần **Tập vai**: chọn vai, xem cả vở theo mốc nhạc với câu của mình được tô màu, che chữ theo 4 mức, và **Chạy thoại với máy**: máy đọc câu của người khác, tới câu của bạn thì dừng để bạn nói.
+
 ## Dựng lại dữ liệu
 
 ```bash
