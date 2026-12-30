@@ -1,0 +1,72 @@
+@qc|QC · 品检与验厂|Từ của phòng chất lượng: kiểm hàng, lấy mẫu AQL, các loại lỗi trên mũ, báo cáo, khiếu nại khách, đánh giá nhà máy (验厂) và hành động khắc phục.
+来料检验|lái liào jiǎn yàn|kiểm tra nguyên liệu đầu vào (IQC)|Kiểm vải, phụ liệu khi nhập kho, trước khi cho lên chuyền. Gọi tắt là IQC.|来料检验发现这批汗带偏短。|Kiểm liệu đầu vào phát hiện lô đai chống mồ hôi này hơi ngắn.|Kho phụ liệu
+首件检验|shǒu jiàn jiǎn yàn|kiểm tra sản phẩm đầu tiên|Kiểm cái mũ đầu tiên của chuyền hoặc sau khi đổi mã; đạt mới được chạy tiếp.|首件检验没过，不能开始量产。|Sản phẩm đầu tiên chưa đạt thì không được bắt đầu chạy hàng.|Xưởng may
+中期检验|zhōng qī jiǎn yàn|kiểm tra giữa kỳ|Kiểm khi hàng làm được khoảng 50 phần trăm; để kịp sửa lỗi hàng loạt.|中期检验的结果要马上通知组长。|Kết quả kiểm giữa kỳ phải báo ngay cho tổ trưởng.|Xưởng may
+尾期检验|wěi qī jiǎn yàn|kiểm tra cuối kỳ (final)|Kiểm khi hàng xong khoảng 80 đến 100 phần trăm và đã đóng thùng; còn gọi 终检.|尾期检验安排在后天上午。|Kiểm cuối kỳ xếp vào sáng ngày kia.|Kiểm hàng cuối
+巡检|xún jiǎn|kiểm tra đi tuần (inline)|QC đi vòng các chuyền kiểm liên tục, bắt lỗi sớm.|巡检员每小时要巡一次线。|QC đi tuần mỗi giờ phải đi chuyền một lần.|Xưởng may
+抽检|chōu jiǎn|kiểm xác suất, kiểm lấy mẫu|Chỉ lấy một số mũ trong lô để kiểm theo AQL.|今天下午对这批货做抽检。|Chiều nay làm kiểm lấy mẫu cho lô hàng này.|Kiểm hàng cuối
+全检|quán jiǎn|kiểm 100 phần trăm|Kiểm từng chiếc, dùng khi lô hàng có nhiều lỗi.|不良率太高，这批货要全检。|Tỷ lệ lỗi quá cao, lô này phải kiểm toàn bộ.|Kiểm hàng cuối
+验货|yàn huò|kiểm hàng (QC hoặc khách kiểm)|Dùng cả khi khách hoặc bên thứ ba đến kiểm; 验货员 là người kiểm hàng.|客户后天来验货。|Khách ngày kia đến kiểm hàng.|Kiểm hàng cuối
+抽样|chōu yàng|lấy mẫu|Chọn ngẫu nhiên các thùng, các chiếc từ cả lô để kiểm.|抽样要从不同的箱子里抽。|Lấy mẫu phải lấy từ các thùng khác nhau.|Kiểm hàng cuối
+样本量|yàng běn liàng|cỡ mẫu (số lượng lấy mẫu)|Tra theo bảng AQL và số lượng lô hàng.|这个订单的样本量是三百二十。|Cỡ mẫu của đơn hàng này là ba trăm hai mươi.|Kiểm hàng cuối
+允收质量水平|yǔn shōu zhì liàng shuǐ píng|mức chất lượng chấp nhận (AQL)|Gọi tắt AQL. Ví dụ: AQL 2.5 cho lỗi nặng, 4.0 cho lỗi nhẹ.|客人要求的允收质量水平是二点五。|Mức chất lượng chấp nhận khách yêu cầu là 2,5.|Kiểm hàng cuối
+允收|yǔn shōu|chấp nhận (nhận hàng)|Số lỗi trong mẫu không vượt mức cho phép thì hàng được nhận.|这次检验结果可以允收。|Kết quả kiểm lần này có thể chấp nhận.|Kiểm hàng cuối
+拒收|jù shōu|từ chối nhận|Lỗi vượt mức cho phép, khách không nhận lô hàng.|如果缺陷超标，客户会拒收。|Nếu lỗi vượt chuẩn thì khách sẽ từ chối nhận.|Báo cáo sếp
+接收数|jiē shōu shù|số lỗi tối đa được nhận (Ac)|Ac: số lỗi cho phép trong mẫu. Số lỗi từ Re trở lên thì 拒收.|样本量三百二十，接收数是十四。|Cỡ mẫu 320 thì số lỗi tối đa được nhận là 14.|Kiểm hàng cuối
+一般检验水平|yì bān jiǎn yàn shuǐ píng|mức kiểm thông thường (General level)|Thường dùng mức II; mức I kiểm ít hơn, mức III kiểm nhiều hơn.|这批货按一般检验水平二级来抽。|Lô này lấy mẫu theo mức kiểm thông thường cấp hai.|Kiểm hàng cuối
+致命缺陷|zhì mìng quē xiàn|lỗi chí mạng (critical)|Lỗi gây nguy hiểm cho người dùng, như kim sót trong mũ; thường không cho phép lỗi nào.|发现断针属于致命缺陷。|Phát hiện kim gãy thuộc lỗi chí mạng.|Kiểm hàng cuối
+严重缺陷|yán zhòng quē xiàn|lỗi nặng (major)|Còn gọi 主要缺陷. Lỗi làm mũ không dùng được hoặc khách chắc chắn phàn nàn.|帽眉歪得很厉害，算严重缺陷。|Vành mũ lệch rất nhiều, tính là lỗi nặng.|Kiểm hàng cuối
+轻微缺陷|qīng wēi quē xiàn|lỗi nhẹ (minor)|Còn gọi 次要缺陷. Ít ảnh hưởng dùng, như chỉ thừa nhỏ.|小线头只算轻微缺陷。|Chỉ thừa nhỏ chỉ tính là lỗi nhẹ.|Kiểm hàng cuối
+不良品|bù liáng pǐn|hàng lỗi, hàng không đạt|Sản phẩm không đạt tiêu chuẩn; có thể sửa được.|不良品要放进红色的箱子里。|Hàng lỗi phải bỏ vào thùng màu đỏ.|Xưởng may
+次品|cì pǐn|hàng loại hai, hàng kém|Hàng không sửa được, bán rẻ hoặc hủy; nặng hơn 不良品.|次品不能混进好货里面。|Hàng loại hai không được lẫn vào hàng tốt.|Kiểm hàng cuối
+良品|liáng pǐn|hàng đạt, hàng tốt|Đối lập với 不良品.|良品和不良品要分开放。|Hàng đạt và hàng lỗi phải để riêng.|Xưởng may
+线头|xiàn tóu|chỉ thừa|Lỗi hay gặp nhất trên mũ, nhất là mặt trong và quanh logo.|帽子里面有很多线头。|Bên trong mũ có rất nhiều chỉ thừa.|Kiểm hàng cuối
+跳针|tiào zhēn|nhảy mũi, sút mũi|Máy may bỏ mũi, đường chỉ bị đứt đoạn.|绣花边缘有跳针，要补修。|Mép thêu có nhảy mũi, phải sửa lại.|Xưởng may
+断线|duàn xiàn|đứt chỉ|Đường chỉ bị đứt; nặng thì đường may bung ra.|汗带上有断线，要返工。|Trên đai chống mồ hôi bị đứt chỉ, phải làm lại.|Kiểm hàng cuối
+浮线|fú xiàn|chỉ nổi, chỉ lỏng|Chỉ không được kéo chặt, nổi lên trên mặt vải.|这里有浮线，会勾到东西。|Chỗ này có chỉ nổi, sẽ bị vướng vào đồ.|Kiểm hàng cuối
+污渍|wū zì|vết bẩn|Vết dầu máy, mực, bụi. Nói thường gọi là 脏.|帽檐上有一块油污渍。|Trên vành mũ có một vết bẩn dầu.|Kiểm hàng cuối
+色差|sè chā|lệch màu|Màu giữa các mảnh, các lô hoặc với mẫu duyệt khác nhau; cần dùng 色卡 hoặc 灯箱 để kiểm.|前片和后片之间有色差。|Giữa mảnh trước và mảnh sau có lệch màu.|Kiểm hàng cuối
+起皱|qǐ zhòu|nhăn, nhúm|Vải bị nhăn nhúm sau khi may hoặc ủi.|帽冠的接缝起皱了。|Đường nối thân mũ bị nhúm.|Kiểm hàng cuối
+歪斜|wāi xié|lệch, xiêu|Logo, nhãn, đường may không thẳng; nói gọn 歪.|前面的标志有点歪斜。|Logo ở phía trước hơi bị lệch.|Kiểm hàng cuối
+不对称|bù duì chèn|không đối xứng|Hai bên mũ không bằng nhau; hay gặp ở mũ 6 mảnh.|两边的气眼不对称。|Lỗ thoáng khí hai bên không đối xứng.|Kiểm hàng cuối
+尺寸偏差|chǐ cùn piān chā|sai lệch kích thước|Số đo khác với bảng thông số, vượt 公差.|帽围的尺寸偏差超过了公差。|Sai lệch kích thước vòng mũ vượt dung sai.|Kiểm hàng cuối
+破洞|pò dòng|lỗ thủng|Vải bị thủng do kim hoặc do cắt; lỗi nặng.|面料上有一个小破洞。|Trên vải chính có một lỗ thủng nhỏ.|Kiểm hàng cuối
+脱胶|tuō jiāo|bong keo|Keo lót hoặc logo ép keo bị tróc ra; xuất hiện nhiều sau khi giặt.|衬布脱胶了，前片会变软。|Vải lót bị bong keo thì mảnh trước sẽ mềm đi.|Kiểm hàng cuối
+绣花不良|xiù huā bù liáng|lỗi thêu|Chung cho thêu sai chỉ, hở nền, méo chữ, chỉ rối.|绣花不良率今天是百分之三。|Tỷ lệ lỗi thêu hôm nay là ba phần trăm.|Báo cáo sếp
+印花脱落|yìn huā tuō luò|in bị bong, bong hoa văn|Lớp in bị tróc sau khi chà hoặc giặt thử.|水洗以后发现印花脱落。|Sau khi giặt thử phát hiện in bị bong.|Phòng thí nghiệm
+帽眉变形|mào méi biàn xíng|vành mũ bị biến dạng|Vành mũ cong sai, vênh hoặc gãy; hay do lõi mềm hoặc ép sai.|有二十顶帽眉变形，要重新整烫。|Có hai mươi chiếc vành mũ biến dạng, phải ép lại.|Kiểm hàng cuối
+针距不均|zhēn jù bù jūn|mũi chỉ không đều|Đo bằng số mũi chỉ trên mỗi inch; mũi thưa hoặc dày không đều.|这条线针距不均，要调机器。|Chuyền này mũi chỉ không đều, phải chỉnh máy.|Xưởng may
+漏针|lòu zhēn|sót mũi, bỏ sót đường may|Chỗ lẽ ra có đường may nhưng bị bỏ sót; khác 跳针 là bỏ mũi.|发现漏针要立刻补缝。|Phát hiện bỏ sót đường may phải may bù ngay.|Xưởng may
+量尺寸|liáng chǐ cùn|đo kích thước|Đo theo bảng thông số: vòng mũ, chiều cao thân, chiều dài vành.|每个部位都要量尺寸，记在报告上。|Mỗi vị trí đều phải đo kích thước rồi ghi vào báo cáo.|Kiểm hàng cuối
+公差|gōng chā|dung sai|Mức chênh lệch cho phép. Ví dụ ±1 cm.|帽围的公差是正负一厘米。|Dung sai vòng mũ là cộng trừ một cm.|Kiểm hàng cuối
+色卡|sè kǎ|bảng màu, thẻ màu|Thẻ màu chuẩn để đối chiếu với vải và chỉ.|拿色卡来对一下颜色。|Lấy bảng màu ra đối chiếu màu một chút.|Phòng mẫu
+对色|duì sè|so màu, đối màu|So màu vải hoặc chỉ với mẫu duyệt, thường dưới đèn chuẩn.|对色要在灯箱里面做。|So màu phải làm trong hộp đèn.|Phòng mẫu
+灯箱|dēng xiāng|hộp đèn so màu|Hộp có đèn D65 và đèn khác; xem màu dưới ánh sáng chuẩn.|灯箱的光源要定期检查。|Nguồn sáng của hộp đèn phải kiểm tra định kỳ.|Phòng mẫu
+拉力测试|lā lì cè shì|thử lực kéo|Thử độ bền của nút đỉnh, khóa sau, đường may.|顶扣的拉力测试要做三次。|Thử lực kéo của nút đỉnh phải làm ba lần.|Phòng thí nghiệm
+水洗测试|shuǐ xǐ cè shì|thử giặt|Giặt mẫu để xem co rút, phai màu, bong keo hoặc bong in.|这批货要做水洗测试。|Lô hàng này phải làm thử giặt.|Phòng thí nghiệm
+金属检测|jīn shǔ jiǎn cè|kiểm tra kim loại|Máy dò kim loại; cách gọi chính thức của 验针.|出货前要做金属检测。|Trước khi xuất hàng phải kiểm tra kim loại.|Kiểm hàng cuối
+验货报告|yàn huò bào gào|báo cáo kiểm hàng|Báo cáo ghi kết quả, số lỗi và phán định đạt hay không.|验货报告今晚发给客户。|Báo cáo kiểm hàng tối nay gửi cho khách.|Báo cáo sếp
+不合格|bù hé gé|không đạt|Kết quả kiểm: không đạt tiêu chuẩn; trái nghĩa 合格.|这个批次判定为不合格。|Lô này được xác định là không đạt.|Báo cáo sếp
+合格率|hé gé lǜ|tỷ lệ đạt|Số hàng đạt chia tổng số kiểm; thường báo theo ngày.|今天的合格率是九十八。|Tỷ lệ đạt hôm nay là 98.|Báo cáo sếp
+返工|fǎn gōng|làm lại, sửa lại|Hàng lỗi đưa về sửa. Khác 报废 là hủy.|不良品要全部返工。|Hàng lỗi phải sửa lại hết.|Xưởng may
+退货|tuì huò|trả hàng|Khách trả lô hàng lại cho xưởng, kéo theo thiệt hại lớn.|这批货被客户退货了。|Lô hàng này bị khách trả lại rồi.|Báo cáo sếp
+客诉|kè sù|khiếu nại của khách|Viết tắt của 客户投诉. Thường kèm hình ảnh, số lượng và ngày nhận.|客诉的原因要在两天内回复。|Nguyên nhân khiếu nại của khách phải trả lời trong hai ngày.|Báo cáo sếp
+客户投诉|kè hù tóu sù|khiếu nại của khách hàng|Cách nói đầy đủ của 客诉.|这次客户投诉是因为色差。|Lần khiếu nại này của khách là vì lệch màu.|Họp sản xuất
+原因分析|yuán yīn fēn xī|phân tích nguyên nhân|Tìm gốc rễ vấn đề, thường hỏi 5 lần tại sao.|原因分析要写清楚。|Phân tích nguyên nhân phải viết cho rõ ràng.|Họp sản xuất
+纠正措施|jiū zhèng cuò shī|biện pháp khắc phục|Xử lý để lỗi đã phát sinh không bị nữa; viết tắt CA.|纠正措施要写上负责人。|Biện pháp khắc phục phải ghi người phụ trách.|Báo cáo sếp
+预防措施|yù fáng cuò shī|biện pháp phòng ngừa|Làm để lỗi không xảy ra lần sau; viết tắt PA.|预防措施包括培训工人。|Biện pháp phòng ngừa gồm đào tạo công nhân.|Họp sản xuất
+整改|zhěng gǎi|chỉnh sửa, khắc phục|Từ rất hay gặp trong đánh giá nhà máy: sửa lại theo yêu cầu.|这些问题限你们一周整改。|Những vấn đề này hạn các bạn một tuần để khắc phục.|Đánh giá nhà máy
+跟进|gēn jìn|theo dõi tiếp, bám sát|Theo dõi tiến độ xử lý đến khi xong.|这个问题我会继续跟进。|Vấn đề này tôi sẽ tiếp tục theo dõi.|Báo cáo sếp
+验厂|yàn chǎng|đánh giá nhà máy|Khách hoặc bên thứ ba vào kiểm tra nhà máy: an toàn, nhân quyền, chất lượng.|下个月客户要来验厂。|Tháng sau khách sẽ đến đánh giá nhà máy.|Đánh giá nhà máy
+社会责任验厂|shè huì zé rèn yàn chǎng|đánh giá trách nhiệm xã hội|Kiểm tra lao động, an toàn, lương, giờ làm, môi trường.|社会责任验厂前，大家要把文件准备好。|Trước đánh giá trách nhiệm xã hội, mọi người chuẩn bị xong hồ sơ.|Đánh giá nhà máy
+审核|shěn hé|đánh giá, kiểm toán (audit)|Cả kiểm tra hồ sơ lẫn hiện trường; khác 检验 là kiểm sản phẩm.|审核从早上九点开始。|Buổi đánh giá bắt đầu từ chín giờ sáng.|Đánh giá nhà máy
+审核员|shěn hé yuán|đánh giá viên (auditor)|Người đến đánh giá nhà máy, hỏi công nhân và xem hồ sơ.|审核员会找几个工人面谈。|Đánh giá viên sẽ tìm vài công nhân để phỏng vấn.|Đánh giá nhà máy
+不符合项|bù fú hé xiàng|hạng mục không phù hợp (NC)|Điểm chưa đạt tiêu chuẩn trong đánh giá; có mức nặng, nhẹ.|这次审核有三个不符合项。|Lần đánh giá này có ba hạng mục không phù hợp.|Đánh giá nhà máy
+整改报告|zhěng gǎi bào gào|báo cáo khắc phục|Văn bản gửi lại khách, kèm hình ảnh, chứng cứ và ngày hoàn thành.|整改报告要在十天内交。|Báo cáo khắc phục phải nộp trong mười ngày.|Đánh giá nhà máy
+现场|xiàn chǎng|hiện trường, tại chỗ|Khu xưởng thực tế; 现场审核 là đánh giá tại chỗ.|审核员现在去现场看一下。|Đánh giá viên đang ra hiện trường xem.|Đánh giá nhà máy
+文件审核|wén jiàn shěn hé|xem xét hồ sơ|Kiểm hồ sơ như hợp đồng, bảng lương, giấy phép, biên bản huấn luyện.|文件审核先从人事资料开始。|Xem xét hồ sơ bắt đầu từ tài liệu nhân sự.|Đánh giá nhà máy
+消防|xiāo fáng|phòng cháy chữa cháy|Gồm bình chữa cháy, lối thoát, diễn tập; lỗi hay bị trừ điểm.|消防设备要定期检查。|Thiết bị phòng cháy phải kiểm tra định kỳ.|Đánh giá nhà máy
+安全出口|ān quán chū kǒu|lối thoát hiểm|Không được khóa, chặn hay chất đồ; phải có đèn chỉ dẫn.|安全出口前面不能放东西。|Trước lối thoát hiểm không được để đồ.|Đánh giá nhà máy
+劳动合同|láo dòng hé tóng|hợp đồng lao động|Phải ký đủ, giữ bản cho công nhân; thường bị xem hồ sơ.|每个工人都要有劳动合同。|Mỗi công nhân đều phải có hợp đồng lao động.|Đánh giá nhà máy
+工时|gōng shí|giờ làm việc|Thời gian làm mỗi ngày hoặc tuần; kiểm tra có vượt giới hạn không.|工时记录要和工资表一致。|Ghi chép giờ làm phải khớp với bảng lương.|Đánh giá nhà máy
+加班记录|jiā bān jì lù|hồ sơ tăng ca|Ghi giờ tăng ca từng người; đối chiếu với thẻ chấm công và lương.|加班记录要让工人签名确认。|Hồ sơ tăng ca phải để công nhân ký xác nhận.|Đánh giá nhà máy
