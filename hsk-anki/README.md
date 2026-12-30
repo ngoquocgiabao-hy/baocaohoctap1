@@ -1,6 +1,6 @@
 # HSK 3.0 · Thẻ nhớ
 
-Ứng dụng thẻ nhớ kiểu Anki cho toàn bộ từ vựng HSK 3.0, từ cấp 1 đến 7–9. Mỗi từ có nghĩa tiếng Việt, âm Hán Việt và pinyin tô màu theo thanh điệu. Lật thẻ ra, mỗi từ có thêm một câu ví dụ đặt trong tình huống cụ thể, kèm pinyin và bản dịch. Kèm 12 bộ chuyên đề gồm ngôn ngữ ngoại giao, lời nịnh và xã giao, tâm lý và thao túng (học để nhận diện và phòng thủ), thể diện và mưu lược, ví von và yết hậu ngữ, từ lóng mạng, đàm phán và bán hàng, xưởng mũ, QC và kiểm hàng, báo cáo và họp với sếp, tất niên và nâng ly, phát âm cho người Việt. Màn **Luyện nói** giúp tập nói trơn: tập lời dẫn mờ dần, khởi động giọng, phản xạ nói, lộ trình đếm ngược tới ngày dẫn.
+Ứng dụng thẻ nhớ kiểu Anki cho toàn bộ từ vựng HSK 3.0, từ cấp 1 đến 7–9. Mỗi từ có nghĩa tiếng Việt, âm Hán Việt và pinyin tô màu theo thanh điệu. Lật thẻ ra, mỗi từ có thêm một câu ví dụ đặt trong tình huống cụ thể, kèm pinyin và bản dịch. Kèm 12 bộ chuyên đề gồm mẫu câu HSKK cao cấp, ngôn ngữ ngoại giao, lời nịnh và xã giao, tâm lý và thao túng (học để nhận diện và phòng thủ), thể diện và mưu lược, ví von và yết hậu ngữ, từ lóng mạng, đàm phán và bán hàng, xưởng mũ, QC và kiểm hàng, báo cáo và họp với sếp, phát âm cho người Việt. Màn **Luyện nói** luyện thi HSKK cao cấp (nghe – nhắc lại, đọc to, trả lời câu hỏi, thi thử 24 phút) và nói trôi chảy: tập bài nói mờ dần, khởi động giọng, phản xạ nói, lộ trình đếm ngược tới ngày thi.
 
 ## Mở ứng dụng
 
@@ -22,7 +22,7 @@ Số thẻ mỗi cấp (mỗi cách viết là một thẻ):
 
 ## Câu ví dụ
 
-Mặt sau của mọi thẻ (11.330 từ HSK và 868 mục chuyên đề) có một khối ví dụ gồm:
+Mặt sau của mọi thẻ (11.330 từ HSK và 872 mục chuyên đề) có một khối ví dụ gồm:
 
 - **Tình huống**: ví dụ ở nhà hàng, khách sạn, công sở, đàm phán, họp báo.
 - **Câu tiếng Trung**, từ đang học được tô đậm; bấm loa để nghe cả câu.
@@ -66,21 +66,21 @@ Phím tắt:
 
 ## Luyện nói
 
-Mục **Luyện nói** trên thanh menu có 4 phần:
+Mục **Luyện nói** trên thanh menu có 5 phần:
 
-- **Kịch bản MC**: dán lời dẫn của bạn (mỗi đoạn mở bằng `## Tên đoạn | giờ`, mỗi dòng `câu tiếng Trung | nghĩa Việt | ghi chú`). Ký hiệu `/` ngắt ngắn, `//` ngắt dài, `⟦…⟧` trọng âm, `——` kéo dài, `↗` `↘` lên/xuống giọng, `[…]` chỗ chờ điền tên. Tập theo 5 mức mờ dần: đủ chữ → chữ Hán → chữ đầu → nghĩa Việt → thẻ tay. Có nghe từng câu, bấm giờ, ghi âm, in thẻ tay và tự chấm 5 tiêu chí.
-- **Khởi động 15 phút**: thở 4–4–6, giữ hơi “sì——”, khẩu hình, 7 câu líu lưỡi có nghe chậm/vừa/nhanh, đếm chuỗi ngày.
+- **HSKK cao cấp**: theo cấu trúc đề HSKK 高级 (3 phần, 6 câu, khoảng 24 phút kể cả 10 phút chuẩn bị).
+  - *Nghe – nhắc lại* (听后复述): 10 đoạn, chữ ẩn, máy đọc một lần, bạn nhắc lại và máy chấm theo âm tiết, lưu điểm tốt nhất.
+  - *Đọc to* (朗读): 4 bài, từng câu có pinyin, nghe mẫu, bấm giờ 2 phút, ghi âm, đọc cả bài để máy chấm.
+  - *Trả lời câu hỏi* (回答问题): 16 câu hỏi theo chủ đề hay gặp, bấm giờ chuẩn bị 1 phút và nói 2 phút 30, khung bài nói, gợi ý dàn ý, ghi âm, micro ghi lại chữ bạn nói, tự chấm 5 tiêu chí.
+  - *Thi thử 24 phút*: chọn ngẫu nhiên 3 đoạn nghe, 1 bài đọc, 2 câu hỏi và chạy liền như phòng thi.
+- **Bài nói của tôi**: dán bài nói của bạn (mỗi đoạn mở bằng `## Tên đoạn | giờ`, mỗi dòng `câu tiếng Trung | nghĩa Việt | ghi chú`). Ký hiệu `/` ngắt ngắn, `//` ngắt dài, `⟦…⟧` trọng âm, `——` kéo dài, `↗` `↘` lên/xuống giọng. Tập theo 5 mức mờ dần: đủ chữ → chữ Hán → chữ đầu → nghĩa Việt → dàn ý. Có nghe từng câu, bấm giờ, ghi âm và tự chấm 5 tiêu chí.
+- **Khởi động**: thở 4–4–6, giữ hơi “sì——”, khẩu hình, 7 câu líu lưỡi có nghe chậm/vừa/nhanh, đếm chuỗi ngày.
 - **Phản xạ nói**: máy hiện nghĩa tiếng Việt, bạn nói câu tiếng Trung trước khi hết giờ. Câu chưa được quay lại cuối lượt và có thể đánh dấu ★.
-- **Lộ trình**: nhập ngày dẫn để có kế hoạch hôm nay, phương pháp 5 vòng (thẻ nhớ, tập mờ dần, nói đuổi MC thật, micro và video, khởi động).
+- **Lộ trình**: nhập ngày thi HSKK để có kế hoạch hôm nay, mẹo phòng thi và phương pháp 5 vòng (thẻ nhớ, nghe – nhắc lại, nói đuổi, bài nói của bạn, micro và ghi âm).
 
-Micro dùng bộ nghe giọng nói của trình duyệt (Chrome trên máy tính hoặc Android) và so từng âm tiết, bỏ qua thanh điệu, nên chữ đồng âm vẫn tính đúng. Máy không chấm thanh điệu, nhịp hay trọng âm: phần đó tự nghe lại bản ghi âm.
+Micro dùng bộ nghe giọng nói của trình duyệt (Chrome trên máy tính hoặc Android) và so từng âm tiết, bỏ qua thanh điệu, nên chữ đồng âm vẫn tính đúng. Máy không chấm thanh điệu, nhịp hay độ trôi chảy như giám khảo: phần đó tự nghe lại bản ghi âm.
 
-Gói kịch bản riêng (`mc.json`) không nằm trong kho này. `build_html.py --mc mc.json` thêm bộ thẻ lời dẫn và nội dung màn Luyện nói vào `index.html`, và tạo `hsk-mc-offline.html`.
-
-Gói riêng có thể kèm thêm:
-
-- `packs`: các nhóm bộ thẻ riêng (ví dụ một tiết mục văn nghệ), mỗi nhóm `{id, name, desc, tpl, decks}`; bộ câu có thể ghi câu gợi `[người nói, câu]` ở cột thứ 7, hiện trên mặt Việt → Trung.
-- `skit`: kịch bản nhiều vai `{title, roles, parts, lines}`. Khi có, Luyện nói thêm phần **Tập vai**: chọn vai, xem cả vở theo mốc nhạc với câu của mình được tô màu, che chữ theo 4 mức, và **Chạy thoại với máy**: máy đọc câu của người khác, tới câu của bạn thì dừng để bạn nói.
+Đoạn nghe, bài đọc và câu hỏi HSKK trong app là bài tự soạn theo đúng dạng đề, không chép từ đề thi thật. Từ kỳ thi HSK 3.0 (12/2026) cách tổ chức thi nói có thể thay đổi: kiểm tra với điểm thi.
 
 ## Dựng lại dữ liệu
 
